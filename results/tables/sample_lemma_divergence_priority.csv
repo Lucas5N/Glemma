@@ -1,0 +1,149 @@
+title,reference_year,token,spacy_context,spacy_pos,stanza_pos,spacy_lemma,stanza_lemma,expected_pos,expected_lemma,divergence_type,review_status,notes,same_lemma_as_surface_spacy,same_lemma_as_surface_stanza,pos_disagreement,priority_score
+"Damiano, storia di una famiglia povera",1850,storpiarono,"de ' dottori ed antiquarii che ne storpiarono , nei loro polverosi e tarlati volumi",NOUN,VERB,storpiarono,storpiare,,,,da_verificare,,True,False,True,3
+"Damiano, storia di una famiglia povera",1850,innamorato,"nol sapesse , dirò che il giovine innamorato , l' amico della solitudine e il",NOUN,ADJ,innamorato,innamorare,,,,da_verificare,,True,False,True,3
+"Damiano, storia di una famiglia povera",1850,abbandonato,"di cento battaglie , moriva povero e abbandonato , in una casipola della disabitata strada",ADJ,VERB,abbandonato,abbandonare,,,,da_verificare,,True,False,True,3
+Cantoni il volontario,1870,CANTONI,CAPITOLO I. CANTONI IL VOLONTARIO . Ce n' est pas,PROPN,NOUN,CANTONI,cantone,,,,da_verificare,,True,False,True,3
+Cantoni il volontario,1870,n',CAPITOLO I. CANTONI IL VOLONTARIO . Ce n' est pas vrai qu' aux rois nous,PRON,X,n',ne,,,,da_verificare,,True,False,True,3
+Cantoni il volontario,1870,vrai,IL VOLONTARIO . Ce n' est pas vrai qu' aux rois nous ayons fait l',VERB,X,vrare,vrai,,,,da_verificare,,False,True,True,3
+Cantoni il volontario,1870,fido,grembo . - A cotesti il cane fido di casa tua non abbaja ; i,ADJ,NOUN,fido,fidare,,,,da_verificare,,True,False,True,3
+Cantoni il volontario,1870,implorandone,", si rovesciano tra le sue ginocchia implorandone una carezza . Fidente nella virtuosa sua",NOUN,VERB,implorandone,implorando,,,,da_verificare,,True,False,True,3
+Il bacio d'una morta,1886,cogli,"dappresso . Consegnati i biglietti , uscirono cogli altri ; ma quando furono sotto la",DET,NOUN,cogli,cogliere,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,seduto,"quarant' anni , che , anche da seduto , appariva alto di statura , con",NOUN,VERB,seduto,sedere,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,ispalle,"che parevano punte di lesina , con ispalle grosse , rotonde , quasi gibbose .",PROPN,NOUN,ispalle,ispalla,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,irritato,"chi l' aveva tocco di uno sguardo irritato cogli occhî grigi , che , in",ADJ,VERB,irritato,irritare,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,cogli,"l' aveva tocco di uno sguardo irritato cogli occhî grigi , che , in mezzo",ADP,VERB,cogli,cogliere,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,Son,è ? domandò egli ruvidamente . - Son venuti a cercare di lei da casa,PROPN,AUX,Son,essere,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,corrugò,"lei da casa sua . Quell' altro corrugò le grosse , fulve sopracciglia . E",NOUN,VERB,corrugò,corrugare,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,fulve,". Quell' altro corrugò le grosse , fulve sopracciglia . E senz' altro si voltò",ADJ,NOUN,fulve,fulva,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,Scusi,"di nuovo al tappeto verde . - Scusi , insistette il servo . Dice che",INTJ,VERB,scusi,scusare,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,Conservatemi,dei giuocatori . - Un momento . Conservatemi il posto ... vengo subito . Raccolse,ADJ,VERB,Conservatemi,conservare,,,,da_verificare,,True,False,True,3
+La testa della vipera,1896,Vestiva,una serva che fa da padrona . Vestiva un abitaccio di cotone da pochi soldi,ADJ,VERB,Vestiva,vestire,,,,da_verificare,,True,False,True,3
+Il mio Carso,1912,col,"nato in carso , in una casupola col tetto di paglia annerita dalle piove e",ADP,ADJ,con il,col,,,,da_verificare,,False,True,True,3
+Il mio Carso,1912,piove,casupola col tetto di paglia annerita dalle piove e dal fumo . C' era un,ADJ,NOUN,piove,piovere,,,,da_verificare,,True,False,True,3
+Il mio Carso,1912,scolavano,"dal mucchio di concio quasi senza strame scolavano , dopo la piova , canaletti di",ADJ,VERB,scolavano,scolare,,,,da_verificare,,True,False,True,3
+Il mio Carso,1912,ascolto,"a poco in gabbia , mentre v' ascolto disinteressato e contento , e non m'",NOUN,VERB,ascolto,ascoltare,,,,da_verificare,,True,False,True,3
+"Uno, nessuno e centomila",1926,Mia,LIBRO PRIMO I. Mia moglie e il mio naso . –,PROPN,DET,Mia,mio,,,,da_verificare,,True,False,True,3
+"Uno, nessuno e centomila",1926,le,"allo specchio . – Niente , – le risposi , – mi guardo qua ,",DET,PRON,il,le,,,,da_verificare,,False,True,True,3
+"Uno, nessuno e centomila",1926,Mia,"Premendo , avverto un certo dolorino . Mia moglie sorrise e disse : – Credevo",NOUN,DET,Mia,mio,,,,da_verificare,,True,False,True,3
+"Uno, nessuno e centomila",1926,Avevo,bene : ti pende verso destra . Avevo ventotto anni e sempre fin allora ritenuto,AUX,VERB,Avevo,avere,,,,da_verificare,,True,False,True,3
+"Uno, nessuno e centomila",1926,sia,sortire un corpo deforme : che cioè sia da sciocchi invanire per le proprie fattezze,CCONJ,AUX,sia,essere,,,,da_verificare,,True,False,True,3
+"Uno, nessuno e centomila",1926,addentro,. Vide forse mia moglie molto piú addentro di me in quella mia stizza e,ADJ,VERB,addentro,addentrare,,,,da_verificare,,True,False,True,3
+"Uno, nessuno e centomila",1926,Schizzai,"diritto ci è stato prima negato . Schizzai un velenosissimo « grazie » e ,",PROPN,VERB,Schizzai,schizzare,,,,da_verificare,,True,False,True,3
+"Damiano, storia di una famiglia povera",1850,dabben,", l' amico della solitudine e il dabben cittadino che brami un po' di cielo",NOUN,ADJ,dabbene,dabbeno,,,,da_verificare,,False,False,True,2
+"Damiano, storia di una famiglia povera",1850,leggiere,rifletteva una luce fuggevole sulle candide e leggiere guglie del Duomo ; ma vestiva d',ADJ,NOUN,leggiero,leggiera,,,,da_verificare,,False,False,True,2
+"Damiano, storia di una famiglia povera",1850,vestiva,e leggiere guglie del Duomo ; ma vestiva d' un raggio più sfavillante e quasi,ADJ,VERB,vestivo,vestire,,,,da_verificare,,False,False,True,2
+Cantoni il volontario,1870,l',"quanto cara ti sia l' esistenza , l' affideresti come alla madre che ti portò",DET,PRON,il,lo,,,,da_verificare,,False,False,True,2
+Cantoni il volontario,1870,affideresti,"cara ti sia l' esistenza , l' affideresti come alla madre che ti portò in",NOUN,VERB,affideresta,affidere,,,,da_verificare,,False,False,True,2
+Cantoni il volontario,1870,amareggiasse,"! - E se giammai l' avversità amareggiasse l' anima tua , l' amico dividerà",ADJ,VERB,amareggiasso,amareggiare,,,,da_verificare,,False,False,True,2
+Il bacio d'una morta,1886,morta,PARTE PRIMA La morta viva Dal treno che arriva alle dodici,ADJ,NOUN,morto,morire,,,,da_verificare,,False,False,True,2
+Il bacio d'una morta,1886,vestiva,"piccoli baffi ; il personale snello , vestiva in modo elegantissimo . La sua compagna",ADJ,VERB,vestivo,vestire,,,,da_verificare,,False,False,True,2
+Il bacio d'una morta,1886,ondati,"andaluse . Capelli nerissimi , un poco ondati sulla fronte e che le cadevano sulle",NOUN,VERB,ondato,ondare,,,,da_verificare,,False,False,True,2
+La testa della vipera,1896,col,", le cacciò in tasca , e col passo pesante seguì il servo in una",ADP,DET,con il,colo,,,,da_verificare,,False,False,True,2
+Il mio Carso,1912,infanghite,"cane spelacchiato e rauco , due oche infanghite sotto il ventre , una zappa ,",VERB,ADJ,infanghire,infanghito,,,,da_verificare,,False,False,True,2
+Il mio Carso,1912,morava,Vorrei dirvi : Sono nato nella pianura morava e correvo come una lepre per i,VERB,ADJ,morare,moravo,,,,da_verificare,,False,False,True,2
+Il mio Carso,1912,credereste,". Vorrei ingannarvi , ma non mi credereste . Voi siete scaltri e sagaci .",ADJ,VERB,crederestere,credere,,,,da_verificare,,False,False,True,2
+"Damiano, storia di una famiglia povera",1850,ortaglie,", a traverso di campi e d' ortaglie , conduce da quello all' altro sobborgo",NOUN,NOUN,ortaglie,ortaglia,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,soglia,"di Quadronno ; ma , quantunque io soglia con amore frugar nelle cronache e nelle",VERB,VERB,sogliare,soglia,,,,da_verificare,,False,True,False,1
+"Damiano, storia di una famiglia povera",1850,frugar,"ma , quantunque io soglia con amore frugar nelle cronache e nelle descrizioni di Milano",VERB,VERB,frugar,frugare,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,andrò,"e nelle descrizioni di Milano , non andrò in cerca dell' origine di codesto nome",VERB,VERB,andrò,andare,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,antiquarii,"con buona pace de ' dottori ed antiquarii che ne storpiarono , nei loro polverosi",NOUN,NOUN,antiquarii,antiquario,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,danno,"e stiracchiate spiegazioni , le quali troppo danno a pensare . Ma , per chi",VERB,VERB,danno,dare,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,velite,"degli oscuri eroi del popolo , un velite di Napoleone , avanzo di cento battaglie",NOUN,NOUN,velite,velita,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,avanzo,"popolo , un velite di Napoleone , avanzo di cento battaglie , moriva povero e",NOUN,NOUN,avanzo,avanzare,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,candide,"Rosa , rifletteva una luce fuggevole sulle candide e leggiere guglie del Duomo ; ma",NOUN,NOUN,candida,candide,,,,da_verificare,,False,True,False,1
+"Damiano, storia di una famiglia povera",1850,invocar,Madonna che dalla guglia più sublime pare invocar la protezione del Cielo sull' ampia sottoposta,VERB,VERB,invocar,invocare,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,romori,"silenzio della notte , brulicava di mille romori ; mentre , a poco a poco",NOUN,NOUN,romori,romore,,,,da_verificare,,True,False,False,1
+Cantoni il volontario,1870,personne,"servions l' Italie , nous ne servions personne . ( Autore conosciuto ) Bello come",X,X,personna,personne,,,,da_verificare,,False,True,False,1
+Cantoni il volontario,1870,varrebbero,"esercitava quel delizioso fascino contro cui non varrebbero le gelose mura degli harem(3 ) ,",VERB,VERB,varrebbero,valere,,,,da_verificare,,True,False,False,1
+Cantoni il volontario,1870,abbellì,più perfetta delle creature con cui Dio abbellì la famiglia degli esseri animati su questa,VERB,VERB,abbellì,abbellire,,,,da_verificare,,True,False,False,1
+Cantoni il volontario,1870,abbaja,"il cane fido di casa tua non abbaja ; i tuoi bimbi , che lo",VERB,VERB,abbaja,avere,,,,da_verificare,,True,False,False,1
+Cantoni il volontario,1870,videro,"; i tuoi bimbi , che lo videro per la prima volta , si rovesciano",VERB,VERB,videro,vedere,,,,da_verificare,,True,False,False,1
+Cantoni il volontario,1870,sei,"nella virtuosa sua amicizia , tu non sei geloso della tua donna . Guai al",AUX,AUX,sei,essere,,,,da_verificare,,True,False,False,1
+Cantoni il volontario,1870,Guai,non sei geloso della tua donna . Guai al protervo che attentasse di denigrare la,NOUN,NOUN,Guai,guaio,,,,da_verificare,,True,False,False,1
+Cantoni il volontario,1870,gratitudine,teco il suo pane e ti mostrerà gratitudine per averlo preferito nella sventura . Tale,NOUN,NOUN,gratitudina,gratitudine,,,,da_verificare,,False,True,False,1
+Cantoni il volontario,1870,Finita,"più o meno prostituiti allo straniero . Finita la guerra , Cantoni tornava alle delizie",VERB,VERB,Finita,finire,,,,da_verificare,,True,False,False,1
+Il bacio d'una morta,1886,scesi,"arriva alle dodici da Livorno , erano scesi alla stazione centrale di Firenze due giovani",VERB,VERB,scesi,scendere,,,,da_verificare,,True,False,False,1
+Il bacio d'una morta,1886,ciocche,e stretto berretto da viaggio sfuggivano delle ciocche ricciolute di capelli dorati : gli occhi,NOUN,NOUN,ciocca,ciocche,,,,da_verificare,,False,True,False,1
+Il bacio d'una morta,1886,ricciolute,stretto berretto da viaggio sfuggivano delle ciocche ricciolute di capelli dorati : gli occhi aveva,ADJ,ADJ,ricciolute,riccioluto,,,,da_verificare,,True,False,False,1
+Il bacio d'una morta,1886,celeste,spiccare viepiù i suoi occhi di un celeste cupo ; un paio d' occhi brillanti,NOUN,NOUN,celeste,celesto,,,,da_verificare,,True,False,False,1
+Il bacio d'una morta,1886,Poteva,"fatto andar in estasi un pittore . Poteva avere sedici anni , poteva averne venti",AUX,AUX,Poteva,potere,,,,da_verificare,,True,False,False,1
+Il bacio d'una morta,1886,Essi,mano una piccola ed elegante valigia . Essi parevano preoccuparsi poco degli sguardi d' ammirazione,PRON,PRON,esso,essi,,,,da_verificare,,False,True,False,1
+Il bacio d'una morta,1886,Consegnati,"passeggieri che si urtavano loro dappresso . Consegnati i biglietti , uscirono cogli altri ;",VERB,VERB,Consegnati,consegnare,,,,da_verificare,,True,False,False,1
+Il bacio d'una morta,1886,Dimentichi,"con una voce freschissima , melodiosa : Dimentichi i nostri bagagli , Alfonso ! disse",VERB,VERB,Dimentichi,dimenticare,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,insistette,"al tappeto verde . - Scusi , insistette il servo . Dice che è cosa",VERB,VERB,insistette,insistere,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,Dice,"- Scusi , insistette il servo . Dice che è cosa di premura ... Quella",VERB,VERB,Dice,dire,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,sbuffò,"la sentisse subito subito . Quell' uomo sbuffò contrariato e dispettoso , ma non esitò",VERB,VERB,sbuffò,sbuffare,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,manaccie,ma non esitò più ; puntò le manaccie villose sulla tavola e si alzò collo,NOUN,NOUN,manaccie,manaccia,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,alzò,le manaccie villose sulla tavola e si alzò collo stento che avrebbe avuto se la,VERB,VERB,alzò,alzare,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,seggiola,"la tenace pece lo avesse appiccicato alla seggiola . - Te ne vai , Lograve",NOUN,NOUN,seggiola,seggiolo,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,vai,"appiccicato alla seggiola . - Te ne vai , Lograve ? gli domandò uno dei",VERB,VERB,vai,andare,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,Raccolse,Conservatemi il posto ... vengo subito . Raccolse in fretta le poche monete che aveva,VERB,VERB,Raccolse,raccogliere,,,,da_verificare,,True,False,False,1
+La testa della vipera,1896,essa,descritta dal giuocatore . C' era in essa qualche cosa di sommesso e di impertinente,PRON,PRON,esso,essa,,,,da_verificare,,False,True,False,1
+Il mio Carso,1912,strame,"e dal mucchio di concio quasi senza strame scolavano , dopo la piova , canaletti",NOUN,NOUN,strama,strame,,,,da_verificare,,False,True,False,1
+Il mio Carso,1912,m',notte sentivo urlare i lupi . Mamma m' infagottava con cenci le mani gonfie e,PRON,PRON,m',mi,,,,da_verificare,,True,False,False,1
+Il mio Carso,1912,son,"barbabietola e la rosicavo terrosa . Poi son venuto qui , ho tentato di addomesticarmi",AUX,AUX,son,essere,,,,da_verificare,,True,False,False,1
+Il mio Carso,1912,sagaci,mi credereste . Voi siete scaltri e sagaci . Voi capireste subito che sono un,ADJ,ADJ,sagaci,sagace,,,,da_verificare,,True,False,False,1
+Il mio Carso,1912,capireste,Voi siete scaltri e sagaci . Voi capireste subito che sono un povero italiano che,VERB,VERB,capireste,capire,,,,da_verificare,,True,False,False,1
+Il mio Carso,1912,ch',"le sue solitarie preoccupazioni . E' meglio ch' io confessi d' esservi fratello , anche",SCONJ,SCONJ,ch',perché,,,,da_verificare,,True,False,False,1
+Il mio Carso,1912,trasognato,", anche se talvolta io vi guardi trasognato e lontano e mi senta timido davanti",ADJ,ADJ,trasognare,trasognato,,,,da_verificare,,False,True,False,1
+Il mio Carso,1912,aperti,e penso alla consolazione dei grandi alberi aperti al vento . Penso avidamente al sole,ADJ,ADJ,aperti,aperto,,,,da_verificare,,True,False,False,1
+Il mio Carso,1912,m',libertà ; ai veri amici miei che m' amano e mi riconoscono in una stretta,PRON,PRON,m',mi,,,,da_verificare,,True,False,False,1
+Il mio Carso,1912,Essi,in una risata calma e piena . Essi sono sani e buoni . Penso alle,PRON,PRON,esso,essi,,,,da_verificare,,False,True,False,1
+Il mio Carso,1912,grembialone,"quattro cavalloni pezzati , o curvi nel grembialone",NOUN,NOUN,grembialoe ne,grembialone,,,,da_verificare,,False,True,False,1
+"Uno, nessuno e centomila",1926,Premendo,"il naso , in questa narice . Premendo , avverto un certo dolorino . Mia",VERB,VERB,Premendo,premere,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,sorrise,avverto un certo dolorino . Mia moglie sorrise e disse : – Credevo ti guardassi,VERB,VERB,sorrise,sorredere,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,Credevo,Mia moglie sorrise e disse : – Credevo ti guardassi da che parte ti pende,VERB,VERB,Credevo,credere,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,m’,parti della mia persona . Per cui m’ era stato facile ammettere e sostenere quel,PRON,PRON,m’,mi,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,deforme,avuto la sciagura di sortire un corpo deforme : che cioè sia da sciocchi invanire,ADJ,ADJ,deforme,deformo,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,stizzí,e inattesa di quel difetto perciò mi stizzí come un immeritato castigo . Vide forse,VERB,VERB,stizzí,stizzare,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,Vide,mi stizzí come un immeritato castigo . Vide forse mia moglie molto piú addentro di,VERB,VERB,Vide,vedere,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,aggiunse,"di me in quella mia stizza e aggiunse subito che , se riposavo nella certezza",VERB,VERB,aggiunse,aggiungere,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,levassi,"in tutto senza mende , me ne levassi pure , perché , come il naso",VERB,VERB,Levassi,levattare,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,maraviglia,"certo per dolore e avvilimento , la maraviglia che ne provai subito dopo la stizza",NOUN,NOUN,maraviglio,maraviglia,,,,da_verificare,,False,True,False,1
+"Uno, nessuno e centomila",1926,provai,"e avvilimento , la maraviglia che ne provai subito dopo la stizza , mia moglie",VERB,VERB,provai,provare,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,m’,"la stizza , mia moglie per consolarmi m’ esortò a non affliggermene poi tanto ,",PRON,PRON,m’,mi,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,affliggermene,"moglie per consolarmi m’ esortò a non affliggermene poi tanto , ché anche con essi",VERB,VERB,affliggermene,affliggere,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,ché,"esortò a non affliggermene poi tanto , ché anche con essi , tutto sommato ,",SCONJ,SCONJ,ché,poiché,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,essi,"affliggermene poi tanto , ché anche con essi , tutto sommato , rimanevo un bell’",PRON,PRON,esso,essi,,,,da_verificare,,False,True,False,1
+"Uno, nessuno e centomila",1926,Sfido,"sommato , rimanevo un bell’ uomo . Sfido a non irritarsi , ricevendo come generosa",VERB,VERB,sfido,sfidare,,,,da_verificare,,True,False,False,1
+"Uno, nessuno e centomila",1926,velenosissimo,"è stato prima negato . Schizzai un velenosissimo « grazie » e , sicuro d",ADJ,ADJ,velenosissimo,velenoso,,,,da_verificare,,True,False,False,1
+"Damiano, storia di una famiglia povera",1850,stiracchiate,"volumi , non so che strane e stiracchiate spiegazioni , le quali troppo danno a",ADJ,ADJ,stiracchiare,stiracchiato,,,,da_verificare,,False,False,False,0
+"Damiano, storia di una famiglia povera",1850,dirò,"Ma , per chi nol sapesse , dirò che il giovine innamorato , l' amico",VERB,VERB,dari,dire,,,,da_verificare,,False,False,False,0
+"Damiano, storia di una famiglia povera",1850,piacciono,"campestre nel cerchio delle mura , si piacciono non di rado di andar seguitando per",VERB,VERB,piacciere,piacere,,,,da_verificare,,False,False,False,0
+"Damiano, storia di una famiglia povera",1850,sottoposta,"invocar la protezione del Cielo sull' ampia sottoposta città . E la città , prima",ADJ,ADJ,sottoposto,sottoporre,,,,da_verificare,,False,False,False,0
+Cantoni il volontario,1870,animati,cui Dio abbellì la famiglia degli esseri animati su questa terra . Vi sono degli,ADJ,ADJ,animare,animato,,,,da_verificare,,False,False,False,0
+Cantoni il volontario,1870,dividerà,"amareggiasse l' anima tua , l' amico dividerà teco il suo pane e ti mostrerà",VERB,VERB,dividare,dividere,,,,da_verificare,,False,False,False,0
+Cantoni il volontario,1870,oppressi,Italia o la causa de ' popoli oppressi ; egli serviva l' Italia Nazione non,ADJ,ADJ,oppresso,opprimere,,,,da_verificare,,False,False,False,0
+Il bacio d'una morta,1886,nerissimi,"di capelli dorati : gli occhi aveva nerissimi e pieni di dolcezza , la carnagione",ADJ,ADJ,nerissimo,nero,,,,da_verificare,,False,False,False,0
+Il bacio d'una morta,1886,elegantissimo,"il personale snello , vestiva in modo elegantissimo . La sua compagna era piuttosto piccola",ADJ,ADJ,eleganto,elegante,,,,da_verificare,,False,False,False,0
+Il bacio d'una morta,1886,andaluse,"aveva il tipo bruno e procace delle andaluse . Capelli nerissimi , un poco ondati",NOUN,NOUN,andaluso,andalusa,,,,da_verificare,,False,False,False,0
+Il bacio d'una morta,1886,averne,". Poteva avere sedici anni , poteva averne venti : il sorriso era di una",VERB,VERB,avere ne,avere,,,,da_verificare,,False,False,False,0
+Il bacio d'una morta,1886,freschissima,"vivamente al compagno e con una voce freschissima , melodiosa : Dimentichi i nostri bagagli",ADJ,ADJ,freschissimo,fresco,,,,da_verificare,,False,False,False,0
+Il bacio d'una morta,1886,aprendo,giovine donna . Ah ! sì ripetè aprendo le labbra ad un sorriso delizioso tua,VERB,VERB,aprere,aprire,,,,da_verificare,,False,False,False,0
+La testa della vipera,1896,accaniti,", e i giuocatori , sempre più accaniti intorno al tappeto verde , chiedevano nuovi",ADJ,ADJ,accanite,accanito,,,,da_verificare,,False,False,False,0
+La testa della vipera,1896,voltò,", quasi gibbose . Quest' uomo si voltò bruscamente e saettò chi l' aveva tocco",VERB,VERB,voltare,volgere,,,,da_verificare,,False,False,False,0
+La testa della vipera,1896,venuti,? domandò egli ruvidamente . - Son venuti a cercare di lei da casa sua,VERB,VERB,venere,venire,,,,da_verificare,,False,False,False,0
+La testa della vipera,1896,voltò,fulve sopracciglia . E senz' altro si voltò di nuovo al tappeto verde . -,VERB,VERB,voltare,volgere,,,,da_verificare,,False,False,False,0
+La testa della vipera,1896,parlarle,di premura ... Quella donna vuole assolutamente parlarle . - Donna ! ... È una,VERB,VERB,parlare le,parlare,,,,da_verificare,,False,False,False,0
+La testa della vipera,1896,parlarle,"ha detto ? - Che aveva da parlarle , che premeva molto che la sentisse",VERB,VERB,parlare le,parlare,,,,da_verificare,,False,False,False,0
+La testa della vipera,1896,premeva,"- Che aveva da parlarle , che premeva molto che la sentisse subito subito .",VERB,VERB,premere,premerare,,,,da_verificare,,False,False,False,0
+La testa della vipera,1896,villose,non esitò più ; puntò le manaccie villose sulla tavola e si alzò collo stento,ADJ,ADJ,villosa,villoso,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,dirvi,"Parte prima Vorrei dirvi : Sono nato in carso , in",VERB,VERB,dire vi,dirvare,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,oche,"un cane spelacchiato e rauco , due oche infanghite sotto il ventre , una zappa",NOUN,NOUN,oca,ocare,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,dirvi,", canaletti di succo brunastro . Vorrei dirvi : Sono nato in Croazia , nella",VERB,VERB,dire vi,dirvare,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,roveri,"in Croazia , nella grande foresta di roveri . D' inverno tutto era bianco di",NOUN,NOUN,rovere,rovero,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,D',", nella grande foresta di roveri . D' inverno tutto era bianco di neve ,",ADP,ADP,di,da,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,dirvi,focolaio frignando per il freddo . Vorrei dirvi : Sono nato nella pianura morava e,VERB,VERB,dire vi,dirvare,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,colti,scelto gli amici fra i giovani più colti ; ma presto devo tornare in patria,ADJ,ADJ,colto,cogliere,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,confessi,"solitarie preoccupazioni . E' meglio ch' io confessi d' esservi fratello , anche se talvolta",VERB,VERB,confere,confettere,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,esservi,". E' meglio ch' io confessi d' esservi fratello , anche se talvolta io vi",VERB,VERB,essere vi,essere,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,senta,vi guardi trasognato e lontano e mi senta timido davanti alla vostra coltura e ai,VERB,VERB,sentere,sentire,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,state,", e non m' accorgo che voi state gustando la vostra intelligente bravura . E",AUX,AUX,stare,essere,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,divento,"la vostra intelligente bravura . E allora divento rosso e zitto , nell' angolo del",VERB,VERB,diventire,diventare,,,,da_verificare,,False,False,False,0
+Il mio Carso,1912,avi,"mie lontane origini sconosciute , ai miei avi aranti l' interminabile campo con lo spaccaterra",NOUN,NOUN,avo,ave,,,,da_verificare,,False,False,False,0
+"Uno, nessuno e centomila",1926,risposi,"specchio . – Niente , – le risposi , – mi guardo qua , dentro",VERB,VERB,risposare,rispondere,,,,da_verificare,,False,False,False,0
+"Uno, nessuno e centomila",1926,avverto,", in questa narice . Premendo , avverto un certo dolorino . Mia moglie sorrise",VERB,VERB,avvertare,avvertire,,,,da_verificare,,False,False,False,0
+"Uno, nessuno e centomila",1926,guardassi,sorrise e disse : – Credevo ti guardassi da che parte ti pende . Mi,VERB,VERB,guardassare,guardare,,,,da_verificare,,False,False,False,0
+"Uno, nessuno e centomila",1926,voltai,da che parte ti pende . Mi voltai come un cane a cui qualcuno avesse,VERB,VERB,voltare,volgere,,,,da_verificare,,False,False,False,0
+"Uno, nessuno e centomila",1926,accenti,"Le mie sopracciglia parevano sugli occhi due accenti circonflessi , ^ ^ , le mie",NOUN,NOUN,accente,accento,,,,da_verificare,,False,False,False,0
+"Uno, nessuno e centomila",1926,dovetti,un pochino . Dopo un attento esame dovetti riconoscere veri tutti questi difetti . E,AUX,AUX,dovettare,dovere,,,,da_verificare,,False,False,False,0

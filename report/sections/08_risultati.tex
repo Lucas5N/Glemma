@@ -1,0 +1,10 @@
+\section{Sintesi dei risultati e quadro comparativo}
+\label{sec:risultati}
+
+Integrando l'analisi sui 70 romanzi completi (con i periodi corretti in \textbf{E1b}) e gli esperimenti controllati \textbf{E1--E3}, emergono quattro evidenze empiriche consolidate:
+\begin{enumerate}
+    \item \textbf{Convergenza distribuzionale reale sull'intero corpus:} sui 70 romanzi completi, la distanza di Jensen-Shannon media è $0{,}2252$ per romanzo e $0{,}2028$ sull'aggregato; i primi 20 lemmi condividono una similarità di Jaccard media di $0{,}9057$ per documento ($0{,}8182$, pari a 18 su 22, sull'aggregato). Nei quattro periodi corretti (\texttt{T1}--\texttt{T4}), la distanza JS pesata per lunghezza oscilla in un intervallo ristretto tra $0{,}2141$ (\texttt{T1}) e $0{,}2272$ (\texttt{T2}).
+    \item \textbf{Sensibilità alle code lessicali:} la correlazione di Spearman sull'unione dei vocabolari ($0{,}3239$ aggregato) è fortemente penalizzata dalla coda di forme rare ed esclusive di spaCy (56.109 voci), mentre sul vocabolario condiviso la concordanza di rango è molto alta ($0{,}9155$).
+    \item \textbf{Accordo token-a-token robusto ma eterogeneo per POS:} sul campione stratificato \textbf{E2}, l'accordo su token non-punteggiatura è stabile attorno al 94,2\% (POS) e 93,2\% (lemma case-insensitive), ma crolla sui verbi (77,55\% sul lemma) e presenta una sensibile variazione diacronica a svantaggio dei testi più arcaici (1840--1879).
+    \item \textbf{Impatto delle scelte di armonizzazione:} l'inclusione delle preposizioni elise/arcaiche e la correzione della normalizzazione di punteggiatura e apostrofi (\texttt{v2}) dimezzano lo scarto residuo rispetto alla pipeline \texttt{v1} ($+1{,}71\% \rightarrow +0{,}85\%$ in E3).
+\end{enumerate}

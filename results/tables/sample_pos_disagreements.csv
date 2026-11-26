@@ -1,0 +1,128 @@
+title,reference_year,token,spacy_pos,stanza_pos,spacy_lemma,stanza_lemma
+"Damiano, storia di una famiglia povera",1850,Primo,PROPN,ADJ,Primo,primo
+"Damiano, storia di una famiglia povera",1850,popolar,NOUN,ADJ,popolar,popolar
+"Damiano, storia di una famiglia povera",1850,codesto,DET,ADJ,codesto,codesto
+"Damiano, storia di una famiglia povera",1850,storpiarono,NOUN,VERB,storpiarono,storpiare
+"Damiano, storia di una famiglia povera",1850,tarlati,ADJ,NOUN,tarlato,tarlato
+"Damiano, storia di una famiglia povera",1850,che,SCONJ,DET,che,che
+"Damiano, storia di una famiglia povera",1850,nol,AUX,PRON,nol,nol
+"Damiano, storia di una famiglia povera",1850,giovine,ADJ,NOUN,giovine,giovine
+"Damiano, storia di una famiglia povera",1850,innamorato,NOUN,ADJ,innamorato,innamorare
+"Damiano, storia di una famiglia povera",1850,dabben,NOUN,ADJ,dabbene,dabbeno
+"Damiano, storia di una famiglia povera",1850,po',NOUN,PRON,poco,poco
+"Damiano, storia di una famiglia povera",1850,po',NOUN,PRON,poco,poco
+"Damiano, storia di una famiglia povera",1850,verde,ADJ,NOUN,verde,verde
+"Damiano, storia di una famiglia povera",1850,quella,PRON,DET,quello,quello
+"Damiano, storia di una famiglia povera",1850,lor,CCONJ,DET,Lor,lor
+"Damiano, storia di una famiglia povera",1850,deserto,ADJ,NOUN,deserto,deserto
+"Damiano, storia di una famiglia povera",1850,scoglio,NOUN,ADJ,scoglio,scoglio
+"Damiano, storia di una famiglia povera",1850,Ora,ADV,PROPN,ora,ora
+"Damiano, storia di una famiglia povera",1850,abbandonato,ADJ,VERB,abbandonato,abbandonare
+"Damiano, storia di una famiglia povera",1850,leggiere,ADJ,NOUN,leggiero,leggiera
+"Damiano, storia di una famiglia povera",1850,vestiva,ADJ,VERB,vestivo,vestire
+"Damiano, storia di una famiglia povera",1850,aurea,NOUN,ADJ,aureo,aureo
+"Damiano, storia di una famiglia povera",1850,statua,ADJ,NOUN,statua,statua
+"Damiano, storia di una famiglia povera",1850,Cielo,NOUN,PROPN,Cielo,Cielo
+"Damiano, storia di una famiglia povera",1850,andava,VERB,AUX,andare,andare
+Cantoni il volontario,1870,I.,ADJ,PROPN,I.,I.
+Cantoni il volontario,1870,CANTONI,PROPN,NOUN,CANTONI,cantone
+Cantoni il volontario,1870,IL,PROPN,DET,IL,il
+Cantoni il volontario,1870,VOLONTARIO,PROPN,NOUN,VOLONTARIO,volontario
+Cantoni il volontario,1870,Ce,PRON,X,ce,ce
+Cantoni il volontario,1870,n',PRON,X,n',ne
+Cantoni il volontario,1870,vrai,VERB,X,vrare,vrai
+Cantoni il volontario,1870,fait,ADP,X,fait,fait
+Cantoni il volontario,1870,Nous,PROPN,X,Nous,nous
+Cantoni il volontario,1870,nous,PROPN,X,nous,nous
+Cantoni il volontario,1870,ne,PRON,X,ne,ne
+Cantoni il volontario,1870,Bello,PROPN,ADJ,Bello,bello
+Cantoni il volontario,1870,sì,ADV,INTJ,sì,sì
+Cantoni il volontario,1870,Dio,NOUN,PROPN,dio,Dio
+Cantoni il volontario,1870,sia,AUX,VERB,essere,essere
+Cantoni il volontario,1870,l',DET,PRON,il,lo
+Cantoni il volontario,1870,affideresti,NOUN,VERB,affideresta,affidere
+Cantoni il volontario,1870,fido,ADJ,NOUN,fido,fidare
+Cantoni il volontario,1870,ginocchia,ADJ,NOUN,ginocchio,ginocchio
+Cantoni il volontario,1870,implorandone,NOUN,VERB,implorandone,implorando
+Cantoni il volontario,1870,Fidente,ADJ,NOUN,Fidente,fidente
+Cantoni il volontario,1870,giammai,VERB,ADV,giammai,giammai
+Cantoni il volontario,1870,amareggiasse,ADJ,VERB,amareggiasso,amareggiare
+Cantoni il volontario,1870,teco,NOUN,ADV,teco,teco
+Cantoni il volontario,1870,Tale,DET,PRON,tale,tale
+Cantoni il volontario,1870,Nazione,NOUN,PROPN,nazione,Nazione
+Il bacio d'una morta,1886,morta,ADJ,NOUN,morto,morire
+Il bacio d'una morta,1886,giovani,NOUN,ADJ,giovane,giovane
+Il bacio d'una morta,1886,sposi,ADJ,NOUN,sposo,sposo
+Il bacio d'una morta,1886,femminea,NOUN,ADJ,femmineo,femmineo
+Il bacio d'una morta,1886,vestiva,ADJ,VERB,vestivo,vestire
+Il bacio d'una morta,1886,bruno,PROPN,ADJ,Bruno,bruno
+Il bacio d'una morta,1886,ondati,NOUN,VERB,ondato,ondare
+Il bacio d'una morta,1886,che,SCONJ,PRON,che,che
+Il bacio d'una morta,1886,tumide,NOUN,ADJ,tumido,tumido
+Il bacio d'una morta,1886,giovine,ADJ,NOUN,giovine,giovine
+Il bacio d'una morta,1886,loro,DET,PRON,loro,loro
+Il bacio d'una morta,1886,dappresso,NOUN,ADV,dappresso,dappresso
+Il bacio d'una morta,1886,cogli,DET,NOUN,cogli,cogliere
+Il bacio d'una morta,1886,che,SCONJ,PRON,che,che
+Il bacio d'una morta,1886,sì,ADV,INTJ,sì,sì
+Il bacio d'una morta,1886,perchè,SCONJ,ADV,perché,perché
+La testa della vipera,1896,seduto,NOUN,VERB,seduto,sedere
+La testa della vipera,1896,irto,ADJ,NOUN,irto,irto
+La testa della vipera,1896,lesina,PROPN,NOUN,lesina,lesina
+La testa della vipera,1896,ispalle,PROPN,NOUN,ispalle,ispalla
+La testa della vipera,1896,irritato,ADJ,VERB,irritato,irritare
+La testa della vipera,1896,cogli,ADP,VERB,cogli,cogliere
+La testa della vipera,1896,grigi,NOUN,ADJ,grigio,grigio
+La testa della vipera,1896,piccolissimi,PRON,ADJ,piccolo,piccolo
+La testa della vipera,1896,Son,PROPN,AUX,Son,essere
+La testa della vipera,1896,altro,ADJ,PRON,altro,altro
+La testa della vipera,1896,corrugò,NOUN,VERB,corrugò,corrugare
+La testa della vipera,1896,fulve,ADJ,NOUN,fulve,fulva
+La testa della vipera,1896,Scusi,INTJ,VERB,scusi,scusare
+La testa della vipera,1896,Piccola,PROPN,ADJ,Piccola,Piccola
+La testa della vipera,1896,cosa,PRON,NOUN,cosa,cosa
+La testa della vipera,1896,stento,NOUN,ADJ,stento,stento
+La testa della vipera,1896,Te,PROPN,PRON,Te,te
+La testa della vipera,1896,Lograve,PROPN,INTJ,Lograve,Lograve
+La testa della vipera,1896,Conservatemi,ADJ,VERB,Conservatemi,conservare
+La testa della vipera,1896,poche,DET,ADJ,poco,poco
+La testa della vipera,1896,col,ADP,DET,con il,colo
+La testa della vipera,1896,sommesso,NOUN,ADJ,sommesso,sommesso
+La testa della vipera,1896,impertinente,NOUN,ADJ,impertinente,impertinente
+La testa della vipera,1896,serva,VERB,NOUN,serva,serva
+La testa della vipera,1896,Vestiva,ADJ,VERB,Vestiva,vestire
+Il mio Carso,1912,carso,ADJ,NOUN,carso,carso
+Il mio Carso,1912,col,ADP,ADJ,con il,col
+Il mio Carso,1912,piove,ADJ,NOUN,piove,piovere
+Il mio Carso,1912,rauco,ADJ,NOUN,rauco,rauco
+Il mio Carso,1912,infanghite,VERB,ADJ,infanghire,infanghito
+Il mio Carso,1912,scolavano,ADJ,VERB,scolavano,scolare
+Il mio Carso,1912,brunastro,NOUN,ADJ,brunastro,brunastro
+Il mio Carso,1912,che,SCONJ,ADP,che,che
+Il mio Carso,1912,morava,VERB,ADJ,morare,moravo
+Il mio Carso,1912,credereste,ADJ,VERB,crederestere,credere
+Il mio Carso,1912,povero,ADJ,NOUN,povero,povero
+Il mio Carso,1912,italiano,NOUN,ADJ,italiano,italiano
+Il mio Carso,1912,ascolto,NOUN,VERB,ascolto,ascoltare
+"Uno, nessuno e centomila",1926,PRIMO,PROPN,ADJ,PRIMO,primo
+"Uno, nessuno e centomila",1926,Mia,PROPN,DET,Mia,mio
+"Uno, nessuno e centomila",1926,le,DET,PRON,il,le
+"Uno, nessuno e centomila",1926,Mia,NOUN,DET,Mia,mio
+"Uno, nessuno e centomila",1926,Guàrdatelo,NOUN,INTJ,Guàrdatelo,Guàrdatelo
+"Uno, nessuno e centomila",1926,Avevo,AUX,VERB,Avevo,avere
+"Uno, nessuno e centomila",1926,fin,ADP,ADV,fino,fino
+"Uno, nessuno e centomila",1926,cioè,ADV,CCONJ,cioè,cioè
+"Uno, nessuno e centomila",1926,sia,CCONJ,AUX,sia,essere
+"Uno, nessuno e centomila",1926,addentro,ADJ,VERB,addentro,addentrare
+"Uno, nessuno e centomila",1926,quella,PRON,DET,quello,quello
+"Uno, nessuno e centomila",1926,come,ADP,SCONJ,come,come
+"Uno, nessuno e centomila",1926,Che,PRON,DET,che,che
+"Uno, nessuno e centomila",1926,^,NOUN,PUNCT,^,^
+"Uno, nessuno e centomila",1926,^,X,PUNCT,^,^
+"Uno, nessuno e centomila",1926,una,DET,PRON,uno,uno
+"Uno, nessuno e centomila",1926,sí,AUX,INTJ,sí,sí
+"Uno, nessuno e centomila",1926,),X,PUNCT,),)
+"Uno, nessuno e centomila",1926,sommato,VERB,ADJ,sommare,sommare
+"Uno, nessuno e centomila",1926,Schizzai,PROPN,VERB,Schizzai,schizzare
+"Uno, nessuno e centomila",1926,grazie,NOUN,INTJ,grazie,grazie
+"Uno, nessuno e centomila",1926,d,ADP,NOUN,d,d

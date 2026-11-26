@@ -1,0 +1,35 @@
+check,expected,tolerance,status,matched_candidate,observed,note
+corpus.documents,70.0,0.0,OK,observed,observed=70,
+corpus.characters,33142275.0,0.0,OK,observed,observed=3.31423e+07,
+corpus.words,5486084.0,0.0,OK,observed,observed=5.48608e+06,
+extraction.median_abs_pct,1.611,0.001,OK,observed,observed=1.61099,cella 35 (mediana < media => outlier da front/back matter)
+extraction.mean_abs_pct,2.5108,0.001,OK,observed,observed=2.5108,cella 35 (mediana < media => outlier da front/back matter)
+extraction.max_abs_pct,24.3952,0.001,OK,observed,observed=24.3952,cella 35 (mediana < media => outlier da front/back matter)
+sample.pos_agreement_pct,94.28,0.006,OK,micro,micro=94.2844; macro=94.2722,accordo tra modelli (non accuracy)
+sample.lemma_exact_agreement_pct,92.44,0.006,OK,micro,micro=92.4392; macro=92.4642,accordo tra modelli (non accuracy)
+sample.lemma_casefold_agreement_pct,93.34,0.006,OK,micro,micro=93.3393; macro=93.379,accordo tra modelli (non accuracy)
+sample.unaligned_groups,139.0,0.0,OK,observed,observed=139,divergenze di tokenizzazione
+review.stanza_correct,18.0,0.0,OK,file,file=18,"revisione manuale (campione di 30, non rappresentativo)"
+review.spacy_correct,7.0,0.0,OK,file,file=7,"revisione manuale (campione di 30, non rappresentativo)"
+review.policy_dependent,2.0,0.0,OK,file,file=2,"revisione manuale (campione di 30, non rappresentativo)"
+review.both_wrong,2.0,0.0,OK,file,file=2,"revisione manuale (campione di 30, non rappresentativo)"
+review.out_of_scope_foreign_language,1.0,0.0,OK,file,file=1,"revisione manuale (campione di 30, non rappresentativo)"
+harmonization.before_spearman,0.4608,6e-05,OK,raw,punct_normalized=0.469972; raw=0.460784; notebook_hardcoded_cell106=0.4608,
+harmonization.before_js_distance,0.3427,6e-05,OK,raw,punct_normalized=0.338058; raw=0.342672; notebook_hardcoded_cell106=0.342667,il riferimento 'JS divergence' coincide con la media della DISTANZA
+harmonization.before_top20_jaccard,0.7705314009661836,6e-05,OK,punct_normalized,punct_normalized=0.770531; raw=0.770531; notebook_hardcoded_cell106=0.770531,"i valori hard-coded della cella 106 danno 0,7705, non 0,7833"
+harmonization.after_spearman,0.5975,6e-05,OK,after,after=0.597505,
+harmonization.after_js_distance,0.2837,6e-05,OK,distance,distance=0.283664; divergence(d^2)=0.0810163,
+harmonization.after_top20_jaccard,0.9076479076479076,6e-05,OK,after,after=0.907648,
+harmonization.all_spearman_improved[punct_normalized],1.0,0.0,OK,bool,bool=1,tutti e sei i documenti migliorano
+harmonization.all_js_reduced[punct_normalized],1.0,0.0,OK,bool,bool=1,
+harmonization.all_spearman_improved[raw],1.0,0.0,OK,bool,bool=1,tutti e sei i documenti migliorano
+harmonization.all_js_reduced[raw],1.0,0.0,OK,bool,bool=1,
+frequencies.raw_spacy_total,2006.0,0.0,OK,raw,raw=2006; punct_normalized=2006,
+frequencies.raw_stanza_total,2129.0,0.0,OK,raw,raw=2129; punct_normalized=2129,
+frequencies.raw_total_difference,123.0,0.0,OK,raw,raw=123; punct_normalized=123,
+frequencies.harmonized_spacy_total,2006.0,0.0,OK,harmonized,harmonized=2006,
+frequencies.harmonized_stanza_total,2027.0,0.0,OK,harmonized,harmonized=2027,
+frequencies.harmonized_total_difference,21.0,0.0,OK,harmonized,harmonized=21,
+preposition.mapping_matches,104.0,0.0,OK,sequence_index_matches,stanza_pairs_matched=102; sequence_index_matches=104,cella 118 / 119 (104/104 attesi)
+preposition.mapping_total,104.0,0.0,OK,spacy_sequence_count,stanza_pairs=102; spacy_sequence_count=104,
+preposition.offsets_all_valid,0.0,0.0,OK,invalid,invalid=0,

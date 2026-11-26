@@ -1,0 +1,8 @@
+\appendix
+\section{Configurazione hardware, software e riproducibilità}
+\label{app:config}
+Tutte le elaborazioni documentate sono state condotte in ambiente Linux (\texttt{x86\_64}) su GPU NVIDIA GeForce RTX 5060 Laptop con Python 3.12.16, \texttt{spacy==3.8.18} (\texttt{it\_core\_news\_lg==3.8.0}), \texttt{stanza==1.15.0}, \texttt{torch==2.15.0}, \texttt{lxml==6.1.3}, \texttt{pandas==3.1.0}, \texttt{numpy==2.5.4} e \texttt{scipy==1.18.1}. La suite di verifica comprende 13 test unitari e di integrazione in \texttt{tests/}, eseguibili senza accesso ai modelli GPU né al corpus completo tramite \texttt{.venv/bin/pytest -v}.
+
+\section{Architettura modulare e provenienza degli artefatti}
+\label{app:architettura}
+Il codice è organizzato nel package \texttt{src/glemma/} (\texttt{config}, \texttt{corpus}, \texttt{nlp}, \texttt{sample}, \texttt{harmonization}, \texttt{metrics}, \texttt{checkpoint}, \texttt{reporting}, \texttt{experiments}, \texttt{cli}) con wrapper retrocompatibile \texttt{src/glemma.py}. La tracciabilità completa tra file sorgenti, hash SHA-256, versioni e run sperimentali è registrata in \texttt{results/manifest.json}. I file di revisione manuale storica (\texttt{lemma\_divergences\_manual\_review.csv} e \texttt{lemma\_review\_sample\_30.csv}) risultano invariati con hash SHA-256 verificati (\texttt{f6277f02...} e \texttt{7b322b29...}).

@@ -1,0 +1,2 @@
+novels,complete_corpus,spacy_total,stanza_total,spearman_rho,spearman_p,top20_shared,top20_jaccard,js_distance,js_divergence
+70,True,5555630,5651610,0.32387114448622467,0.0,18,0.8181818181818182,0.20278932298360217,0.04112350951614772

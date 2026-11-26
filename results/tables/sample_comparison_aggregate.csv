@@ -1,0 +1,4 @@
+metric,micro_pct,macro_pct,aligned_tokens,note
+pos,94.28442844284429,94.27222158192636,2222,"accordo tra modelli, NON accuracy rispetto a un gold standard"
+lemma_exact,92.43924392439244,92.46417305580937,2222,"accordo tra modelli, NON accuracy rispetto a un gold standard"
+lemma_casefold,93.33933393339335,93.37900417651763,2222,"accordo tra modelli, NON accuracy rispetto a un gold standard"

@@ -1,0 +1,7 @@
+title,spacy_offsets_checked,spacy_offsets_valid,stanza_pairs,stanza_pairs_matched,spacy_sequence_count,stanza_sequence_count,sequence_index_matches,exact_sequence_match
+"Damiano, storia di una famiglia povera",389,389,25,25,25,25,25,True
+Cantoni il volontario,390,390,25,25,25,25,25,True
+Il bacio d'una morta,374,374,13,13,13,13,13,True
+La testa della vipera,411,411,13,13,14,14,14,True
+Il mio Carso,395,395,19,19,20,20,20,True
+"Uno, nessuno e centomila",416,416,7,7,7,7,7,True

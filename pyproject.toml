@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=84.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glemma"
+version = "0.2.0"
+description = "Confronto metodologico e quantitativo tra spaCy e Stanza su testi letterari italiani (ELTeC-ita)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "lxml==6.1.3",
+    "matplotlib==3.11.2",
+    "numpy==2.5.4",
+    "pandas==3.1.0",
+    "scipy==1.18.1",
+    "seaborn==0.13.2",
+    "spacy==3.8.18",
+    "stanza==1.15.0",
+    "torch==2.15.0",
+    "tqdm==4.70.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+]
+
+[project.scripts]
+glemma = "glemma.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

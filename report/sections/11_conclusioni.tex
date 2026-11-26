@@ -1,0 +1,6 @@
+\section{Conclusioni e sviluppi futuri}
+\label{sec:conclusioni}
+
+La revisione completa del progetto \textbf{GLemma} ha trasformato una pipeline monolitica esplorativa in un pacchetto Python modulare, testabile (13/13 test automatizzati), riproducibile e compatibile con i checkpoint esistenti. L'audit scientifico ha inoltre chiarito la natura effettiva dei risultati sull'intero corpus ELTeC-ita (5,56M vs 5,65M occorrenze), individuando con precisione le cause tecniche e linguistiche delle discrepanze (preposizioni elise/arcaiche, clitici verbali, asimmetrie di normalizzazione e anomalie nei metadati).
+
+Come sviluppi futuri si individuano tre direzioni immediate: (1) l'annotazione umana completa del foglio stratificato \textbf{E4} (360 casi, comprensivo di doppia annotazione per calcolare il $\kappa$ di Cohen e l'accuratezza reale stimata con intervalli di confidenza); (2) l'eventuale esecuzione integrale della pipeline \texttt{v2} (abilitata dall'accelerazione \textbf{D1} $2{,}1\times$ su spaCy) con armonizzazione estesa a preposizioni elise, \textit{col}/\textit{coi} e clitici verbali MWT in una directory dedicata; (3) l'estensione del confronto a modelli basati su transformer o addestrati su varietà diacroniche di italiano letterario.

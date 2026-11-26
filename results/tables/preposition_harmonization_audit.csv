@@ -1,0 +1,13 @@
+title,model,original_tokens,harmonized_units,articulated_prepositions,distinct_canonical_forms
+"Damiano, storia di una famiglia povera",spaCy,389,389,25,12
+"Damiano, storia di una famiglia povera",Stanza,419,394,25,12
+Cantoni il volontario,spaCy,390,390,25,13
+Cantoni il volontario,Stanza,419,394,25,13
+Il bacio d'una morta,spaCy,374,374,13,9
+Il bacio d'una morta,Stanza,389,376,13,9
+La testa della vipera,spaCy,411,411,14,8
+La testa della vipera,Stanza,425,412,14,8
+Il mio Carso,spaCy,395,395,20,13
+Il mio Carso,Stanza,417,398,20,13
+"Uno, nessuno e centomila",spaCy,416,416,7,6
+"Uno, nessuno e centomila",Stanza,426,419,7,6

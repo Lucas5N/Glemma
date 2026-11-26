@@ -1,0 +1,441 @@
+{
+  "generated_at": "2026-11-04T13:22:31",
+  "script_version": "1",
+  "python": "3.12.16",
+  "versions": {
+    "spacy": "3.8.18",
+    "spacy_model": "3.8.0",
+    "stanza": "1.15.0"
+  },
+  "arguments": {
+    "project_dir": null,
+    "reextract": false,
+    "skip_sample": false,
+    "skip_full_corpus": true,
+    "skip_figures": false,
+    "max_docs": 0,
+    "download_models": false,
+    "log_level": "INFO"
+  },
+  "config_hash": null,
+  "texts_source": "jsonl+xml_verified",
+  "checkpoint": null,
+  "review_files": {
+    "status": {
+      "lemma_divergences_manual_review.csv": "preservato (non modificato)",
+      "lemma_review_sample_30.csv": "preservato (non modificato)"
+    },
+    "sha256_before": {
+      "lemma_divergences_manual_review.csv": "f6277f026669485f556b41e3061df0ee1c904ba8ed5dc37a5edfb9cb4e95115b",
+      "lemma_review_sample_30.csv": "7b322b29061c024fd848d1ba974bd96d6b75f5d864ae5644fdde6d7eb4912c1b"
+    },
+    "sha256_after": {
+      "lemma_divergences_manual_review.csv": "f6277f026669485f556b41e3061df0ee1c904ba8ed5dc37a5edfb9cb4e95115b",
+      "lemma_review_sample_30.csv": "7b322b29061c024fd848d1ba974bd96d6b75f5d864ae5644fdde6d7eb4912c1b"
+    }
+  },
+  "stages": [
+    {
+      "stage": "corpus: caricamento, estrazione, catalogo, controlli",
+      "status": "ok",
+      "error": "",
+      "seconds": 0.4
+    },
+    {
+      "stage": "corpus: diagnostica dell'estrazione",
+      "status": "ok",
+      "error": "",
+      "seconds": 0.6
+    },
+    {
+      "stage": "campione: annotazione spaCy/Stanza",
+      "status": "ok",
+      "error": "",
+      "seconds": 6.1
+    },
+    {
+      "stage": "campione: confronto, divergenze, revisione manuale",
+      "status": "ok",
+      "error": "",
+      "seconds": 0.6
+    },
+    {
+      "stage": "campione: frequenze lessicali e metriche",
+      "status": "ok",
+      "error": "",
+      "seconds": 0.0
+    },
+    {
+      "stage": "campione: preposizioni articolate e armonizzazione",
+      "status": "ok",
+      "error": "",
+      "seconds": 0.0
+    },
+    {
+      "stage": "grafici",
+      "status": "ok",
+      "error": "",
+      "seconds": 0.5
+    }
+  ],
+  "reference_checks": [
+    {
+      "check": "corpus.documents",
+      "expected": 70.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "observed",
+      "observed": "observed=70",
+      "note": ""
+    },
+    {
+      "check": "corpus.characters",
+      "expected": 33142275.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "observed",
+      "observed": "observed=3.31423e+07",
+      "note": ""
+    },
+    {
+      "check": "corpus.words",
+      "expected": 5486084.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "observed",
+      "observed": "observed=5.48608e+06",
+      "note": ""
+    },
+    {
+      "check": "extraction.median_abs_pct",
+      "expected": 1.611,
+      "tolerance": 0.001,
+      "status": "OK",
+      "matched_candidate": "observed",
+      "observed": "observed=1.61099",
+      "note": "cella 35 (mediana < media => outlier da front/back matter)"
+    },
+    {
+      "check": "extraction.mean_abs_pct",
+      "expected": 2.5108,
+      "tolerance": 0.001,
+      "status": "OK",
+      "matched_candidate": "observed",
+      "observed": "observed=2.5108",
+      "note": "cella 35 (mediana < media => outlier da front/back matter)"
+    },
+    {
+      "check": "extraction.max_abs_pct",
+      "expected": 24.3952,
+      "tolerance": 0.001,
+      "status": "OK",
+      "matched_candidate": "observed",
+      "observed": "observed=24.3952",
+      "note": "cella 35 (mediana < media => outlier da front/back matter)"
+    },
+    {
+      "check": "sample.pos_agreement_pct",
+      "expected": 94.28,
+      "tolerance": 0.006,
+      "status": "OK",
+      "matched_candidate": "micro",
+      "observed": "micro=94.2844; macro=94.2722",
+      "note": "accordo tra modelli (non accuracy)"
+    },
+    {
+      "check": "sample.lemma_exact_agreement_pct",
+      "expected": 92.44,
+      "tolerance": 0.006,
+      "status": "OK",
+      "matched_candidate": "micro",
+      "observed": "micro=92.4392; macro=92.4642",
+      "note": "accordo tra modelli (non accuracy)"
+    },
+    {
+      "check": "sample.lemma_casefold_agreement_pct",
+      "expected": 93.34,
+      "tolerance": 0.006,
+      "status": "OK",
+      "matched_candidate": "micro",
+      "observed": "micro=93.3393; macro=93.379",
+      "note": "accordo tra modelli (non accuracy)"
+    },
+    {
+      "check": "sample.unaligned_groups",
+      "expected": 139.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "observed",
+      "observed": "observed=139",
+      "note": "divergenze di tokenizzazione"
+    },
+    {
+      "check": "review.stanza_correct",
+      "expected": 18.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "file",
+      "observed": "file=18",
+      "note": "revisione manuale (campione di 30, non rappresentativo)"
+    },
+    {
+      "check": "review.spacy_correct",
+      "expected": 7.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "file",
+      "observed": "file=7",
+      "note": "revisione manuale (campione di 30, non rappresentativo)"
+    },
+    {
+      "check": "review.policy_dependent",
+      "expected": 2.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "file",
+      "observed": "file=2",
+      "note": "revisione manuale (campione di 30, non rappresentativo)"
+    },
+    {
+      "check": "review.both_wrong",
+      "expected": 2.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "file",
+      "observed": "file=2",
+      "note": "revisione manuale (campione di 30, non rappresentativo)"
+    },
+    {
+      "check": "review.out_of_scope_foreign_language",
+      "expected": 1.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "file",
+      "observed": "file=1",
+      "note": "revisione manuale (campione di 30, non rappresentativo)"
+    },
+    {
+      "check": "harmonization.before_spearman",
+      "expected": 0.4608,
+      "tolerance": 6e-05,
+      "status": "OK",
+      "matched_candidate": "raw",
+      "observed": "punct_normalized=0.469972; raw=0.460784; notebook_hardcoded_cell106=0.4608",
+      "note": ""
+    },
+    {
+      "check": "harmonization.before_js_distance",
+      "expected": 0.3427,
+      "tolerance": 6e-05,
+      "status": "OK",
+      "matched_candidate": "raw",
+      "observed": "punct_normalized=0.338058; raw=0.342672; notebook_hardcoded_cell106=0.342667",
+      "note": "il riferimento 'JS divergence' coincide con la media della DISTANZA"
+    },
+    {
+      "check": "harmonization.before_top20_jaccard",
+      "expected": 0.7705314009661836,
+      "tolerance": 6e-05,
+      "status": "OK",
+      "matched_candidate": "punct_normalized",
+      "observed": "punct_normalized=0.770531; raw=0.770531; notebook_hardcoded_cell106=0.770531",
+      "note": "i valori hard-coded della cella 106 danno 0,7705, non 0,7833"
+    },
+    {
+      "check": "harmonization.after_spearman",
+      "expected": 0.5975,
+      "tolerance": 6e-05,
+      "status": "OK",
+      "matched_candidate": "after",
+      "observed": "after=0.597505",
+      "note": ""
+    },
+    {
+      "check": "harmonization.after_js_distance",
+      "expected": 0.2837,
+      "tolerance": 6e-05,
+      "status": "OK",
+      "matched_candidate": "distance",
+      "observed": "distance=0.283664; divergence(d^2)=0.0810163",
+      "note": ""
+    },
+    {
+      "check": "harmonization.after_top20_jaccard",
+      "expected": 0.9076479076479076,
+      "tolerance": 6e-05,
+      "status": "OK",
+      "matched_candidate": "after",
+      "observed": "after=0.907648",
+      "note": ""
+    },
+    {
+      "check": "harmonization.all_spearman_improved[punct_normalized]",
+      "expected": 1.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "bool",
+      "observed": "bool=1",
+      "note": "tutti e sei i documenti migliorano"
+    },
+    {
+      "check": "harmonization.all_js_reduced[punct_normalized]",
+      "expected": 1.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "bool",
+      "observed": "bool=1",
+      "note": ""
+    },
+    {
+      "check": "harmonization.all_spearman_improved[raw]",
+      "expected": 1.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "bool",
+      "observed": "bool=1",
+      "note": "tutti e sei i documenti migliorano"
+    },
+    {
+      "check": "harmonization.all_js_reduced[raw]",
+      "expected": 1.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "bool",
+      "observed": "bool=1",
+      "note": ""
+    },
+    {
+      "check": "frequencies.raw_spacy_total",
+      "expected": 2006.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "raw",
+      "observed": "raw=2006; punct_normalized=2006",
+      "note": ""
+    },
+    {
+      "check": "frequencies.raw_stanza_total",
+      "expected": 2129.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "raw",
+      "observed": "raw=2129; punct_normalized=2129",
+      "note": ""
+    },
+    {
+      "check": "frequencies.raw_total_difference",
+      "expected": 123.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "raw",
+      "observed": "raw=123; punct_normalized=123",
+      "note": ""
+    },
+    {
+      "check": "frequencies.harmonized_spacy_total",
+      "expected": 2006.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "harmonized",
+      "observed": "harmonized=2006",
+      "note": ""
+    },
+    {
+      "check": "frequencies.harmonized_stanza_total",
+      "expected": 2027.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "harmonized",
+      "observed": "harmonized=2027",
+      "note": ""
+    },
+    {
+      "check": "frequencies.harmonized_total_difference",
+      "expected": 21.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "harmonized",
+      "observed": "harmonized=21",
+      "note": ""
+    },
+    {
+      "check": "preposition.mapping_matches",
+      "expected": 104.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "sequence_index_matches",
+      "observed": "stanza_pairs_matched=102; sequence_index_matches=104",
+      "note": "cella 118 / 119 (104/104 attesi)"
+    },
+    {
+      "check": "preposition.mapping_total",
+      "expected": 104.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "spacy_sequence_count",
+      "observed": "stanza_pairs=102; spacy_sequence_count=104",
+      "note": ""
+    },
+    {
+      "check": "preposition.offsets_all_valid",
+      "expected": 0.0,
+      "tolerance": 0.0,
+      "status": "OK",
+      "matched_candidate": "invalid",
+      "observed": "invalid=0",
+      "note": ""
+    }
+  ],
+  "interpretation_notes": [
+    "Accordo tra modelli != accuracy: non c'e' un gold standard.",
+    "Le 30 revisioni manuali non sono un campione statisticamente rappresentativo.",
+    "js_distance e' la distanza di Jensen-Shannon (base 2); js_divergence = distance**2.",
+    "Campione: ADP+DET di Stanza ricomposti anche tra frasi (cella 102); corpus intero: solo nella stessa frase e con normalizzazione della punteggiatura dei lemmi (cella 125)."
+  ],
+  "outputs": [
+    "results/figures/fig_corpus_extraction.png",
+    "results/figures/fig_harmonization_effect.png",
+    "results/figures/fig_manual_review.png",
+    "results/figures/fig_sample_agreement.png",
+    "results/tables/corpus_size_summary.csv",
+    "results/tables/extraction_outliers.csv",
+    "results/tables/extraction_outliers_tei_elements.csv",
+    "results/tables/extraction_word_difference_summary.csv",
+    "results/tables/front_back_structure.csv",
+    "results/tables/harmonization_before_after_punct_normalized.csv",
+    "results/tables/harmonization_before_after_raw.csv",
+    "results/tables/harmonization_summary.csv",
+    "results/tables/harmonized_frequency_summary.csv",
+    "results/tables/harmonized_metrics.csv",
+    "results/tables/manual_review_summary.csv",
+    "results/tables/negative_outliers_word_counts.csv",
+    "results/tables/pilot_document_summary.csv",
+    "results/tables/pilot_pos_distribution.csv",
+    "results/tables/preposition_alignment_pairs.csv",
+    "results/tables/preposition_audit.csv",
+    "results/tables/preposition_harmonization_audit.csv",
+    "results/tables/preposition_mapping_validation.csv",
+    "results/tables/preposition_transformations_sample.csv",
+    "results/tables/reference_validation.csv",
+    "results/tables/sample_aligned_tokens.csv",
+    "results/tables/sample_comparison_aggregate.csv",
+    "results/tables/sample_comparison_by_document.csv",
+    "results/tables/sample_divergence_classification.csv",
+    "results/tables/sample_divergences_by_document.csv",
+    "results/tables/sample_frequency_metrics_normalized.csv",
+    "results/tables/sample_frequency_metrics_raw.csv",
+    "results/tables/sample_frequency_summary_normalized.csv",
+    "results/tables/sample_frequency_summary_raw.csv",
+    "results/tables/sample_lemma_disagreements.csv",
+    "results/tables/sample_lemma_divergence_pairs.csv",
+    "results/tables/sample_lemma_divergence_priority.csv",
+    "results/tables/sample_lemma_divergences_context.csv",
+    "results/tables/sample_lemma_exclusive_lemmas_raw.csv",
+    "results/tables/sample_lemma_exclusive_summary_raw.csv",
+    "results/tables/sample_lemma_top_differences_raw.csv",
+    "results/tables/sample_pos_disagreements.csv",
+    "results/tables/sample_punctuation_audit.csv",
+    "results/tables/sample_tokenization_divergences.csv",
+    "results/tables/section_word_counts.csv"
+  ]
+}

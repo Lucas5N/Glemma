@@ -1,0 +1,61 @@
+title,lemma,spacy_frequency,stanza_frequency,frequency_difference
+"Damiano, storia di una famiglia povera",il,17,48,31
+"Damiano, storia di una famiglia povera",di,25,44,19
+"Damiano, storia di una famiglia povera",di il,17,0,-17
+"Damiano, storia di una famiglia povera",in,6,13,7
+"Damiano, storia di una famiglia povera",in il,7,0,-7
+"Damiano, storia di una famiglia povera",da,1,4,3
+"Damiano, storia di una famiglia povera",da il,3,0,-3
+"Damiano, storia di una famiglia povera",a,4,6,2
+"Damiano, storia di una famiglia povera",a il,2,0,-2
+"Damiano, storia di una famiglia povera",de,2,0,-2
+Cantoni il volontario,il,36,60,24
+Cantoni il volontario,di,8,21,13
+Cantoni il volontario,di il,11,0,-11
+Cantoni il volontario,a,2,10,8
+Cantoni il volontario,a il,8,0,-8
+Cantoni il volontario,avere,0,2,2
+Cantoni il volontario,da,0,2,2
+Cantoni il volontario,da il,2,0,-2
+Cantoni il volontario,de,2,0,-2
+Cantoni il volontario,in,2,4,2
+Il bacio d'una morta,il,27,41,14
+Il bacio d'una morta,a,3,6,3
+Il bacio d'una morta,a il,3,0,-3
+Il bacio d'una morta,da,4,7,3
+Il bacio d'una morta,da il,3,0,-3
+Il bacio d'una morta,di,15,18,3
+Il bacio d'una morta,di il,3,0,-3
+Il bacio d'una morta,su,0,2,2
+Il bacio d'una morta,su il,2,0,-2
+Il bacio d'una morta,ah,1,0,-1
+La testa della vipera,il,13,28,15
+La testa della vipera,a,3,9,6
+La testa della vipera,a il,6,0,-6
+La testa della vipera,di,19,23,4
+La testa della vipera,di il,4,0,-4
+La testa della vipera,da,5,8,3
+La testa della vipera,da il,3,0,-3
+La testa della vipera,parlare,0,2,2
+La testa della vipera,parlare le,2,0,-2
+La testa della vipera,volgere,0,2,2
+Il mio Carso,il,18,38,20
+Il mio Carso,a,5,14,9
+Il mio Carso,a il,9,0,-9
+Il mio Carso,da,1,5,4
+Il mio Carso,in,7,11,4
+Il mio Carso,in il,4,0,-4
+Il mio Carso,da il,3,0,-3
+Il mio Carso,dire vi,3,0,-3
+Il mio Carso,dirvare,0,3,3
+Il mio Carso,essere,9,12,3
+"Uno, nessuno e centomila",il,17,25,8
+"Uno, nessuno e centomila",mi,6,10,4
+"Uno, nessuno e centomila",di,5,8,3
+"Uno, nessuno e centomila",di il,3,0,-3
+"Uno, nessuno e centomila",in,3,6,3
+"Uno, nessuno e centomila",in il,3,0,-3
+"Uno, nessuno e centomila",a,4,6,2
+"Uno, nessuno e centomila",a il,2,0,-2
+"Uno, nessuno e centomila",mia,2,0,-2
+"Uno, nessuno e centomila",mio,10,12,2

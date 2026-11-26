@@ -1,0 +1,2 @@
+filename,title,spacy_tokens,stanza_tokens,aligned_tokens,unaligned_groups,pos_agreement,lemma_agreement,lemma_casefold_agreement,pos_disagreements,lemma_disagreements,case_only_differences,spacy_distinct_lemmas,stanza_distinct_lemmas,stanza_X_tokens,stanza_words_without_offsets,note
+IT18420_Manzoni_Promessi-Sposi,Promessi Sposi,374,381,358,12,0.8994413407821229,0.8715083798882681,0.8910614525139665,36,46,7,215,209,4,0,pilot: token spaCy senza spazi; non incluso nei 6 romanzi del campione

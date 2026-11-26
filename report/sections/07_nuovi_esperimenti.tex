@@ -1,0 +1,74 @@
+\section{Nuovi esperimenti di approfondimento (D1, E1--E4)}
+\label{sec:nuovi_esperimenti}
+
+Per colmare i limiti del campione preliminare (6 soli incipit) e quantificare le cause linguistiche delle divergenze sull'intero corpus senza alterare gli artefatti storici, sono stati progettati ed eseguiti quattro esperimenti isolati in \texttt{results/experiments/}.
+
+\subsection{Benchmark ingegneristico su spaCy (D1) e audit XML inline (E1c)}
+Su 9 testi rappresentativi (174.468 caratteri, inclusi 3 romanzi completi), la disabilitazione dei componenti inutilizzati \texttt{ner} e \texttt{parser} in spaCy (\texttt{D1}) produce un output \textbf{identico bit-a-bit} (0 differenze di conteggio token, POS e lemma) con una velocità superiore di \textbf{2,109$\times$} (da 3,92~s a 1,86~s). Parallelamente, la scansione su tutti i 70 XML (\texttt{E1c}) rileva appena 124 punti di potenziale spezzatura intraparola causati da \texttt{" ".join(body.itertext())} su tag inline (\texttt{<emph>}, \texttt{<hi>}, \texttt{<foreign>}), pari a meno dello 0,0025\% del corpus.
+
+\subsection{Campione stratificato esteso su tutti i 70 romanzi (E2)}
+Per stimare l'accordo token-a-token con margine d'errore $\le 0{,}5\%$ al 95\% di confidenza tenendo conto del clustering intra-documento ($\text{DEFF} \approx 2{,}5\text{--}3$, fabbisogno $\ge 25.000\text{--}30.000$ token), sono state estratte da \textbf{tutti i 70 romanzi} due finestre interne da 2.000 caratteri troncate a confine di parola (al 25\% e al 65\% della lunghezza del testo), per un totale di \textbf{140 estratti} (287.769 caratteri, 48.390 token spaCy e 51.265 token Stanza escludendo la punteggiatura).
+
+Su \textbf{45.204 token non-PUNCT allineati} (copertura spaCy del 93,42\%, 3.075 gruppi non allineati), l'accordo micro è del \textbf{94,23\% sul POS}, del \textbf{92,53\% sul lemma esatto} e del \textbf{93,25\% sul lemma case-insensitive} (salendo a 95,16\% POS e 94,35\% lemma CI se si include \texttt{PUNCT}). L'analisi per periodo storico corretto (Tabella~\ref{tab:e2_period} e Figura~\ref{fig:e2_diachronic}) evidenzia un incremento di accordo dai romanzi ottocenteschi (\texttt{1840--1859}: 92,90\% POS, 91,99\% lemma CI) a quelli tra fine Ottocento e primo Novecento (\texttt{1880--1926}: 94,52--95,06\% POS, circa 93,56\% lemma CI). Le differenze tra prima e seconda finestra interna risultano trascurabili (94,09\% vs 94,35\% POS; 93,38\% vs 93,14\% lemma CI).
+
+\begin{table}[H]
+\centering
+\caption{Esperimento E2: accordo token-a-token (esclusa punteggiatura) per periodo storico corretto.}
+\label{tab:e2_period}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Periodo corretto} & \textbf{Romanzi} & \textbf{Allineati} & \textbf{Copertura} & \textbf{POS agr.} & \textbf{Lemma CI agr.} \\
+\midrule
+1840--1859 (T1) & 6 & 3.956 & 93,35\% & 92,90\% & 91,99\% \\
+1860--1879 (T2) & 17 & 10.751 & 92,53\% & 93,15\% & 92,82\% \\
+1880--1899 (T3) & 23 & 14.785 & 93,45\% & 95,06\% & 93,55\% \\
+1900--1926 (T4) & 24 & 15.712 & 94,02\% & 94,52\% & 93,58\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La scomposizione per categoria grammaticale (Figura~\ref{fig:e2_upos}) mette in luce un risultato centrale: mentre \texttt{ADP} (99,63\%), \texttt{CCONJ} (99,75\%), \texttt{DET} (98,73\%), \texttt{ADV} (98,51\%) e \texttt{NOUN} (95,06\%) mostrano altissima convergenza, sui \textbf{\texttt{VERB}} (6.649 token, 14,7\% del campione) l'accordo di lemma crolla al \textbf{77,55\%}, su \texttt{ADJ} (3.281 token) l'accordo POS scende all'86,96\% (confusione sistematica \texttt{ADJ}/\texttt{NOUN} e \texttt{VERB}/\texttt{ADJ} sui participi) e su \texttt{PROPN} la quasi totalità dei disaccordi riguarda le maiuscole (91,10\% esatto vs 99,18\% case-insensitive). Dei 3.075 gruppi non allineati, il 74,41\% (2.288) riguarda preposizioni articolate/elise, il 14,86\% (457) verbi enclitici MWT e l'8,78\% (270) apostrofi e punteggiatura.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_e2_upos_agreement.png}
+\caption{Esperimento E2: accordo POS e lemma case-insensitive per categoria UPOS (classi con $\ge 150$ token).}
+\label{fig:e2_upos}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.96\textwidth]{fig_e2_diachronic_and_unaligned.png}
+\caption{Andamento diacronico su periodi corretti (sinistra) e cause dei gruppi non allineati (destra).}
+\label{fig:e2_diachronic}
+\end{figure}
+
+\subsection{Analisi di sensibilità dell'armonizzazione (E3) e protocollo Gold Standard (E4)}
+L'esperimento \textbf{E3} valuta sei configurazioni incrementali sulle annotazioni salvate dei 140 estratti (Tabella~\ref{tab:e3} e Figura~\ref{fig:e3}): passando dalla configurazione grezza (\texttt{0\_raw}) alla policy del corpus \texttt{v1} lo scarto quantitativo scende dal $+5{,}94\%$ ($2.873$ token) al $+1{,}71\%$ ($826$ token); estendendo la regola alle preposizioni elise/arcaiche e ai derivati di \textit{con}/\textit{per} (\texttt{4\_prep\_v2\_no\_pos\_guard}) lo scarto si dimezza ulteriormente a \textbf{$+0{,}85\%$ (410 token)}, portando lo Spearman medio per romanzo a $0{,}6728$ e riducendo la distanza JS aggregata a $0{,}2203$. L'aggiunta di un filtro rigoroso \texttt{pos == "ADP"} sulle forme singole (\texttt{5\_prep\_v2\_pos\_guard}) peggiora leggermente la convergenza ($0{,}6542$), poiché blocca la normalizzazione quando spaCy assegna erroneamente un POS diverso da \texttt{ADP} a forme articolate reali.
+
+Infine, per superare il limite dell'assenza di una verità di riferimento (\textbf{E4}), è stato predisposto il protocollo e il foglio stratificato \texttt{data/annotations/gold\_standard\_template.csv} da 360 occorrenze non-punteggiatura estratte da E2 (140 accordi allineati per stimare gli errori condivisi, 140 divergenze allineate e 80 casi MWT non allineati, con il 20\% marcato per doppia annotazione cieca e calcolo del $\kappa$ di Cohen).
+
+\begin{table}[H]
+\centering
+\caption{Esperimento E3: analisi di sensibilità sui 140 estratti del campione stratificato.}
+\label{tab:e3}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Configurazione} & \textbf{$\Delta$ token (\%)} & \textbf{Spearman med.} & \textbf{JS med.} & \textbf{Spearman agg.} & \textbf{JS agg.} \\
+\midrule
+\texttt{0\_raw\_no\_norm} & +2.873 (+5,94\%) & 0,5648 & 0,3150 & 0,5850 & 0,2853 \\
+\texttt{1\_punct\_v1} & +2.873 (+5,94\%) & 0,5767 & 0,3106 & 0,6056 & 0,2812 \\
+\texttt{2\_prep\_v1\_corpus\_policy} & +826 (+1,71\%) & 0,6614 & 0,2588 & 0,6119 & 0,2249 \\
+\texttt{3\_punct\_v2\_prep\_v1} & +826 (+1,71\%) & 0,6615 & 0,2588 & 0,6127 & 0,2248 \\
+\texttt{4\_prep\_v2\_no\_pos\_guard} & \textbf{+410 (+0,85\%)} & \textbf{0,6728} & \textbf{0,2562} & \textbf{0,6172} & \textbf{0,2203} \\
+\texttt{5\_prep\_v2\_pos\_guard} & +410 (+0,85\%) & 0,6542 & 0,2627 & 0,6122 & 0,2248 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth]{fig_e3_harmonization_sensitivity.png}
+\caption{Esperimento E3: riduzione dello scarto di occorrenze e convergenza distribuzionale fra configurazioni.}
+\label{fig:e3}
+\end{figure}

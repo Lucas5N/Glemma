@@ -1,0 +1,7 @@
+filename,title,author,reference_year,time_slot,characters,spacy_tokens,stanza_tokens,aligned_tokens,unaligned_groups,pos_agreement,lemma_agreement,lemma_casefold_agreement,pos_disagreements,lemma_disagreements,pos_agreement_pct,lemma_agreement_pct,lemma_casefold_agreement_pct
+IT18500_Carcano_Damiano-storia-di-una-famiglia-povera,"Damiano, storia di una famiglia povera",,1850,T1,2000,389,419,353,34,0.9291784702549575,0.9291784702549575,0.9405099150141643,25,25,92.92,92.92,94.05
+IT18700_Garibaldi_Cantoni-il-volontario,Cantoni il volontario,"Garibaldi, Giuseppe",1870,T2,2000,390,419,356,31,0.9269662921348315,0.9213483146067416,0.9438202247191011,26,28,92.7,92.13,94.38
+IT18861_Invernizio_Il-bacio-d-una-morta,Il bacio d'una morta,"Invernizio, Carolina ",1886,T4,2000,374,389,356,17,0.9550561797752809,0.9410112359550562,0.949438202247191,16,21,95.51,94.1,94.94
+IT18960_Bersezio_La-testa-della-vipera,La testa della vipera,"Bersezio, Vittorio",1896,T3,2000,411,425,387,19,0.9354005167958657,0.9250645994832042,0.9276485788113695,25,29,93.54,92.51,92.76
+IT19121_Slataper_Il-mio-Carso,Il mio Carso,"Slataper, Scipio",1912,T4,2000,395,417,373,22,0.9651474530831099,0.9168900804289544,0.9168900804289544,13,31,96.51,91.69,91.69
+IT19261_Pirandello_Uno-nessuno-e-centomila,"Uno, nessuno e centomila","Pirandello, Luigi",1926,T4,2000,416,426,397,16,0.9445843828715366,0.9143576826196473,0.924433249370277,22,34,94.46,91.44,92.44

@@ -1,0 +1,169 @@
+title,reference_year,token,spacy_pos,stanza_pos,spacy_lemma,stanza_lemma,case_only
+"Damiano, storia di una famiglia povera",1850,Primo,PROPN,ADJ,Primo,primo,True
+"Damiano, storia di una famiglia povera",1850,ortaglie,NOUN,NOUN,ortaglie,ortaglia,False
+"Damiano, storia di una famiglia povera",1850,soglia,VERB,VERB,sogliare,soglia,False
+"Damiano, storia di una famiglia povera",1850,frugar,VERB,VERB,frugar,frugare,False
+"Damiano, storia di una famiglia povera",1850,andrò,VERB,VERB,andrò,andare,False
+"Damiano, storia di una famiglia povera",1850,antiquarii,NOUN,NOUN,antiquarii,antiquario,False
+"Damiano, storia di una famiglia povera",1850,storpiarono,NOUN,VERB,storpiarono,storpiare,False
+"Damiano, storia di una famiglia povera",1850,stiracchiate,ADJ,ADJ,stiracchiare,stiracchiato,False
+"Damiano, storia di una famiglia povera",1850,danno,VERB,VERB,danno,dare,False
+"Damiano, storia di una famiglia povera",1850,dirò,VERB,VERB,dari,dire,False
+"Damiano, storia di una famiglia povera",1850,innamorato,NOUN,ADJ,innamorato,innamorare,False
+"Damiano, storia di una famiglia povera",1850,dabben,NOUN,ADJ,dabbene,dabbeno,False
+"Damiano, storia di una famiglia povera",1850,piacciono,VERB,VERB,piacciere,piacere,False
+"Damiano, storia di una famiglia povera",1850,lor,CCONJ,DET,Lor,lor,True
+"Damiano, storia di una famiglia povera",1850,Oceano,PROPN,PROPN,oceano,Oceano,True
+"Damiano, storia di una famiglia povera",1850,Elena,PROPN,PROPN,Elena,elena,True
+"Damiano, storia di una famiglia povera",1850,velite,NOUN,NOUN,velite,velita,False
+"Damiano, storia di una famiglia povera",1850,avanzo,NOUN,NOUN,avanzo,avanzare,False
+"Damiano, storia di una famiglia povera",1850,abbandonato,ADJ,VERB,abbandonato,abbandonare,False
+"Damiano, storia di una famiglia povera",1850,candide,NOUN,NOUN,candida,candide,False
+"Damiano, storia di una famiglia povera",1850,leggiere,ADJ,NOUN,leggiero,leggiera,False
+"Damiano, storia di una famiglia povera",1850,vestiva,ADJ,VERB,vestivo,vestire,False
+"Damiano, storia di una famiglia povera",1850,invocar,VERB,VERB,invocar,invocare,False
+"Damiano, storia di una famiglia povera",1850,sottoposta,ADJ,ADJ,sottoposto,sottoporre,False
+"Damiano, storia di una famiglia povera",1850,romori,NOUN,NOUN,romori,romore,False
+Cantoni il volontario,1870,CAPITOLO,NOUN,NOUN,CAPITOLO,capitolo,True
+Cantoni il volontario,1870,CANTONI,PROPN,NOUN,CANTONI,cantone,False
+Cantoni il volontario,1870,IL,PROPN,DET,IL,il,True
+Cantoni il volontario,1870,VOLONTARIO,PROPN,NOUN,VOLONTARIO,volontario,True
+Cantoni il volontario,1870,n',PRON,X,n',ne,False
+Cantoni il volontario,1870,vrai,VERB,X,vrare,vrai,False
+Cantoni il volontario,1870,Nous,PROPN,X,Nous,nous,True
+Cantoni il volontario,1870,personne,X,X,personna,personne,False
+Cantoni il volontario,1870,Bello,PROPN,ADJ,Bello,bello,True
+Cantoni il volontario,1870,varrebbero,VERB,VERB,varrebbero,valere,False
+Cantoni il volontario,1870,Dio,NOUN,PROPN,dio,Dio,True
+Cantoni il volontario,1870,abbellì,VERB,VERB,abbellì,abbellire,False
+Cantoni il volontario,1870,animati,ADJ,ADJ,animare,animato,False
+Cantoni il volontario,1870,l',DET,PRON,il,lo,False
+Cantoni il volontario,1870,affideresti,NOUN,VERB,affideresta,affidere,False
+Cantoni il volontario,1870,fido,ADJ,NOUN,fido,fidare,False
+Cantoni il volontario,1870,abbaja,VERB,VERB,abbaja,avere,False
+Cantoni il volontario,1870,videro,VERB,VERB,videro,vedere,False
+Cantoni il volontario,1870,implorandone,NOUN,VERB,implorandone,implorando,False
+Cantoni il volontario,1870,Fidente,ADJ,NOUN,Fidente,fidente,True
+Cantoni il volontario,1870,sei,AUX,AUX,sei,essere,False
+Cantoni il volontario,1870,Guai,NOUN,NOUN,Guai,guaio,False
+Cantoni il volontario,1870,amareggiasse,ADJ,VERB,amareggiasso,amareggiare,False
+Cantoni il volontario,1870,dividerà,VERB,VERB,dividare,dividere,False
+Cantoni il volontario,1870,gratitudine,NOUN,NOUN,gratitudina,gratitudine,False
+Cantoni il volontario,1870,oppressi,ADJ,ADJ,oppresso,opprimere,False
+Cantoni il volontario,1870,Nazione,NOUN,PROPN,nazione,Nazione,True
+Cantoni il volontario,1870,Finita,VERB,VERB,Finita,finire,False
+Il bacio d'una morta,1886,PARTE,NOUN,NOUN,PARTE,parte,True
+Il bacio d'una morta,1886,PRIMA,ADJ,ADJ,PRIMA,prima,True
+Il bacio d'una morta,1886,morta,ADJ,NOUN,morto,morire,False
+Il bacio d'una morta,1886,scesi,VERB,VERB,scesi,scendere,False
+Il bacio d'una morta,1886,ciocche,NOUN,NOUN,ciocca,ciocche,False
+Il bacio d'una morta,1886,ricciolute,ADJ,ADJ,ricciolute,riccioluto,False
+Il bacio d'una morta,1886,nerissimi,ADJ,ADJ,nerissimo,nero,False
+Il bacio d'una morta,1886,vestiva,ADJ,VERB,vestivo,vestire,False
+Il bacio d'una morta,1886,elegantissimo,ADJ,ADJ,eleganto,elegante,False
+Il bacio d'una morta,1886,bruno,PROPN,ADJ,Bruno,bruno,True
+Il bacio d'una morta,1886,andaluse,NOUN,NOUN,andaluso,andalusa,False
+Il bacio d'una morta,1886,ondati,NOUN,VERB,ondato,ondare,False
+Il bacio d'una morta,1886,celeste,NOUN,NOUN,celeste,celesto,False
+Il bacio d'una morta,1886,Poteva,AUX,AUX,Poteva,potere,False
+Il bacio d'una morta,1886,averne,VERB,VERB,avere ne,avere,False
+Il bacio d'una morta,1886,Essi,PRON,PRON,esso,essi,False
+Il bacio d'una morta,1886,Consegnati,VERB,VERB,Consegnati,consegnare,False
+Il bacio d'una morta,1886,cogli,DET,NOUN,cogli,cogliere,False
+Il bacio d'una morta,1886,freschissima,ADJ,ADJ,freschissimo,fresco,False
+Il bacio d'una morta,1886,Dimentichi,VERB,VERB,Dimentichi,dimenticare,False
+Il bacio d'una morta,1886,aprendo,VERB,VERB,aprere,aprire,False
+La testa della vipera,1896,accaniti,ADJ,ADJ,accanite,accanito,False
+La testa della vipera,1896,seduto,NOUN,VERB,seduto,sedere,False
+La testa della vipera,1896,ispalle,PROPN,NOUN,ispalle,ispalla,False
+La testa della vipera,1896,voltò,VERB,VERB,voltare,volgere,False
+La testa della vipera,1896,irritato,ADJ,VERB,irritato,irritare,False
+La testa della vipera,1896,cogli,ADP,VERB,cogli,cogliere,False
+La testa della vipera,1896,Son,PROPN,AUX,Son,essere,False
+La testa della vipera,1896,venuti,VERB,VERB,venere,venire,False
+La testa della vipera,1896,corrugò,NOUN,VERB,corrugò,corrugare,False
+La testa della vipera,1896,fulve,ADJ,NOUN,fulve,fulva,False
+La testa della vipera,1896,voltò,VERB,VERB,voltare,volgere,False
+La testa della vipera,1896,Scusi,INTJ,VERB,scusi,scusare,False
+La testa della vipera,1896,insistette,VERB,VERB,insistette,insistere,False
+La testa della vipera,1896,Dice,VERB,VERB,Dice,dire,False
+La testa della vipera,1896,parlarle,VERB,VERB,parlare le,parlare,False
+La testa della vipera,1896,parlarle,VERB,VERB,parlare le,parlare,False
+La testa della vipera,1896,premeva,VERB,VERB,premere,premerare,False
+La testa della vipera,1896,sbuffò,VERB,VERB,sbuffò,sbuffare,False
+La testa della vipera,1896,manaccie,NOUN,NOUN,manaccie,manaccia,False
+La testa della vipera,1896,villose,ADJ,ADJ,villosa,villoso,False
+La testa della vipera,1896,alzò,VERB,VERB,alzò,alzare,False
+La testa della vipera,1896,seggiola,NOUN,NOUN,seggiola,seggiolo,False
+La testa della vipera,1896,Te,PROPN,PRON,Te,te,True
+La testa della vipera,1896,vai,VERB,VERB,vai,andare,False
+La testa della vipera,1896,Conservatemi,ADJ,VERB,Conservatemi,conservare,False
+La testa della vipera,1896,Raccolse,VERB,VERB,Raccolse,raccogliere,False
+La testa della vipera,1896,col,ADP,DET,con il,colo,False
+La testa della vipera,1896,essa,PRON,PRON,esso,essa,False
+La testa della vipera,1896,Vestiva,ADJ,VERB,Vestiva,vestire,False
+Il mio Carso,1912,dirvi,VERB,VERB,dire vi,dirvare,False
+Il mio Carso,1912,col,ADP,ADJ,con il,col,False
+Il mio Carso,1912,piove,ADJ,NOUN,piove,piovere,False
+Il mio Carso,1912,oche,NOUN,NOUN,oca,ocare,False
+Il mio Carso,1912,infanghite,VERB,ADJ,infanghire,infanghito,False
+Il mio Carso,1912,strame,NOUN,NOUN,strama,strame,False
+Il mio Carso,1912,scolavano,ADJ,VERB,scolavano,scolare,False
+Il mio Carso,1912,dirvi,VERB,VERB,dire vi,dirvare,False
+Il mio Carso,1912,roveri,NOUN,NOUN,rovere,rovero,False
+Il mio Carso,1912,D',ADP,ADP,di,da,False
+Il mio Carso,1912,m',PRON,PRON,m',mi,False
+Il mio Carso,1912,dirvi,VERB,VERB,dire vi,dirvare,False
+Il mio Carso,1912,morava,VERB,ADJ,morare,moravo,False
+Il mio Carso,1912,son,AUX,AUX,son,essere,False
+Il mio Carso,1912,colti,ADJ,ADJ,colto,cogliere,False
+Il mio Carso,1912,credereste,ADJ,VERB,crederestere,credere,False
+Il mio Carso,1912,sagaci,ADJ,ADJ,sagaci,sagace,False
+Il mio Carso,1912,capireste,VERB,VERB,capireste,capire,False
+Il mio Carso,1912,ch',SCONJ,SCONJ,ch',perché,False
+Il mio Carso,1912,confessi,VERB,VERB,confere,confettere,False
+Il mio Carso,1912,esservi,VERB,VERB,essere vi,essere,False
+Il mio Carso,1912,trasognato,ADJ,ADJ,trasognare,trasognato,False
+Il mio Carso,1912,senta,VERB,VERB,sentere,sentire,False
+Il mio Carso,1912,ascolto,NOUN,VERB,ascolto,ascoltare,False
+Il mio Carso,1912,state,AUX,AUX,stare,essere,False
+Il mio Carso,1912,divento,VERB,VERB,diventire,diventare,False
+Il mio Carso,1912,aperti,ADJ,ADJ,aperti,aperto,False
+Il mio Carso,1912,m',PRON,PRON,m',mi,False
+Il mio Carso,1912,Essi,PRON,PRON,esso,essi,False
+Il mio Carso,1912,avi,NOUN,NOUN,avo,ave,False
+Il mio Carso,1912,grembialone,NOUN,NOUN,grembialoe ne,grembialone,False
+"Uno, nessuno e centomila",1926,LIBRO,NOUN,NOUN,LIBRO,libro,True
+"Uno, nessuno e centomila",1926,PRIMO,PROPN,ADJ,PRIMO,primo,True
+"Uno, nessuno e centomila",1926,Mia,PROPN,DET,Mia,mio,False
+"Uno, nessuno e centomila",1926,le,DET,PRON,il,le,False
+"Uno, nessuno e centomila",1926,risposi,VERB,VERB,risposare,rispondere,False
+"Uno, nessuno e centomila",1926,Premendo,VERB,VERB,Premendo,premere,False
+"Uno, nessuno e centomila",1926,avverto,VERB,VERB,avvertare,avvertire,False
+"Uno, nessuno e centomila",1926,Mia,NOUN,DET,Mia,mio,False
+"Uno, nessuno e centomila",1926,sorrise,VERB,VERB,sorrise,sorredere,False
+"Uno, nessuno e centomila",1926,Credevo,VERB,VERB,Credevo,credere,False
+"Uno, nessuno e centomila",1926,guardassi,VERB,VERB,guardassare,guardare,False
+"Uno, nessuno e centomila",1926,voltai,VERB,VERB,voltare,volgere,False
+"Uno, nessuno e centomila",1926,Avevo,AUX,VERB,Avevo,avere,False
+"Uno, nessuno e centomila",1926,m’,PRON,PRON,m’,mi,False
+"Uno, nessuno e centomila",1926,deforme,ADJ,ADJ,deforme,deformo,False
+"Uno, nessuno e centomila",1926,sia,CCONJ,AUX,sia,essere,False
+"Uno, nessuno e centomila",1926,stizzí,VERB,VERB,stizzí,stizzare,False
+"Uno, nessuno e centomila",1926,Vide,VERB,VERB,Vide,vedere,False
+"Uno, nessuno e centomila",1926,addentro,ADJ,VERB,addentro,addentrare,False
+"Uno, nessuno e centomila",1926,aggiunse,VERB,VERB,aggiunse,aggiungere,False
+"Uno, nessuno e centomila",1926,levassi,VERB,VERB,Levassi,levattare,False
+"Uno, nessuno e centomila",1926,Eh,INTJ,INTJ,Eh,eh,True
+"Uno, nessuno e centomila",1926,accenti,NOUN,NOUN,accente,accento,False
+"Uno, nessuno e centomila",1926,Eh,INTJ,INTJ,Eh,eh,True
+"Uno, nessuno e centomila",1926,dovetti,AUX,AUX,dovettare,dovere,False
+"Uno, nessuno e centomila",1926,maraviglia,NOUN,NOUN,maraviglio,maraviglia,False
+"Uno, nessuno e centomila",1926,provai,VERB,VERB,provai,provare,False
+"Uno, nessuno e centomila",1926,m’,PRON,PRON,m’,mi,False
+"Uno, nessuno e centomila",1926,affliggermene,VERB,VERB,affliggermene,affliggere,False
+"Uno, nessuno e centomila",1926,ché,SCONJ,SCONJ,ché,poiché,False
+"Uno, nessuno e centomila",1926,essi,PRON,PRON,esso,essi,False
+"Uno, nessuno e centomila",1926,Sfido,VERB,VERB,sfido,sfidare,False
+"Uno, nessuno e centomila",1926,Schizzai,PROPN,VERB,Schizzai,schizzare,False
+"Uno, nessuno e centomila",1926,velenosissimo,ADJ,ADJ,velenosissimo,velenoso,False

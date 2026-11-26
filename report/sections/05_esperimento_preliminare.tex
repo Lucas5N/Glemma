@@ -1,0 +1,51 @@
+\section{Esperimento preliminare e armonizzazione sul campione}
+\label{sec:preliminare}
+
+\subsection{Accordo sui sei romanzi campione e revisione manuale}
+L'indagine esplorativa iniziale esamina i primi 2.000 caratteri di sei romanzi distribuiti dal 1850 al 1926 (\textit{Damiano}, \textit{Cantoni il volontario}, \textit{Il bacio d'una morta}, \textit{La testa della vipera}, \textit{Il mio Carso}, \textit{Uno, nessuno e centomila}), escluso il romanzo pilota (\textit{Promessi Sposi}). Su \textbf{2.222 token allineati} (con \textbf{139 gruppi non allineati}), i modelli raggiungono un accordo POS micro del \textbf{94,2844\%} (macro 94,2722\%), un accordo di lemma esatto del \textbf{92,4392\%} (macro 92,4642\%) e un accordo case-insensitive del \textbf{93,3393\%} (macro 93,3790\%, Figura~\ref{fig:sample_agr}).
+
+La revisione manuale di un sotto-campione di \textbf{30 divergenze} selezionate dalle 148 divergenze lessicali sostanziali allineate assegna 18 casi corretti a Stanza, 7 a spaCy, 2 dipendenti dalla convenzione (participi aggettivali), 2 errati per entrambi (\textit{affideresti}, \textit{dirvi}) e 1 fuori ambito linguistico (articolo francese \textit{l'}). Tale campione è tuttavia focalizzato sulle sole divergenze allineate e non è statisticamente rappresentativo dell'accuratezza globale.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{0.55\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_sample_agreement.png}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.42\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_manual_review.png}
+\end{minipage}
+\caption{Risultati dell'esperimento preliminare sui sei romanzi campione: accordo sui token allineati (sinistra) ed esito della revisione manuale su 30 divergenze (destra).}
+\label{fig:sample_agr}
+\end{figure}
+
+\subsection{Effetto dell'armonizzazione sul campione e audit controllato (E1d)}
+Sul campione, l'armonizzazione riduce il totale delle occorrenze da 2.006 (spaCy) vs 2.129 (Stanza) --- differenza di 123 occorrenze --- a 2.006 vs 2.027 (differenza di 21). La validazione tramite offset spaCy rileva 0 offset invalidi, 102/102 coppie \texttt{ADP+DET} di Stanza abbinate e 104/104 corrispondenze di sequenza.
+
+Tuttavia, l'audit metodologico (esperimento \textbf{E1d}) ha evidenziato un'asimmetria nella tabella storica \texttt{harmonization\_summary.csv}: il riferimento ``prima'' (\texttt{Spearman=0,4608}, \texttt{JS=0,3427}) corrisponde ai conteggi \texttt{raw}, mentre la variante \texttt{punct\_normalized} applicava la pulizia della punteggiatura solo prima dell'armonizzazione e non dopo. La Tabella~\ref{tab:sample_ctrl} riporta il confronto rigorosamente controllato, includendo anche i valori ottenuti escludendo \texttt{PUNCT} dall'allineamento (\texttt{1.869} token allineati su 6 estratti, copertura spaCy 89,97\%--95,00\%) e il controllo dei pareggi al rango 20 (presenti in tutti e 6 i documenti).
+
+\begin{table}[H]
+\centering
+\caption{Confronto controllato sul campione dei 6 romanzi prima e dopo armonizzazione (E1d).}
+\label{tab:sample_ctrl}
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Variante} & \textbf{spaCy} & \textbf{Stanza} & \textbf{$\Delta$} & \textbf{Spearman} & \textbf{JS dist.} & \textbf{Top-20 det.} \\
+\midrule
+\texttt{raw} (storico) & 2.006 & 2.129 & 123 & 0,4608 & 0,3427 & 0,7426 \\
+\texttt{punct\_v1} (solo pulizia) & 2.006 & 2.129 & 123 & 0,4700 & 0,3381 & 0,7426 \\
+\texttt{harmonized\_raw} (storico) & 2.006 & 2.027 & 21 & 0,5975 & 0,2837 & 0,8918 \\
+\texttt{harmonized\_punct\_v1} (omogeneo) & 2.006 & 2.027 & 21 & 0,6080 & 0,2784 & 0,8918 \\
+\texttt{harmonized\_v2} (esteso, no guard) & 2.006 & 2.012 & 6 & 0,6165 & 0,2736 & 0,9076 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_harmonization_effect.png}
+\caption{Effetto dell'armonizzazione delle preposizioni articolate per ciascuno dei 6 romanzi campione.}
+\label{fig:harm_effect}
+\end{figure}

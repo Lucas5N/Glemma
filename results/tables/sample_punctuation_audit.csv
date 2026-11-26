@@ -1,0 +1,25 @@
+title,model,lemma,frequency
+Cantoni il volontario,Stanza,fidia(,1
+Cantoni il volontario,Stanza,harem(,1
+Cantoni il volontario,Stanza,i.,1
+Cantoni il volontario,Stanza,qu',1
+Cantoni il volontario,spaCy,fidia(1,1
+Cantoni il volontario,spaCy,harem(3,1
+Cantoni il volontario,spaCy,i.,1
+Cantoni il volontario,spaCy,n',1
+Cantoni il volontario,spaCy,qu',1
+Cantoni il volontario,spaCy,robusto(2,1
+"Damiano, storia di una famiglia povera",Stanza,sant',1
+"Damiano, storia di una famiglia povera",spaCy,sant',1
+Il bacio d'una morta,Stanza,ah!,1
+Il mio Carso,spaCy,ch',1
+Il mio Carso,spaCy,m',2
+La testa della vipera,Stanza,appunto...,1
+La testa della vipera,Stanza,donna!..,1
+La testa della vipera,Stanza,posto...,1
+La testa della vipera,spaCy,i.,1
+"Uno, nessuno e centomila",Stanza,cosí...,1
+"Uno, nessuno e centomila",Stanza,difetti...,1
+"Uno, nessuno e centomila",Stanza,no!,1
+"Uno, nessuno e centomila",spaCy,i.,1
+"Uno, nessuno e centomila",spaCy,m’,2

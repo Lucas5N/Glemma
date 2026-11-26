@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-26T17:40:44",
+  "project": "GLemma",
+  "repository": "https://github.com/Lucas5N/Glemma",
+  "python": "3.12.16",
+  "versions": {
+    "spacy": "3.8.18",
+    "spacy_model": "3.8.0",
+    "stanza": "1.15.0"
+  },
+  "protected_artifacts_sha256": {
+    "data/processed/lemma_divergences_manual_review.csv": "f6277f026669485f556b41e3061df0ee1c904ba8ed5dc37a5edfb9cb4e95115b",
+    "data/processed/lemma_review_sample_30.csv": "7b322b29061c024fd848d1ba974bd96d6b75f5d864ae5644fdde6d7eb4912c1b",
+    "data/processed/corpus_texts.jsonl": "49a959ed42761c267770447ab9a474ca2c2ae1a56ae80cfbed480ee511d98fce",
+    "data/processed/full_corpus_harmonized_frequencies.jsonl": "d0f041b032991bef60a8202d488f2260d70ec44c04671e8fb4c2d1995c356ab6",
+    "data/processed/corpus_aggregate_lemma_frequencies.csv": "471c312d7f2c2951b0725c0d6473feae41bcda4ed2b353ffdf9b13d0a9d87a76"
+  },
+  "runs": {
+    "historical_full_corpus_artifacts": {
+      "source_note": "Artefatti su disco del 2026-11-04 13:03 (70/70 romanzi da checkpoint config_hash a7a70a2e...)",
+      "checkpoint_session_window": [
+        "2026-11-04T11:01:03",
+        "2026-11-04T11:51:18"
+      ],
+      "tables": [
+        "results/tables/full_corpus_run_report.csv",
+        "results/tables/corpus_metrics_by_novel.csv",
+        "results/tables/corpus_metrics_summary.csv",
+        "results/tables/corpus_metrics_by_time_slot.csv",
+        "results/tables/corpus_top_lemma_differences.csv",
+        "results/tables/corpus_metrics_aggregate.csv",
+        "data/processed/corpus_aggregate_lemma_frequencies.csv"
+      ],
+      "figures": [
+        "results/figures/fig_corpus_metrics_by_year.png",
+        "results/figures/fig_corpus_metrics_distribution.png",
+        "results/figures/fig_top_lemma_differences.png"
+      ]
+    },
+    "latest_sample_and_extraction_run": {
+      "generated_at": "2026-11-04T13:22:31",
+      "arguments": {
+        "project_dir": null,
+        "reextract": false,
+        "skip_sample": false,
+        "skip_full_corpus": true,
+        "skip_figures": false,
+        "max_docs": 0,
+        "download_models": false,
+        "log_level": "INFO"
+      },
+      "reference_checks_ok": 34,
+      "outputs": [
+        "results/figures/fig_corpus_extraction.png",
+        "results/figures/fig_harmonization_effect.png",
+        "results/figures/fig_manual_review.png",
+        "results/figures/fig_sample_agreement.png",
+        "results/tables/corpus_size_summary.csv",
+        "results/tables/extraction_outliers.csv",
+        "results/tables/extraction_outliers_tei_elements.csv",
+        "results/tables/extraction_word_difference_summary.csv",
+        "results/tables/front_back_structure.csv",
+        "results/tables/harmonization_before_after_punct_normalized.csv",
+        "results/tables/harmonization_before_after_raw.csv",
+        "results/tables/harmonization_summary.csv",
+        "results/tables/harmonized_frequency_summary.csv",
+        "results/tables/harmonized_metrics.csv",
+        "results/tables/manual_review_summary.csv",
+        "results/tables/negative_outliers_word_counts.csv",
+        "results/tables/pilot_document_summary.csv",
+        "results/tables/pilot_pos_distribution.csv",
+        "results/tables/preposition_alignment_pairs.csv",
+        "results/tables/preposition_audit.csv",
+        "results/tables/preposition_harmonization_audit.csv",
+        "results/tables/preposition_mapping_validation.csv",
+        "results/tables/preposition_transformations_sample.csv",
+        "results/tables/reference_validation.csv",
+        "results/tables/sample_aligned_tokens.csv",
+        "results/tables/sample_comparison_aggregate.csv",
+        "results/tables/sample_comparison_by_document.csv",
+        "results/tables/sample_divergence_classification.csv",
+        "results/tables/sample_divergences_by_document.csv",
+        "results/tables/sample_frequency_metrics_normalized.csv",
+        "results/tables/sample_frequency_metrics_raw.csv",
+        "results/tables/sample_frequency_summary_normalized.csv",
+        "results/tables/sample_frequency_summary_raw.csv",
+        "results/tables/sample_lemma_disagreements.csv",
+        "results/tables/sample_lemma_divergence_pairs.csv",
+        "results/tables/sample_lemma_divergence_priority.csv",
+        "results/tables/sample_lemma_divergences_context.csv",
+        "results/tables/sample_lemma_exclusive_lemmas_raw.csv",
+        "results/tables/sample_lemma_exclusive_summary_raw.csv",
+        "results/tables/sample_lemma_top_differences_raw.csv",
+        "results/tables/sample_pos_disagreements.csv",
+        "results/tables/sample_punctuation_audit.csv",
+        "results/tables/sample_tokenization_divergences.csv",
+        "results/tables/section_word_counts.csv"
+      ]
+    }
+  },
+  "experiments": {
+    "D1_spacy_disable_benchmark": [
+      "results/experiments/d1_spacy_benchmark.csv"
+    ],
+    "E1_posthoc_xml_sample_audit": [
+      "results/experiments/e1_corpus_checkpoint_timing.csv",
+      "results/experiments/e1_corpus_discrepancy_breakdown.csv",
+      "results/experiments/e1_corpus_metrics_corrected_periods.csv",
+      "results/experiments/e1_corpus_sensitivity.csv",
+      "results/experiments/e1_metadata_audit.csv",
+      "results/experiments/e1_sample_agreement_punct_vs_nopunct.csv",
+      "results/experiments/e1_sample_controlled_comparison.csv",
+      "results/experiments/e1_tei_inline_word_splits.csv"
+    ],
+    "E2_stratified_sample_70x2": [
+      "results/experiments/e2_by_extract.csv",
+      "results/experiments/e2_by_period.csv",
+      "results/experiments/e2_by_upos.csv",
+      "results/experiments/e2_by_window.csv",
+      "results/experiments/e2_divergence_taxonomy.csv",
+      "results/experiments/e2_overall_summary.csv",
+      "results/experiments/e2_pos_confusion_top.csv",
+      "results/experiments/e2_unaligned_taxonomy.csv",
+      "data/experiments/e2_stratified_sample_tokens.jsonl",
+      "results/experiments/figures/fig_e2_upos_agreement.png",
+      "results/experiments/figures/fig_e2_diachronic_and_unaligned.png"
+    ],
+    "E3_harmonization_sensitivity": [
+      "results/experiments/e3_harmonization_sensitivity.csv",
+      "results/experiments/figures/fig_e3_harmonization_sensitivity.png"
+    ],
+    "E4_gold_standard_template": [
+      "data/annotations/gold_standard_template.csv",
+      "data/annotations/gold_standard_guidelines.md"
+    ]
+  }
+}

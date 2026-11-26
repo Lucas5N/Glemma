@@ -1,0 +1,140 @@
+title,reference_year,operation,spacy_tokens,stanza_tokens,spacy_token_count,stanza_token_count
+"Damiano, storia di una famiglia povera",1850,replace,dal,da il,1,2
+"Damiano, storia di una famiglia povera",1850,replace,della,di la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,all',a l',1,2
+"Damiano, storia di una famiglia povera",1850,replace,della,di la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,dalle,da le,1,2
+"Damiano, storia di una famiglia povera",1850,replace,della,di la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,nelle,in le,1,2
+"Damiano, storia di una famiglia povera",1850,replace,nelle,in le,1,2
+"Damiano, storia di una famiglia povera",1850,replace,dell',di l',1,2
+"Damiano, storia di una famiglia povera",1850,replace,de ',de',2,1
+"Damiano, storia di una famiglia povera",1850,replace,nei,in i,1,2
+"Damiano, storia di una famiglia povera",1850,replace,della,di la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,nel,in il,1,2
+"Damiano, storia di una famiglia povera",1850,replace,delle,di le,1,2
+"Damiano, storia di una famiglia povera",1850,replace,de ',de',2,1
+"Damiano, storia di una famiglia povera",1850,replace,dell',di l',1,2
+"Damiano, storia di una famiglia povera",1850,replace,del,di il,1,2
+"Damiano, storia di una famiglia povera",1850,replace,nella,in la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,all',a l',1,2
+"Damiano, storia di una famiglia povera",1850,replace,dell',di l',1,2
+"Damiano, storia di una famiglia povera",1850,replace,nella,in la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,degli,di gli,1,2
+"Damiano, storia di una famiglia povera",1850,replace,del,di il,1,2
+"Damiano, storia di una famiglia povera",1850,replace,della,di la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,del,di il,1,2
+"Damiano, storia di una famiglia povera",1850,replace,sulle,su le,1,2
+"Damiano, storia di una famiglia povera",1850,replace,del,di il,1,2
+"Damiano, storia di una famiglia povera",1850,replace,della,di la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,dalla,da la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,del,di il,1,2
+"Damiano, storia di una famiglia povera",1850,replace,sull',su l',1,2
+"Damiano, storia di una famiglia povera",1850,replace,nel,in il,1,2
+"Damiano, storia di una famiglia povera",1850,replace,della,di la,1,2
+"Damiano, storia di una famiglia povera",1850,replace,ravviluppandosi,ravviluppando si,1,2
+Cantoni il volontario,1870,replace,Fidia(1,Fidia( 1,1,2
+Cantoni il volontario,1870,replace,robusto(2,robusto ( 2,1,3
+Cantoni il volontario,1870,replace,degli,di gli,1,2
+Cantoni il volontario,1870,replace,alla,a la,1,2
+Cantoni il volontario,1870,replace,de ',de',2,1
+Cantoni il volontario,1870,replace,delle,di le,1,2
+Cantoni il volontario,1870,replace,Sulle,Su le,1,2
+Cantoni il volontario,1870,replace,degli harem(3,di gli harem( 3,2,4
+Cantoni il volontario,1870,replace,dalle,da le,1,2
+Cantoni il volontario,1870,replace,dagli,da gli,1,2
+Cantoni il volontario,1870,replace,del,di il,1,2
+Cantoni il volontario,1870,replace,al,a il,1,2
+Cantoni il volontario,1870,replace,del,di il,1,2
+Cantoni il volontario,1870,replace,delle,di le,1,2
+Cantoni il volontario,1870,replace,degli,di gli,1,2
+Cantoni il volontario,1870,replace,degli,di gli,1,2
+Cantoni il volontario,1870,replace,ai,a i,1,2
+Cantoni il volontario,1870,replace,alla,a la,1,2
+Cantoni il volontario,1870,replace,nella,in la,1,2
+Cantoni il volontario,1870,replace,della,di la,1,2
+Cantoni il volontario,1870,replace,al,a il,1,2
+Cantoni il volontario,1870,replace,averlo,aver lo,1,2
+Cantoni il volontario,1870,replace,nella,in la,1,2
+Cantoni il volontario,1870,replace,delle,di le,1,2
+Cantoni il volontario,1870,replace,de ',de',2,1
+Cantoni il volontario,1870,replace,allo,a lo,1,2
+Cantoni il volontario,1870,replace,alle,a le,1,2
+Cantoni il volontario,1870,replace,del,di il,1,2
+Cantoni il volontario,1870,replace,alla,a la,1,2
+Cantoni il volontario,1870,replace,del,di il,1,2
+Cantoni il volontario,1870,replace,Conformandosi,Conformando si,1,2
+Il bacio d'una morta,1886,replace,Dal,Da il,1,2
+Il bacio d'una morta,1886,replace,alle,a le,1,2
+Il bacio d'una morta,1886,replace,alla,a la,1,2
+Il bacio d'una morta,1886,replace,Dal,Da il,1,2
+Il bacio d'una morta,1886,replace,delle,di le,1,2
+Il bacio d'una morta,1886,replace,delle,di le,1,2
+Il bacio d'una morta,1886,replace,sulla,su la,1,2
+Il bacio d'una morta,1886,replace,sulle,su le,1,2
+Il bacio d'una morta,1886,replace,delle,di le,1,2
+Il bacio d'una morta,1886,replace,preoccuparsi,preoccupar si,1,2
+Il bacio d'una morta,1886,replace,degli,di gli,1,2
+Il bacio d'una morta,1886,replace,al,a il,1,2
+Il bacio d'una morta,1886,replace,sai,sa i,1,2
+Il bacio d'una morta,1886,replace,dal,da il,1,2
+Il bacio d'una morta,1886,replace,della,di la,1,2
+Il bacio d'una morta,1886,replace,Ah !,Ah!,2,1
+Il bacio d'una morta,1886,replace,....,... .,1,2
+La testa della vipera,1896,replace,I.,I .,1,2
+La testa della vipera,1896,replace,del,di il,1,2
+La testa della vipera,1896,replace,al,a il,1,2
+La testa della vipera,1896,replace,ai,a i,1,2
+La testa della vipera,1896,replace,del,di il,1,2
+La testa della vipera,1896,replace,dall',da l',1,2
+La testa della vipera,1896,replace,al,a il,1,2
+La testa della vipera,1896,replace,dei,di i,1,2
+La testa della vipera,1896,replace,al,a il,1,2
+La testa della vipera,1896,replace,...,.. .,1,2
+La testa della vipera,1896,replace,Donna ! ...,Donna!.. .,3,2
+La testa della vipera,1896,replace,Appunto ...,Appunto...,2,1
+La testa della vipera,1896,replace,sulla,su la,1,2
+La testa della vipera,1896,replace,alla,a la,1,2
+La testa della vipera,1896,replace,dei,di i,1,2
+La testa della vipera,1896,replace,posto ...,posto...,2,1
+La testa della vipera,1896,replace,dal,da il,1,2
+La testa della vipera,1896,replace,al,a il,1,2
+La testa della vipera,1896,replace,difendersi dal,difender si da il,2,4
+Il mio Carso,1912,replace,dalle,da le,1,2
+Il mio Carso,1912,replace,dal,da il,1,2
+Il mio Carso,1912,replace,dal,da il,1,2
+Il mio Carso,1912,replace,nella,in la,1,2
+Il mio Carso,1912,replace,sul,su il,1,2
+Il mio Carso,1912,replace,nella,in la,1,2
+Il mio Carso,1912,replace,addomesticarmi,addomesticar mi,1,2
+Il mio Carso,1912,replace,ingannarvi,ingannar vi,1,2
+Il mio Carso,1912,replace,alla,a la,1,2
+Il mio Carso,1912,replace,ai,a i,1,2
+Il mio Carso,1912,replace,nell',in l',1,2
+Il mio Carso,1912,replace,del,di il,1,2
+Il mio Carso,1912,replace,alla,a la,1,2
+Il mio Carso,1912,replace,dei,di i,1,2
+Il mio Carso,1912,replace,al,a il,1,2
+Il mio Carso,1912,replace,al,a il,1,2
+Il mio Carso,1912,replace,sui,su i,1,2
+Il mio Carso,1912,replace,alla,a la,1,2
+Il mio Carso,1912,replace,ai,a i,1,2
+Il mio Carso,1912,replace,alle,a le,1,2
+Il mio Carso,1912,replace,ai,a i,1,2
+Il mio Carso,1912,replace,nel,in il,1,2
+"Uno, nessuno e centomila",1926,replace,I.,I .,1,2
+"Uno, nessuno e centomila",1926,replace,vedendomi,vedendo mi,1,2
+"Uno, nessuno e centomila",1926,replace,allo,a lo,1,2
+"Uno, nessuno e centomila",1926,replace,della,di la,1,2
+"Uno, nessuno e centomila",1926,replace,nella,in la,1,2
+"Uno, nessuno e centomila",1926,replace,cosí ...,cosí...,2,1
+"Uno, nessuno e centomila",1926,replace,sugli,su gli,1,2
+"Uno, nessuno e centomila",1926,replace,dell’,di l’,1,2
+"Uno, nessuno e centomila",1926,replace,difetti ...,difetti...,2,1
+"Uno, nessuno e centomila",1926,replace,nelle,in le,1,2
+"Uno, nessuno e centomila",1926,replace,al,a il,1,2
+"Uno, nessuno e centomila",1926,replace,nelle,in le,1,2
+"Uno, nessuno e centomila",1926,replace,no !,no!,2,1
+"Uno, nessuno e centomila",1926,replace,dell’,di l’,1,2
+"Uno, nessuno e centomila",1926,replace,consolarmi,consolar mi,1,2
+"Uno, nessuno e centomila",1926,replace,irritarsi,irritar si,1,2

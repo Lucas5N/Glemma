@@ -1,0 +1,11 @@
+parent_tag,child_tag,side,count
+p,emph,open_word_split,56
+p,hi,open_word_split,19
+p,foreign,open_word_split,16
+p,title,open_word_split,9
+p,corr,close_word_split,8
+p,emph,close_word_split,7
+p,foreign,close_word_split,6
+p,hi,close_word_split,1
+p,title,close_word_split,1
+emph,hi,open_word_split,1

@@ -1,0 +1,42 @@
+\section{Corpus ELTeC-ita e diagnostica dell'estrazione}
+\label{sec:corpus}
+
+\subsection{Struttura e composizione del corpus}
+Il corpus analizzato appartiene alla collezione \textbf{ELTeC-ita}~\cite{schoech2021eltec,ciotti_eltec_ita} codificata in formato XML-TEI P5~\cite{tei_p5}. Sebbene il file \texttt{corpus\_source/README.md} storico menzioni 36 romanzi, la directory \texttt{corpus\_source/level1/} contiene effettivamente \textbf{70 romanzi} allineati al file di metadati \texttt{ELTeC-ita\_metadata.tsv} (più un documento escluso in \texttt{Bounced/IT18892\_Neera\_Un-nido.xml}). I testi sono nel pubblico dominio, mentre la marcatura XML-TEI è rilasciata sotto licenza \textbf{CC BY 4.0}.
+
+L'estrazione interessa esclusivamente gli elementi \texttt{<body>} contenuti in \texttt{<text>} (\texttt{//*[local-name()='text']/*[local-name()='body']}), escludendo intestazione (\texttt{<teiHeader>}) e apparati paratestuali esterni (\texttt{<front>}, \texttt{<back>}). L'ispezione strutturale sui 70 file XML rileva all'interno di \texttt{<body>} una netta prevalenza di paragrafi \texttt{<p>} (127.719 occorrenze), titoli \texttt{<head>} (2.473), enfasi \texttt{<emph>} (2.203), partizioni \texttt{<div>} (2.015), espressioni straniere \texttt{<foreign>} (1.290), evidenziazioni \texttt{<hi>} (964) e versi \texttt{<l>} (907), con una sola occorrenza di \texttt{<note>}.
+
+\begin{table}[H]
+\centering
+\caption{Dimensioni verificate del corpus estratto e diagnostica rispetto ai metadati.}
+\label{tab:corpus_stats}
+\begin{tabular}{lr}
+\toprule
+\textbf{Caratteristica} & \textbf{Valore verificato} \\
+\midrule
+Romanzi estratti e verificati (SHA-256 XML) & 70 / 70 \\
+Caratteri estratti totali & 33.142.275 \\
+Parole estratte totali (\texttt{len(text.split())}) & 5.486.084 \\
+Intervallo temporale (\texttt{reference-year}) & 1842 -- 1926 (media 1889,4) \\
+Differenza assoluta mediana vs \texttt{numwords} & 1,61099\% \\
+Differenza assoluta media vs \texttt{numwords} & 2,5108\% \\
+Differenza assoluta massima vs \texttt{numwords} & 24,3952\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Diagnostica delle differenze di conteggio e qualità dei metadati}
+La differenza tra parole estratte e conteggi dichiarati nei metadati (\texttt{numwords}) presenta una distribuzione asimmetrica (mediana 1,61\% vs massimo 24,40\%, Figura~\ref{fig:extraction}). L'audit sugli XML conferma che i maggiori scarti negativi dipendono da sezioni \texttt{<front>} e \texttt{<back>} non incluse in \texttt{<body>}: ad esempio \textit{Il Duca D'Atene} di Tommaseo dichiara 59.561 parole, ne contiene 59.591 nell'XML completo ma 45.031 nel solo \texttt{<body>} (14.560 parole esterne); analogamente \textit{La desinenza in A} di Dossi ha 9.515 parole esterne e \textit{I moribondi del Palazzo Carignano} di Petruccelli 6.455. Fa eccezione \textit{Lucifero} di Barbieri (\texttt{declared=20.253}, \texttt{full\_words=16.746}, \texttt{outside\_body=48}), in cui il valore \texttt{numwords} nei metadati sovrastima anche l'intero file XML.
+
+Inoltre, l'audit diretto di \texttt{ELTeC-ita\_metadata.tsv} ha individuato anomalie rilevanti nei metadati sorgente:
+\begin{itemize}
+    \item \textbf{Autori mancanti o incompleti:} 5 romanzi hanno \texttt{author-name} vuoto (\textit{Damiano}, \textit{Povera Giovanna}, \textit{Profumo}, \textit{La Colonia Felice - Utopia}, \textit{Malombra}), 2 hanno forme parziali (\texttt{Ferdinando}, \texttt{Neera}) e 1 ha uno spazio finale (\texttt{"Invernizio, Carolina "}).
+    \item \textbf{Incoerenze tra \texttt{reference-year} e \texttt{time-slot}:} 5 romanzi risultano assegnati a una fascia temporale errata rispetto all'anno di riferimento: \textit{Il bacio d'una morta} (1886 $\rightarrow$ \texttt{T4} invece di \texttt{T3}), \textit{Senilità} (1898 $\rightarrow$ \texttt{T1}), \textit{In basso} (1885 $\rightarrow$ \texttt{T1}), \textit{Demetrio Pianelli} (1915 $\rightarrow$ \texttt{T3}) e \textit{La Colonia Felice - Utopia} (1913 $\rightarrow$ \texttt{T2}). Pertanto la distribuzione corretta per fascia è \texttt{T1} (1840--1859): 6 romanzi, \texttt{T2} (1860--1879): 17, \texttt{T3} (1880--1899): 23, \texttt{T4} (1900--1926): 24 (anziché 8, 18, 21, 23 delle etichette originali).
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_corpus_extraction.png}
+\caption{Distribuzione della lunghezza dei 70 romanzi (sinistra) e confronto tra parole dichiarate nei metadati e parole estratte dal solo \texttt{<body>} (destra).}
+\label{fig:extraction}
+\end{figure}

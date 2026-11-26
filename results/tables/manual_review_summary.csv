@@ -1,0 +1,6 @@
+judgment,count,share_pct,note
+stanza_correct,18,60.0,"campione di divergenze, NON statisticamente rappresentativo dell'accuratezza generale"
+spacy_correct,7,23.333333333333332,"campione di divergenze, NON statisticamente rappresentativo dell'accuratezza generale"
+policy_dependent,2,6.666666666666667,"campione di divergenze, NON statisticamente rappresentativo dell'accuratezza generale"
+both_wrong,2,6.666666666666667,"campione di divergenze, NON statisticamente rappresentativo dell'accuratezza generale"
+out_of_scope_foreign_language,1,3.3333333333333335,"campione di divergenze, NON statisticamente rappresentativo dell'accuratezza generale"

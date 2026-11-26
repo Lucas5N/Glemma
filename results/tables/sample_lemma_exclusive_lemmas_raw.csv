@@ -1,0 +1,331 @@
+title,model,lemma,frequency
+"Damiano, storia di una famiglia povera",spaCy,a il,2
+"Damiano, storia di una famiglia povera",spaCy,abbandonato,1
+"Damiano, storia di una famiglia povera",spaCy,andrò,1
+"Damiano, storia di una famiglia povera",spaCy,antiquarii,1
+"Damiano, storia di una famiglia povera",spaCy,avanzo,1
+"Damiano, storia di una famiglia povera",spaCy,candida,1
+"Damiano, storia di una famiglia povera",spaCy,da il,3
+"Damiano, storia di una famiglia povera",spaCy,dabbene,1
+"Damiano, storia di una famiglia povera",spaCy,danno,1
+"Damiano, storia di una famiglia povera",spaCy,dari,1
+"Damiano, storia di una famiglia povera",spaCy,de,2
+"Damiano, storia di una famiglia povera",spaCy,di il,17
+"Damiano, storia di una famiglia povera",spaCy,frugar,1
+"Damiano, storia di una famiglia povera",spaCy,in il,7
+"Damiano, storia di una famiglia povera",spaCy,innamorato,1
+"Damiano, storia di una famiglia povera",spaCy,invocar,1
+"Damiano, storia di una famiglia povera",spaCy,leggiero,1
+"Damiano, storia di una famiglia povera",spaCy,ortaglie,1
+"Damiano, storia di una famiglia povera",spaCy,piacciere,1
+"Damiano, storia di una famiglia povera",spaCy,ravviluppare si,1
+"Damiano, storia di una famiglia povera",spaCy,romori,1
+"Damiano, storia di una famiglia povera",spaCy,sogliare,1
+"Damiano, storia di una famiglia povera",spaCy,sottoposto,1
+"Damiano, storia di una famiglia povera",spaCy,stiracchiare,1
+"Damiano, storia di una famiglia povera",spaCy,storpiarono,1
+"Damiano, storia di una famiglia povera",spaCy,su il,2
+"Damiano, storia di una famiglia povera",spaCy,velite,1
+"Damiano, storia di una famiglia povera",spaCy,vestivo,1
+"Damiano, storia di una famiglia povera",Stanza,abbandonare,1
+"Damiano, storia di una famiglia povera",Stanza,antiquario,1
+"Damiano, storia di una famiglia povera",Stanza,avanzare,1
+"Damiano, storia di una famiglia povera",Stanza,candide,1
+"Damiano, storia di una famiglia povera",Stanza,dabbeno,1
+"Damiano, storia di una famiglia povera",Stanza,dare,1
+"Damiano, storia di una famiglia povera",Stanza,dire,1
+"Damiano, storia di una famiglia povera",Stanza,frugare,1
+"Damiano, storia di una famiglia povera",Stanza,innamorare,1
+"Damiano, storia di una famiglia povera",Stanza,invocare,1
+"Damiano, storia di una famiglia povera",Stanza,leggiera,1
+"Damiano, storia di una famiglia povera",Stanza,ortaglia,1
+"Damiano, storia di una famiglia povera",Stanza,piacere,1
+"Damiano, storia di una famiglia povera",Stanza,ravviluppare,1
+"Damiano, storia di una famiglia povera",Stanza,romore,1
+"Damiano, storia di una famiglia povera",Stanza,soglia,1
+"Damiano, storia di una famiglia povera",Stanza,sottoporre,1
+"Damiano, storia di una famiglia povera",Stanza,stiracchiato,1
+"Damiano, storia di una famiglia povera",Stanza,storpiare,1
+"Damiano, storia di una famiglia povera",Stanza,su,2
+"Damiano, storia di una famiglia povera",Stanza,velita,1
+"Damiano, storia di una famiglia povera",Stanza,vestire,1
+Cantoni il volontario,spaCy,a il,8
+Cantoni il volontario,spaCy,abbaja,1
+Cantoni il volontario,spaCy,abbellì,1
+Cantoni il volontario,spaCy,affideresta,1
+Cantoni il volontario,spaCy,amareggiasso,1
+Cantoni il volontario,spaCy,animare,1
+Cantoni il volontario,spaCy,avere lo,1
+Cantoni il volontario,spaCy,conformandosi,1
+Cantoni il volontario,spaCy,da il,2
+Cantoni il volontario,spaCy,de,2
+Cantoni il volontario,spaCy,di il,11
+Cantoni il volontario,spaCy,dividare,1
+Cantoni il volontario,spaCy,fidia(1,1
+Cantoni il volontario,spaCy,fido,1
+Cantoni il volontario,spaCy,finita,1
+Cantoni il volontario,spaCy,gratitudina,1
+Cantoni il volontario,spaCy,guai,1
+Cantoni il volontario,spaCy,harem(3,1
+Cantoni il volontario,spaCy,implorandone,1
+Cantoni il volontario,spaCy,in il,2
+Cantoni il volontario,spaCy,n',1
+Cantoni il volontario,spaCy,oppresso,1
+Cantoni il volontario,spaCy,personna,1
+Cantoni il volontario,spaCy,robusto(2,1
+Cantoni il volontario,spaCy,sei,1
+Cantoni il volontario,spaCy,su il,1
+Cantoni il volontario,spaCy,varrebbero,1
+Cantoni il volontario,spaCy,videro,1
+Cantoni il volontario,spaCy,vrare,1
+Cantoni il volontario,Stanza,abbellire,1
+Cantoni il volontario,Stanza,affidere,1
+Cantoni il volontario,Stanza,amareggiare,1
+Cantoni il volontario,Stanza,animato,1
+Cantoni il volontario,Stanza,avere,2
+Cantoni il volontario,Stanza,cantone,1
+Cantoni il volontario,Stanza,conformare,1
+Cantoni il volontario,Stanza,da,2
+Cantoni il volontario,Stanza,dividere,1
+Cantoni il volontario,Stanza,fidare,1
+Cantoni il volontario,Stanza,fidia(,1
+Cantoni il volontario,Stanza,finire,1
+Cantoni il volontario,Stanza,gratitudine,1
+Cantoni il volontario,Stanza,guaio,1
+Cantoni il volontario,Stanza,harem(,1
+Cantoni il volontario,Stanza,implorando,1
+Cantoni il volontario,Stanza,opprimere,1
+Cantoni il volontario,Stanza,personne,1
+Cantoni il volontario,Stanza,robusto,1
+Cantoni il volontario,Stanza,valere,1
+Cantoni il volontario,Stanza,vedere,1
+Cantoni il volontario,Stanza,vrai,1
+Il bacio d'una morta,spaCy,a il,3
+Il bacio d'una morta,spaCy,ah,1
+Il bacio d'una morta,spaCy,andaluso,1
+Il bacio d'una morta,spaCy,aprere,1
+Il bacio d'una morta,spaCy,avere ne,1
+Il bacio d'una morta,spaCy,celeste,1
+Il bacio d'una morta,spaCy,ciocca,1
+Il bacio d'una morta,spaCy,cogli,1
+Il bacio d'una morta,spaCy,consegnati,1
+Il bacio d'una morta,spaCy,da il,3
+Il bacio d'una morta,spaCy,di il,3
+Il bacio d'una morta,spaCy,dimentichi,1
+Il bacio d'una morta,spaCy,eleganto,1
+Il bacio d'una morta,spaCy,esso,1
+Il bacio d'una morta,spaCy,freschissimo,1
+Il bacio d'una morta,spaCy,morto,1
+Il bacio d'una morta,spaCy,nerissimo,1
+Il bacio d'una morta,spaCy,ondato,1
+Il bacio d'una morta,spaCy,poteva,1
+Il bacio d'una morta,spaCy,preoccupare si,1
+Il bacio d'una morta,spaCy,ricciolute,1
+Il bacio d'una morta,spaCy,sai,1
+Il bacio d'una morta,spaCy,scesi,1
+Il bacio d'una morta,spaCy,su il,2
+Il bacio d'una morta,spaCy,vestivo,1
+Il bacio d'una morta,Stanza,ah!,1
+Il bacio d'una morta,Stanza,andalusa,1
+Il bacio d'una morta,Stanza,aprire,1
+Il bacio d'una morta,Stanza,celesto,1
+Il bacio d'una morta,Stanza,ciocche,1
+Il bacio d'una morta,Stanza,cogliere,1
+Il bacio d'una morta,Stanza,consegnare,1
+Il bacio d'una morta,Stanza,dimenticare,1
+Il bacio d'una morta,Stanza,essi,1
+Il bacio d'una morta,Stanza,fresco,1
+Il bacio d'una morta,Stanza,morire,1
+Il bacio d'una morta,Stanza,ondare,1
+Il bacio d'una morta,Stanza,preoccupare,1
+Il bacio d'una morta,Stanza,riccioluto,1
+Il bacio d'una morta,Stanza,sapere,1
+Il bacio d'una morta,Stanza,scendere,1
+Il bacio d'una morta,Stanza,su,2
+Il bacio d'una morta,Stanza,vestire,1
+La testa della vipera,spaCy,a il,6
+La testa della vipera,spaCy,accanite,1
+La testa della vipera,spaCy,alzò,1
+La testa della vipera,spaCy,appunto,1
+La testa della vipera,spaCy,cogli,1
+La testa della vipera,spaCy,con il,1
+La testa della vipera,spaCy,conservatemi,1
+La testa della vipera,spaCy,corrugò,1
+La testa della vipera,spaCy,da il,3
+La testa della vipera,spaCy,di il,4
+La testa della vipera,spaCy,dice,1
+La testa della vipera,spaCy,difendere si,1
+La testa della vipera,spaCy,esso,1
+La testa della vipera,spaCy,fulve,1
+La testa della vipera,spaCy,i.,1
+La testa della vipera,spaCy,insistette,1
+La testa della vipera,spaCy,irritato,1
+La testa della vipera,spaCy,ispalle,1
+La testa della vipera,spaCy,manaccie,1
+La testa della vipera,spaCy,parlare le,2
+La testa della vipera,spaCy,posto,1
+La testa della vipera,spaCy,premere,1
+La testa della vipera,spaCy,raccolse,1
+La testa della vipera,spaCy,sbuffò,1
+La testa della vipera,spaCy,scusi,1
+La testa della vipera,spaCy,seduto,1
+La testa della vipera,spaCy,seggiola,1
+La testa della vipera,spaCy,son,1
+La testa della vipera,spaCy,su il,1
+La testa della vipera,spaCy,vai,1
+La testa della vipera,spaCy,venere,1
+La testa della vipera,spaCy,vestiva,1
+La testa della vipera,spaCy,villosa,1
+La testa della vipera,spaCy,voltare,2
+La testa della vipera,Stanza,accanito,1
+La testa della vipera,Stanza,alzare,1
+La testa della vipera,Stanza,andare,1
+La testa della vipera,Stanza,appunto...,1
+La testa della vipera,Stanza,cogliere,1
+La testa della vipera,Stanza,colo,1
+La testa della vipera,Stanza,conservare,1
+La testa della vipera,Stanza,corrugare,1
+La testa della vipera,Stanza,difendere,1
+La testa della vipera,Stanza,donna!..,1
+La testa della vipera,Stanza,essa,1
+La testa della vipera,Stanza,fulva,1
+La testa della vipera,Stanza,insistere,1
+La testa della vipera,Stanza,irritare,1
+La testa della vipera,Stanza,ispalla,1
+La testa della vipera,Stanza,manaccia,1
+La testa della vipera,Stanza,parlare,2
+La testa della vipera,Stanza,posto...,1
+La testa della vipera,Stanza,premerare,1
+La testa della vipera,Stanza,raccogliere,1
+La testa della vipera,Stanza,sbuffare,1
+La testa della vipera,Stanza,scusare,1
+La testa della vipera,Stanza,sedere,1
+La testa della vipera,Stanza,seggiolo,1
+La testa della vipera,Stanza,su,1
+La testa della vipera,Stanza,vestire,1
+La testa della vipera,Stanza,villoso,1
+La testa della vipera,Stanza,volgere,2
+Il mio Carso,spaCy,a il,9
+Il mio Carso,spaCy,addomesticarmo,1
+Il mio Carso,spaCy,aperti,1
+Il mio Carso,spaCy,ascolto,1
+Il mio Carso,spaCy,avo,1
+Il mio Carso,spaCy,capireste,1
+Il mio Carso,spaCy,ch',1
+Il mio Carso,spaCy,colto,1
+Il mio Carso,spaCy,con il,1
+Il mio Carso,spaCy,confere,1
+Il mio Carso,spaCy,crederestere,1
+Il mio Carso,spaCy,da il,3
+Il mio Carso,spaCy,di il,2
+Il mio Carso,spaCy,dire vi,3
+Il mio Carso,spaCy,diventire,1
+Il mio Carso,spaCy,essere vi,1
+Il mio Carso,spaCy,esso,1
+Il mio Carso,spaCy,grembialoe ne,1
+Il mio Carso,spaCy,in il,4
+Il mio Carso,spaCy,infanghire,1
+Il mio Carso,spaCy,ingannare vi,1
+Il mio Carso,spaCy,m',2
+Il mio Carso,spaCy,morare,1
+Il mio Carso,spaCy,oca,1
+Il mio Carso,spaCy,piove,1
+Il mio Carso,spaCy,rovere,1
+Il mio Carso,spaCy,sagaci,1
+Il mio Carso,spaCy,scolavano,1
+Il mio Carso,spaCy,sentere,1
+Il mio Carso,spaCy,son,1
+Il mio Carso,spaCy,strama,1
+Il mio Carso,spaCy,su il,2
+Il mio Carso,spaCy,trasognare,1
+Il mio Carso,Stanza,addomesticare,1
+Il mio Carso,Stanza,aperto,1
+Il mio Carso,Stanza,ascoltare,1
+Il mio Carso,Stanza,ave,1
+Il mio Carso,Stanza,capire,1
+Il mio Carso,Stanza,cogliere,1
+Il mio Carso,Stanza,col,1
+Il mio Carso,Stanza,confettere,1
+Il mio Carso,Stanza,credere,1
+Il mio Carso,Stanza,dirvare,3
+Il mio Carso,Stanza,diventare,1
+Il mio Carso,Stanza,essi,1
+Il mio Carso,Stanza,grembialone,1
+Il mio Carso,Stanza,infanghito,1
+Il mio Carso,Stanza,ingannare,1
+Il mio Carso,Stanza,moravo,1
+Il mio Carso,Stanza,ocare,1
+Il mio Carso,Stanza,piovere,1
+Il mio Carso,Stanza,rovero,1
+Il mio Carso,Stanza,sagace,1
+Il mio Carso,Stanza,scolare,1
+Il mio Carso,Stanza,strame,1
+Il mio Carso,Stanza,su,2
+Il mio Carso,Stanza,trasognato,1
+"Uno, nessuno e centomila",spaCy,a il,2
+"Uno, nessuno e centomila",spaCy,accente,1
+"Uno, nessuno e centomila",spaCy,addentro,1
+"Uno, nessuno e centomila",spaCy,affliggermene,1
+"Uno, nessuno e centomila",spaCy,aggiunse,1
+"Uno, nessuno e centomila",spaCy,avevo,1
+"Uno, nessuno e centomila",spaCy,avvertare,1
+"Uno, nessuno e centomila",spaCy,ché,1
+"Uno, nessuno e centomila",spaCy,consolare mi,1
+"Uno, nessuno e centomila",spaCy,cosí,1
+"Uno, nessuno e centomila",spaCy,credevo,1
+"Uno, nessuno e centomila",spaCy,deforme,1
+"Uno, nessuno e centomila",spaCy,di il,3
+"Uno, nessuno e centomila",spaCy,dovettare,1
+"Uno, nessuno e centomila",spaCy,esso,1
+"Uno, nessuno e centomila",spaCy,guardassare,1
+"Uno, nessuno e centomila",spaCy,i.,1
+"Uno, nessuno e centomila",spaCy,in il,3
+"Uno, nessuno e centomila",spaCy,irritare si,1
+"Uno, nessuno e centomila",spaCy,levassi,1
+"Uno, nessuno e centomila",spaCy,maraviglio,1
+"Uno, nessuno e centomila",spaCy,mia,2
+"Uno, nessuno e centomila",spaCy,m’,2
+"Uno, nessuno e centomila",spaCy,premendo,1
+"Uno, nessuno e centomila",spaCy,provai,1
+"Uno, nessuno e centomila",spaCy,risposare,1
+"Uno, nessuno e centomila",spaCy,schizzai,1
+"Uno, nessuno e centomila",spaCy,sfido,1
+"Uno, nessuno e centomila",spaCy,sia,1
+"Uno, nessuno e centomila",spaCy,sorrise,1
+"Uno, nessuno e centomila",spaCy,stizzí,1
+"Uno, nessuno e centomila",spaCy,su il,1
+"Uno, nessuno e centomila",spaCy,vedendomi,1
+"Uno, nessuno e centomila",spaCy,velenosissimo,1
+"Uno, nessuno e centomila",spaCy,vide,1
+"Uno, nessuno e centomila",spaCy,voltare,1
+"Uno, nessuno e centomila",Stanza,accento,1
+"Uno, nessuno e centomila",Stanza,addentrare,1
+"Uno, nessuno e centomila",Stanza,affliggere,1
+"Uno, nessuno e centomila",Stanza,aggiungere,1
+"Uno, nessuno e centomila",Stanza,avvertire,1
+"Uno, nessuno e centomila",Stanza,consolare,1
+"Uno, nessuno e centomila",Stanza,cosí...,1
+"Uno, nessuno e centomila",Stanza,credere,1
+"Uno, nessuno e centomila",Stanza,deformo,1
+"Uno, nessuno e centomila",Stanza,difetti...,1
+"Uno, nessuno e centomila",Stanza,dovere,1
+"Uno, nessuno e centomila",Stanza,essi,1
+"Uno, nessuno e centomila",Stanza,i,1
+"Uno, nessuno e centomila",Stanza,irritare,1
+"Uno, nessuno e centomila",Stanza,le,1
+"Uno, nessuno e centomila",Stanza,levattare,1
+"Uno, nessuno e centomila",Stanza,maraviglia,1
+"Uno, nessuno e centomila",Stanza,no!,1
+"Uno, nessuno e centomila",Stanza,poiché,1
+"Uno, nessuno e centomila",Stanza,premere,1
+"Uno, nessuno e centomila",Stanza,provare,1
+"Uno, nessuno e centomila",Stanza,rispondere,1
+"Uno, nessuno e centomila",Stanza,schizzare,1
+"Uno, nessuno e centomila",Stanza,sfidare,1
+"Uno, nessuno e centomila",Stanza,si,1
+"Uno, nessuno e centomila",Stanza,sorredere,1
+"Uno, nessuno e centomila",Stanza,stizzare,1
+"Uno, nessuno e centomila",Stanza,su,1
+"Uno, nessuno e centomila",Stanza,vedere,2
+"Uno, nessuno e centomila",Stanza,velenoso,1
+"Uno, nessuno e centomila",Stanza,volgere,1

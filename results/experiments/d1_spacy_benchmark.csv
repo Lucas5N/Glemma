@@ -1,0 +1,4 @@
+config,disabled,texts,chars,elapsed_seconds,speedup_vs_full,exact_token_match,token_count_diff,pos_diffs,lemma_diffs
+full_pipeline,none,9,174468,3.9201,1.0,True,0,0,0
+disable_ner,ner,9,174468,2.4468,1.602,True,0,0,0
+disable_ner_parser,"ner,parser",9,174468,1.859,2.109,True,0,0,0

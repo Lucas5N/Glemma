@@ -1,0 +1,14 @@
+\section{Introduzione}
+\label{sec:introduzione}
+
+Nell'ambito delle Digital Humanities e della linguistica computazionale applicata ai testi letterari, l'analisi lessicale su larga scala --- dalla stilometria alle distribuzioni di frequenza diacroniche --- dipende in modo critico dalla qualità e dalla coerenza di tokenizzazione, etichettatura morfosintattica (Part-of-Speech tagging) e lemmatizzazione. Modelli diversi addestrati anche sullo stesso schema annotativo possono tuttavia divergere sensibilmente nelle decisioni di segmentazione e normalizzazione lessicale, soprattutto su testi storici e letterari caratterizzati da grafie arcaiche, apocopi, elisioni ed enclitici.
+
+Il progetto \textbf{GLemma} nasce per misurare, spiegare e in parte riconciliare le divergenze tra due strumenti di riferimento per l'italiano --- \textbf{spaCy} e \textbf{Stanza} --- sul corpus \textbf{ELTeC-ita} (70 romanzi pubblicati tra il 1842 e il 1926). Il lavoro risponde a quattro domande di ricerca principali:
+\begin{enumerate}
+    \item \textbf{RQ1 (Accordo strutturale):} In che misura spaCy e Stanza concordano nella tokenizzazione, nel POS tagging e nella lemmatizzazione di testi letterari italiani, e quali categorie grammaticali concentrano i disaccordi?
+    \item \textbf{RQ2 (Effetto dei Multi-Word Tokens):} Quanto pesa la diversa segmentazione dei \textit{Multi-Word Tokens} (in particolare le preposizioni articolate e i verbi con clitici) sulla comparabilità delle frequenze lessicali?
+    \item \textbf{RQ3 (Armonizzazione e sensibilità):} Quanto migliora la convergenza distribuzionale dopo l'armonizzazione delle preposizioni articolate, e quali effetti residui permangono sull'intero corpus a causa di forme elise, arcaiche e clitiche non trattate?
+    \item \textbf{RQ4 (Limiti e affidabilità metodologica):} Quali distorsioni emergono da campionamenti ridotti, dalla punteggiatura o da anomalie nei metadati, e come distinguere l'accordo inter-modello dall'accuratezza effettiva?
+\end{enumerate}
+
+Il contributo del lavoro comprende una pipeline modulare e verificata tramite test automatizzati, l'audit critico dei risultati storici rispetto agli artefatti reali su disco, l'estensione sperimentale a un campione stratificato su tutti i 70 romanzi e la definizione di un protocollo di valutazione manuale stratificata per future verifiche su \textit{gold standard}.

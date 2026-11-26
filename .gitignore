@@ -1,0 +1,29 @@
+# Ambienti virtuali e cache Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Corpus sorgente e modelli esterni (scaricati separatamente)
+corpus_source/
+stanza_resources/
+
+# Dati derivati pesanti, checkpoint e revisioni locali
+data/processed/*.jsonl
+data/processed/*.csv
+data/experiments/
+data/raw/
+data/annotations/*.csv
+!data/annotations/gold_standard_template.csv
+
+# Log e artefatti temporanei / build LaTeX
+results/*.log
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.log
+report/*.out
+report/*.toc
+github_release/
+tmp*/

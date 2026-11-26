@@ -1,0 +1,141 @@
+token,spacy_lemma_norm,stanza_lemma_norm,spacy_pos,stanza_pos,occurrences,documents,examples
+dirvi,dire vi,dirvare,VERB,VERB,3,1,Il mio Carso
+Essi,esso,essi,PRON,PRON,2,2,Il bacio d'una morta; Il mio Carso
+m',m',mi,PRON,PRON,2,1,Il mio Carso
+m’,m’,mi,PRON,PRON,2,1,"Uno, nessuno e centomila"
+parlarle,parlare le,parlare,VERB,VERB,2,1,La testa della vipera
+vestiva,vestivo,vestire,ADJ,VERB,2,2,"Damiano, storia di una famiglia povera; Il bacio d'una morta"
+voltò,voltare,volgere,VERB,VERB,2,1,La testa della vipera
+Avevo,avevo,avere,AUX,VERB,1,1,"Uno, nessuno e centomila"
+CANTONI,cantoni,cantone,PROPN,NOUN,1,1,Cantoni il volontario
+Consegnati,consegnati,consegnare,VERB,VERB,1,1,Il bacio d'una morta
+Conservatemi,conservatemi,conservare,ADJ,VERB,1,1,La testa della vipera
+Credevo,credevo,credere,VERB,VERB,1,1,"Uno, nessuno e centomila"
+D',di,da,ADP,ADP,1,1,Il mio Carso
+Dice,dice,dire,VERB,VERB,1,1,La testa della vipera
+Dimentichi,dimentichi,dimenticare,VERB,VERB,1,1,Il bacio d'una morta
+Finita,finita,finire,VERB,VERB,1,1,Cantoni il volontario
+Guai,guai,guaio,NOUN,NOUN,1,1,Cantoni il volontario
+Mia,mia,mio,NOUN,DET,1,1,"Uno, nessuno e centomila"
+Mia,mia,mio,PROPN,DET,1,1,"Uno, nessuno e centomila"
+Poteva,poteva,potere,AUX,AUX,1,1,Il bacio d'una morta
+Premendo,premendo,premere,VERB,VERB,1,1,"Uno, nessuno e centomila"
+Raccolse,raccolse,raccogliere,VERB,VERB,1,1,La testa della vipera
+Schizzai,schizzai,schizzare,PROPN,VERB,1,1,"Uno, nessuno e centomila"
+Scusi,scusi,scusare,INTJ,VERB,1,1,La testa della vipera
+Sfido,sfido,sfidare,VERB,VERB,1,1,"Uno, nessuno e centomila"
+Son,son,essere,PROPN,AUX,1,1,La testa della vipera
+Vestiva,vestiva,vestire,ADJ,VERB,1,1,La testa della vipera
+Vide,vide,vedere,VERB,VERB,1,1,"Uno, nessuno e centomila"
+abbaja,abbaja,avere,VERB,VERB,1,1,Cantoni il volontario
+abbandonato,abbandonato,abbandonare,ADJ,VERB,1,1,"Damiano, storia di una famiglia povera"
+abbellì,abbellì,abbellire,VERB,VERB,1,1,Cantoni il volontario
+accaniti,accanite,accanito,ADJ,ADJ,1,1,La testa della vipera
+accenti,accente,accento,NOUN,NOUN,1,1,"Uno, nessuno e centomila"
+addentro,addentro,addentrare,ADJ,VERB,1,1,"Uno, nessuno e centomila"
+affideresti,affideresta,affidere,NOUN,VERB,1,1,Cantoni il volontario
+affliggermene,affliggermene,affliggere,VERB,VERB,1,1,"Uno, nessuno e centomila"
+aggiunse,aggiunse,aggiungere,VERB,VERB,1,1,"Uno, nessuno e centomila"
+alzò,alzò,alzare,VERB,VERB,1,1,La testa della vipera
+amareggiasse,amareggiasso,amareggiare,ADJ,VERB,1,1,Cantoni il volontario
+andaluse,andaluso,andalusa,NOUN,NOUN,1,1,Il bacio d'una morta
+andrò,andrò,andare,VERB,VERB,1,1,"Damiano, storia di una famiglia povera"
+animati,animare,animato,ADJ,ADJ,1,1,Cantoni il volontario
+antiquarii,antiquarii,antiquario,NOUN,NOUN,1,1,"Damiano, storia di una famiglia povera"
+aperti,aperti,aperto,ADJ,ADJ,1,1,Il mio Carso
+aprendo,aprere,aprire,VERB,VERB,1,1,Il bacio d'una morta
+ascolto,ascolto,ascoltare,NOUN,VERB,1,1,Il mio Carso
+avanzo,avanzo,avanzare,NOUN,NOUN,1,1,"Damiano, storia di una famiglia povera"
+averne,avere ne,avere,VERB,VERB,1,1,Il bacio d'una morta
+avi,avo,ave,NOUN,NOUN,1,1,Il mio Carso
+avverto,avvertare,avvertire,VERB,VERB,1,1,"Uno, nessuno e centomila"
+candide,candida,candide,NOUN,NOUN,1,1,"Damiano, storia di una famiglia povera"
+capireste,capireste,capire,VERB,VERB,1,1,Il mio Carso
+celeste,celeste,celesto,NOUN,NOUN,1,1,Il bacio d'una morta
+ch',ch',perché,SCONJ,SCONJ,1,1,Il mio Carso
+ché,ché,poiché,SCONJ,SCONJ,1,1,"Uno, nessuno e centomila"
+ciocche,ciocca,ciocche,NOUN,NOUN,1,1,Il bacio d'una morta
+cogli,cogli,cogliere,ADP,VERB,1,1,La testa della vipera
+cogli,cogli,cogliere,DET,NOUN,1,1,Il bacio d'una morta
+col,con il,col,ADP,ADJ,1,1,Il mio Carso
+col,con il,colo,ADP,DET,1,1,La testa della vipera
+colti,colto,cogliere,ADJ,ADJ,1,1,Il mio Carso
+confessi,confere,confettere,VERB,VERB,1,1,Il mio Carso
+corrugò,corrugò,corrugare,NOUN,VERB,1,1,La testa della vipera
+credereste,crederestere,credere,ADJ,VERB,1,1,Il mio Carso
+dabben,dabbene,dabbeno,NOUN,ADJ,1,1,"Damiano, storia di una famiglia povera"
+danno,danno,dare,VERB,VERB,1,1,"Damiano, storia di una famiglia povera"
+deforme,deforme,deformo,ADJ,ADJ,1,1,"Uno, nessuno e centomila"
+dirò,dari,dire,VERB,VERB,1,1,"Damiano, storia di una famiglia povera"
+divento,diventire,diventare,VERB,VERB,1,1,Il mio Carso
+dividerà,dividare,dividere,VERB,VERB,1,1,Cantoni il volontario
+dovetti,dovettare,dovere,AUX,AUX,1,1,"Uno, nessuno e centomila"
+elegantissimo,eleganto,elegante,ADJ,ADJ,1,1,Il bacio d'una morta
+essa,esso,essa,PRON,PRON,1,1,La testa della vipera
+esservi,essere vi,essere,VERB,VERB,1,1,Il mio Carso
+essi,esso,essi,PRON,PRON,1,1,"Uno, nessuno e centomila"
+fido,fido,fidare,ADJ,NOUN,1,1,Cantoni il volontario
+freschissima,freschissimo,fresco,ADJ,ADJ,1,1,Il bacio d'una morta
+frugar,frugar,frugare,VERB,VERB,1,1,"Damiano, storia di una famiglia povera"
+fulve,fulve,fulva,ADJ,NOUN,1,1,La testa della vipera
+gratitudine,gratitudina,gratitudine,NOUN,NOUN,1,1,Cantoni il volontario
+grembialone,grembialoe ne,grembialone,NOUN,NOUN,1,1,Il mio Carso
+guardassi,guardassare,guardare,VERB,VERB,1,1,"Uno, nessuno e centomila"
+implorandone,implorandone,implorando,NOUN,VERB,1,1,Cantoni il volontario
+infanghite,infanghire,infanghito,VERB,ADJ,1,1,Il mio Carso
+innamorato,innamorato,innamorare,NOUN,ADJ,1,1,"Damiano, storia di una famiglia povera"
+insistette,insistette,insistere,VERB,VERB,1,1,La testa della vipera
+invocar,invocar,invocare,VERB,VERB,1,1,"Damiano, storia di una famiglia povera"
+irritato,irritato,irritare,ADJ,VERB,1,1,La testa della vipera
+ispalle,ispalle,ispalla,PROPN,NOUN,1,1,La testa della vipera
+l',il,lo,DET,PRON,1,1,Cantoni il volontario
+le,il,le,DET,PRON,1,1,"Uno, nessuno e centomila"
+leggiere,leggiero,leggiera,ADJ,NOUN,1,1,"Damiano, storia di una famiglia povera"
+levassi,levassi,levattare,VERB,VERB,1,1,"Uno, nessuno e centomila"
+manaccie,manaccie,manaccia,NOUN,NOUN,1,1,La testa della vipera
+maraviglia,maraviglio,maraviglia,NOUN,NOUN,1,1,"Uno, nessuno e centomila"
+morava,morare,moravo,VERB,ADJ,1,1,Il mio Carso
+morta,morto,morire,ADJ,NOUN,1,1,Il bacio d'una morta
+n',n',ne,PRON,X,1,1,Cantoni il volontario
+nerissimi,nerissimo,nero,ADJ,ADJ,1,1,Il bacio d'una morta
+oche,oca,ocare,NOUN,NOUN,1,1,Il mio Carso
+ondati,ondato,ondare,NOUN,VERB,1,1,Il bacio d'una morta
+oppressi,oppresso,opprimere,ADJ,ADJ,1,1,Cantoni il volontario
+ortaglie,ortaglie,ortaglia,NOUN,NOUN,1,1,"Damiano, storia di una famiglia povera"
+personne,personna,personne,X,X,1,1,Cantoni il volontario
+piacciono,piacciere,piacere,VERB,VERB,1,1,"Damiano, storia di una famiglia povera"
+piove,piove,piovere,ADJ,NOUN,1,1,Il mio Carso
+premeva,premere,premerare,VERB,VERB,1,1,La testa della vipera
+provai,provai,provare,VERB,VERB,1,1,"Uno, nessuno e centomila"
+ricciolute,ricciolute,riccioluto,ADJ,ADJ,1,1,Il bacio d'una morta
+risposi,risposare,rispondere,VERB,VERB,1,1,"Uno, nessuno e centomila"
+romori,romori,romore,NOUN,NOUN,1,1,"Damiano, storia di una famiglia povera"
+roveri,rovere,rovero,NOUN,NOUN,1,1,Il mio Carso
+sagaci,sagaci,sagace,ADJ,ADJ,1,1,Il mio Carso
+sbuffò,sbuffò,sbuffare,VERB,VERB,1,1,La testa della vipera
+scesi,scesi,scendere,VERB,VERB,1,1,Il bacio d'una morta
+scolavano,scolavano,scolare,ADJ,VERB,1,1,Il mio Carso
+seduto,seduto,sedere,NOUN,VERB,1,1,La testa della vipera
+seggiola,seggiola,seggiolo,NOUN,NOUN,1,1,La testa della vipera
+sei,sei,essere,AUX,AUX,1,1,Cantoni il volontario
+senta,sentere,sentire,VERB,VERB,1,1,Il mio Carso
+sia,sia,essere,CCONJ,AUX,1,1,"Uno, nessuno e centomila"
+soglia,sogliare,soglia,VERB,VERB,1,1,"Damiano, storia di una famiglia povera"
+son,son,essere,AUX,AUX,1,1,Il mio Carso
+sorrise,sorrise,sorredere,VERB,VERB,1,1,"Uno, nessuno e centomila"
+sottoposta,sottoposto,sottoporre,ADJ,ADJ,1,1,"Damiano, storia di una famiglia povera"
+state,stare,essere,AUX,AUX,1,1,Il mio Carso
+stiracchiate,stiracchiare,stiracchiato,ADJ,ADJ,1,1,"Damiano, storia di una famiglia povera"
+stizzí,stizzí,stizzare,VERB,VERB,1,1,"Uno, nessuno e centomila"
+storpiarono,storpiarono,storpiare,NOUN,VERB,1,1,"Damiano, storia di una famiglia povera"
+strame,strama,strame,NOUN,NOUN,1,1,Il mio Carso
+trasognato,trasognare,trasognato,ADJ,ADJ,1,1,Il mio Carso
+vai,vai,andare,VERB,VERB,1,1,La testa della vipera
+varrebbero,varrebbero,valere,VERB,VERB,1,1,Cantoni il volontario
+velenosissimo,velenosissimo,velenoso,ADJ,ADJ,1,1,"Uno, nessuno e centomila"
+velite,velite,velita,NOUN,NOUN,1,1,"Damiano, storia di una famiglia povera"
+venuti,venere,venire,VERB,VERB,1,1,La testa della vipera
+videro,videro,vedere,VERB,VERB,1,1,Cantoni il volontario
+villose,villosa,villoso,ADJ,ADJ,1,1,La testa della vipera
+voltai,voltare,volgere,VERB,VERB,1,1,"Uno, nessuno e centomila"
+vrai,vrare,vrai,VERB,X,1,1,Cantoni il volontario

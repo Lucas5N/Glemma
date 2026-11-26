@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Se utilizzi questo software nella tua ricerca, cita il repository GLemma insieme al corpus ELTeC-ita."
+title: "GLemma: Confronto spaCy / Stanza sulla lemmatizzazione della narrativa italiana (ELTeC-ita)"
+type: software
+version: "0.2.0"
+date-released: "2026-11-26"
+license: MIT
+repository-code: "https://github.com/Lucas5N/Glemma"
+authors:
+  - alias: "Lucas5N"
+    name: "Luca"
+references:
+  - type: dataset
+    title: "ELTeC-ita: European Literary Text Collection - Italian"
+    authors:
+      - family-names: "Ciotti"
+        given-names: "Fabio"
+      - family-names: "Schöch"
+        given-names: "Christof"
+      - family-names: "Burnard"
+        given-names: "Lou"
+    license: "CC-BY-4.0"
+    url: "https://github.com/COST-ELTeC/ELTeC"

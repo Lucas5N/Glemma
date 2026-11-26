@@ -1,0 +1,52 @@
+\section{Elaborazione del corpus completo e audit dei risultati reali}
+\label{sec:corpus_completo}
+
+\subsection{Esecuzione, checkpoint e tempi reali}
+Tutti i 70 romanzi sono stati elaborati e salvati nel checkpoint verificato \texttt{full\_corpus\_harmonized\_frequencies.jsonl} (\texttt{schema=2}, \texttt{config\_hash} verificato \texttt{a7a70a2e...}). L'ispezione diretta delle registrazioni (\textbf{E1b}) colloca la sessione di calcolo tra \texttt{2026-11-04T11:01:03} e \texttt{2026-11-04T11:51:18} (circa 50 minuti complessivi; somma dei tempi per documento 3.034,42~s, media 43,35~s, mediana 32,58~s, minimo 2,69~s, massimo 248,35~s).
+
+\subsection{Confronto critico con i valori storici e risultati reali su disco}
+La verifica rigorosa sui file effettivi (\texttt{corpus\_metrics\_summary.csv} e \texttt{corpus\_metrics\_aggregate.csv}) ha rivelato che le cifre riportate nelle note storiche preliminari non corrispondevano agli artefatti finali completi: i conteggi reali riflettono effettivamente l'intero corpus da circa 5,5 milioni di parole (Tabella~\ref{tab:corpus_real}).
+
+\begin{table}[H]
+\centering
+\caption{Confronto tra valori storici preliminari e valori reali verificati sugli artefatti dei 70 romanzi.}
+\label{tab:corpus_real}
+\begin{tabular}{lrr}
+\toprule
+\textbf{Metrica} & \textbf{Nota storica (non verificata)} & \textbf{Valore reale su disco (70/70)} \\
+\midrule
+Occorrenze armonizzate spaCy & 2.610.970 & \textbf{5.555.630} \\
+Occorrenze armonizzate Stanza & 2.628.790 & \textbf{5.651.610} \\
+Differenza (Stanza $-$ spaCy) & 17.820 ($\approx 0{,}68\%$) & \textbf{95.980} ($+1{,}73\%$) \\
+Spearman per romanzo (media / mediana) & 0,7426 / 0,7449 & \textbf{0,5866 / 0,5819} \\
+JS distance per romanzo (media / mediana) & 0,2744 / 0,2734 & \textbf{0,2252 / 0,2242} \\
+Jaccard Top-20 per romanzo (media / mediana) & 0,8623 / 0,8621 & \textbf{0,9057 / 0,9048} \\
+\textbf{Spearman aggregato (unione 129.676)} & 0,8458 & \textbf{0,3239} \\
+JS distance aggregata & 0,1839 & \textbf{0,2028} \\
+Jaccard Top-20 aggregato & 0,9048 (19/21) & \textbf{0,8182 (18/22)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Spiegazione del crollo dello Spearman aggregato e delle divergenze principali}
+L'audit \textbf{E1b} spiega esattamente lo scarto tra le due metriche. Sui 129.676 lemmi distinti aggregati:
+\begin{itemize}
+    \item i \textbf{56.570 lemmi condivisi} coprono il 95,1\% delle occorrenze di spaCy (5.282.939) e il 99,2\% di quelle di Stanza (5.604.395), con una correlazione di Spearman sul solo vocabolario condiviso pari a \textbf{0,9155};
+    \item esistono però \textbf{56.109 lemmi esclusivi di spaCy} (272.691 occorrenze) contro 16.997 esclusivi di Stanza (47.215 occorrenze): la presenza di decine di migliaia di forme $(>0, 0)$ contro $(0, >0)$ nella coda della distribuzione abbatte lo Spearman sull'unione a \textbf{0,3239}. Filtrando per frequenza minima crescente, lo Spearman sull'unione risale infatti rapidamente: $0{,}4896$ ($\text{freq} \ge 2$), $0{,}6027$ ($\ge 5$), $0{,}6644$ ($\ge 10$) e $0{,}7857$ ($\ge 50$).
+\end{itemize}
+L'analisi delle maggiori differenze in \texttt{corpus\_top\_lemma\_differences.csv} (Figura~\ref{fig:corpus_figs}) individua due cause strutturali non catturate dall'armonizzazione \texttt{v1}: (a) le \textbf{preposizioni articolate elise e arcaiche} (\textit{dell'}, \textit{all'}, \textit{nell'}, \textit{dall'}, \textit{de'}, ecc.), che producono in spaCy 29.430 occorrenze residue di \texttt{"di il"} (11.161), \texttt{"a il"} (8.512), \texttt{"in il"} (5.273) e \texttt{"da il"} (3.422) mentre Stanza le spezza in \texttt{ADP} + \textit{l'} aumentando i conteggi di \textit{il} ($+28.032$) e delle preposizioni semplici; (b) i \textbf{verbi con clitici enclitici}, che Stanza separa in MWT incrementando sistematicamente sia i pronomi (\textit{si} $+20.209$, \textit{la} $+19.269$, \textit{gli} $+13.975$, \textit{mi} $+8.503$) sia i principali lemmi verbali (\textit{essere} $+11.476$, \textit{avere} $+8.609$, \textit{fare} $+7.026$, \textit{dire} $+6.684$). Emergono inoltre varianti ortografiche e di elisione (\texttt{ch'} 4.591 vs 0; \texttt{perché} 11.289 vs 18.732) e 262 lemmi con parentesi di nota non chiuse (\texttt{fidia(1}) dovute all'ordine delle regex in \texttt{normalize\_lemma\_punctuation}.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{0.49\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_corpus_metrics_distribution.png}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.49\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_top_lemma_differences.png}
+\end{minipage}
+\caption{Risultati aggregati sull'intero corpus (70 romanzi): distribuzione delle metriche per romanzo (sinistra) e primi 20 lemmi per differenza assoluta (destra).}
+\label{fig:corpus_figs}
+\end{figure}

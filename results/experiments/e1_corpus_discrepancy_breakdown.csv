@@ -1,0 +1,7 @@
+category,distinct_lemmas,spacy_occ,stanza_occ,net_diff_stanza_minus_spacy
+all_lemmas,129676,5555630,5651610,95980
+shared_lemmas,56570,5282939,5604395,321456
+spacy_exclusive_lemmas,56109,272691,0,-272691
+stanza_exclusive_lemmas,16997,0,47215,47215
+"spacy_unharmonized_space_preps (di il, a il, ...)",5,29430,0,-29430
+unclosed_footnote_parens (es. fidia(1),262,262,0,-262
