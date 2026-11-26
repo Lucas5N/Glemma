@@ -2,7 +2,7 @@
 
 Repository: `https://github.com/Lucas5N/Glemma`
 
-**GLemma** analizza in modo sistematico e riproducibile le divergenze linguistiche e quantitative tra **spaCy** (`it_core_news_lg`) e **Stanza** (`it`) nell'elaborazione della narrativa letteraria italiana (**ELTeC-ita**, 70 romanzi XML-TEI, 1842--1926).
+**GLemma** (Sapienza Università di Roma — Corso di Digital Humanities, Prof. Julian Bogdani) analizza in modo sistematico e riproducibile le divergenze linguistiche e quantitative tra **spaCy** (`it_core_news_lg`) e **Stanza** (`it`) nell'elaborazione della narrativa letteraria italiana (**ELTeC-ita**, 70 romanzi XML-TEI, 1842--1926).
 
 ## Cosa fa e risultati principali verificati
 

@@ -1,18 +1,34 @@
 \begin{titlepage}
 \centering
-\vspace*{1.5cm}
+\vspace*{0.8cm}
+\IfFileExists{figures/sapienza_logo.pdf}{%
+  \includegraphics[height=2.5cm]{sapienza_logo.pdf}\\[0.8cm]%
+}{%
+  \IfFileExists{figures/sapienza_logo.png}{%
+    \includegraphics[height=2.5cm]{sapienza_logo.png}\\[0.8cm]%
+  }{%
+    \IfFileExists{figures/sapienza_logo.jpg}{%
+      \includegraphics[height=2.5cm]{sapienza_logo.jpg}\\[0.8cm]%
+    }{%
+      {\color{sapienzared}\rule{0.72\textwidth}{1.6pt}}\\[0.35cm]
+      {\Large\bfseries\color{sapienzared} SAPIENZA --- UNIVERSITÀ DI ROMA}\\[0.25cm]
+      {\color{sapienzared}\rule{0.72\textwidth}{1.6pt}}\\[0.9cm]
+    }%
+  }%
+}
 {\large \UniversityName \par}
-\vspace{0.4cm}
-{\normalsize \CourseName \par}
-\vspace{2.2cm}
-{\LARGE \bfseries \ProjectTitle \par}
-\vspace{1.2cm}
-{\large Report tecnico-scientifico e revisione metodologica \par}
-\vspace{2.0cm}
+\vspace{0.3cm}
+{\normalsize Corso di \textbf{\CourseName} \par}
+\vspace{1.8cm}
+{\LARGE \bfseries \color{sapienzared} \ProjectTitle \par}
+\vspace{0.8cm}
+{\large Report scientifico, audit metodologico e analisi sperimentale \par}
+\vspace{1.6cm}
 \begin{tabular}{rl}
 \textbf{Autore:} & \AuthorName \\
+\textbf{Corso:} & \CourseName \\
 \textbf{Anno Accademico:} & \AcademicYear \\
-\textbf{Strumenti valutati:} & spaCy 3.8.18 (\texttt{it\_core\_news\_lg} 3.8.0) vs Stanza 1.15.0 (\texttt{it}) \\
+\textbf{Strumenti:} & spaCy 3.8.18 (\texttt{it\_core\_news\_lg} 3.8.0) vs Stanza 1.15.0 (\texttt{it}) \\
 \textbf{Corpus:} & ELTeC-ita (70 romanzi XML-TEI, 1842--1926) \\
 \textbf{Repository:} & \url{https://github.com/Lucas5N/Glemma} \\
 \end{tabular}
@@ -21,7 +37,7 @@
 \end{titlepage}
 
 \begin{abstract}
-Il progetto \textbf{GLemma} analizza le divergenze linguistiche, strutturali e quantitative tra due diffuse pipeline di elaborazione del linguaggio naturale per l'italiano --- \textbf{spaCy} (\texttt{it\_core\_news\_lg}) e \textbf{Stanza} (\texttt{it}) --- applicate ai romanzi letterari ottocenteschi e primo-novecenteschi del corpus \textbf{ELTeC-ita} (70 romanzi in formato XML-TEI, 33.142.275 caratteri estratti, 5.486.084 parole separate da spazi). L'analisi integra tre livelli: (1) un esperimento preliminare token-a-token su 6 estratti iniziali da 2.000 caratteri (2.222 token allineati, accordo POS del 94,28\% e lemma case-insensitive del 93,34\%, con revisione manuale non rappresentativa di 30 divergenze), affiancato da una procedura di armonizzazione delle preposizioni articolate che riduce lo scarto quantitativo sul campione da 123 a 21 occorrenze; (2) l'elaborazione completa dei 70 romanzi con frequenze armonizzate salvate tramite checkpoint verificato; (3) una revisione critica e nuovi esperimenti diagnostici su un campione stratificato esteso a tutti i 70 romanzi (140 estratti interni, 45.204 token non-punteggiatura allineati). La verifica diretta sugli artefatti dell'intero corpus ha corretto valori storici imprecisi: le occorrenze armonizzate reali ammontano a 5.555.630 per spaCy e 5.651.610 per Stanza (scarto di 95.980 occorrenze, $+1{,}73\%$), con correlazione di Spearman media per romanzo di $0{,}5866$ e distanza di Jensen-Shannon media di $0{,}2252$, mentre sull'aggregato di 129.676 lemmi distinti lo Spearman scende a $0{,}3239$ sull'unione a causa dell'elevata quota di lemmi esclusivi di spaCy (56.109 voci), pur rimanendo a $0{,}9155$ sul vocabolario condiviso (56.570 lemmi). Le analisi per categoria grammaticale sul campione stratificato mostrano infine che, se le classi funzionali e nominali superano il 95\% di accordo, i verbi scendono al 77,55\% di accordo nella lemmatizzazione, e il 74,41\% delle divergenze di segmentazione deriva da preposizioni articolate/elise seguite dal 14,86\% di verbi con clitici enclitici.
+Il progetto \textbf{GLemma} confronta due popolari strumenti di analisi automatica del testo italiano --- \textbf{spaCy} e \textbf{Stanza} --- su 70 romanzi letterari italiani (1842--1926) del corpus \textbf{ELTeC-ita} (33,14 milioni di caratteri e 5,49 milioni di parole). Il lavoro combina: (1) un confronto preliminare parola per parola su 6 estratti iniziali (2.222 token allineati, 94,28\% di accordo grammaticale e 93,34\% sui lemmi), affiancato da una procedura di armonizzazione delle preposizioni articolate (\textit{della} $\rightarrow$ \texttt{di+la}); (2) l'elaborazione completa dei 70 romanzi con checkpoint verificati; (3) una revisione critica e un nuovo esperimento stratificato su tutti i 70 romanzi (140 estratti interni, 45.204 parole allineate senza punteggiatura). La verifica sui file reali di disco ha corretto alcune stime storiche imprecise: le occorrenze complessive sono 5.555.630 in spaCy e 5.651.610 in Stanza (+95.980, $+1{,}73\%$), con distanza di Jensen-Shannon media di $0{,}2252$ per romanzo. Sull'aggregato di 129.676 lemmi distinti, la correlazione di Spearman sull'unione scende a $0{,}3239$ per colpa di oltre 56.000 forme rare esclusive di spaCy, ma rimane altissima ($0{,}9155$) sulle 56.570 parole condivise. L'analisi per categoria grammaticale mostra infine che nomi, preposizioni e articoli superano il 95\% di accordo, mentre i verbi scendono al 77,55\% nella lemmatizzazione a causa di flessioni storiche e clitici enclitici.
 \end{abstract}
 \clearpage
 \tableofcontents

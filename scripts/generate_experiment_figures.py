@@ -17,6 +17,10 @@ REP_FIG = ROOT / "report" / "figures"
 EXP_FIG.mkdir(parents=True, exist_ok=True)
 REP_FIG.mkdir(parents=True, exist_ok=True)
 
+SAPIENZA_RED = "#822433"
+SAPIENZA_ROSE = "#C06C78"
+SAPIENZA_SLATE = "#4A4A4A"
+
 sns.set_theme(style="whitegrid")
 
 
@@ -34,8 +38,16 @@ def fig_upos() -> None:
         "lemma_ci_agreement_pct": "Accordo Lemma case-insensitive (%)",
     })
     order = main.sort_values("lemma_ci_agreement_pct")["stanza_pos"].tolist()
-    fig, ax = plt.subplots(figsize=(9.5, 5.2))
-    sns.barplot(data=long, y="stanza_pos", x="pct", hue="metric", order=order, ax=ax)
+    fig, ax = plt.subplots(figsize=(9.5, 5.0))
+    sns.barplot(
+        data=long,
+        y="stanza_pos",
+        x="pct",
+        hue="metric",
+        order=order,
+        palette=[SAPIENZA_SLATE, SAPIENZA_RED],
+        ax=ax,
+    )
     ax.set(
         xlabel="Accordo spaCy / Stanza (%)",
         ylabel="Categoria grammaticale (UPOS Stanza)",
@@ -50,7 +62,7 @@ def fig_upos() -> None:
 def fig_diachronic_and_unaligned() -> None:
     per = pd.read_csv(EXP_DIR / "e2_by_period.csv")
     un = pd.read_csv(EXP_DIR / "e2_unaligned_taxonomy.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(12.5, 4.3))
+    fig, axes = plt.subplots(1, 2, figsize=(12.4, 4.2))
 
     per_long = per.melt(
         id_vars=["period"],
@@ -63,7 +75,15 @@ def fig_diachronic_and_unaligned() -> None:
         "lemma_ci_nopunct_pct": "Lemma CI agreement",
         "coverage_spacy_nopunct_pct": "Copertura allineamento",
     })
-    sns.lineplot(data=per_long, x="period", y="pct", hue="metric", marker="o", ax=axes[0])
+    sns.lineplot(
+        data=per_long,
+        x="period",
+        y="pct",
+        hue="metric",
+        marker="o",
+        palette=[SAPIENZA_RED, SAPIENZA_SLATE, SAPIENZA_ROSE],
+        ax=axes[0],
+    )
     axes[0].set(
         xlabel="Periodo storico corretto",
         ylabel="Percentuale (%)",
@@ -80,7 +100,7 @@ def fig_diachronic_and_unaligned() -> None:
         "other_tokenization": "Altro",
     }
     un["label"] = un["unaligned_category"].map(lambda x: labels.get(x, x))
-    sns.barplot(data=un, y="label", x="share_pct", ax=axes[1], color="#4C72B0")
+    sns.barplot(data=un, y="label", x="share_pct", ax=axes[1], color=SAPIENZA_RED)
     axes[1].set(
         xlabel="Quota sui 3.075 gruppi non allineati (%)",
         ylabel="",
@@ -102,8 +122,8 @@ def fig_e3_sensitivity() -> None:
         "5_prep_v2_pos_guard": "5: Prep v2+POS",
     }
     df["label"] = df["config"].map(lambda x: short.get(x, x))
-    fig, axes = plt.subplots(1, 2, figsize=(12.2, 4.2))
-    sns.barplot(data=df, x="label", y="token_diff_pct", ax=axes[0], color="#4C72B0")
+    fig, axes = plt.subplots(1, 2, figsize=(12.0, 4.1))
+    sns.barplot(data=df, x="label", y="token_diff_pct", ax=axes[0], color=SAPIENZA_RED)
     axes[0].set(
         xlabel="",
         ylabel="Differenza occorrenze Stanza - spaCy (%)",
@@ -111,8 +131,22 @@ def fig_e3_sensitivity() -> None:
     )
     axes[0].tick_params(axis="x", rotation=20)
 
-    axes[1].plot(df["label"], df["novel_mean_spearman"], marker="o", label="Spearman medio per romanzo (unione)")
-    axes[1].plot(df["label"], df["novel_mean_js_distance"], marker="s", label="Distanza JS media per romanzo")
+    axes[1].plot(
+        df["label"],
+        df["novel_mean_spearman"],
+        marker="o",
+        color=SAPIENZA_RED,
+        linewidth=2,
+        label="Spearman medio per romanzo (unione)",
+    )
+    axes[1].plot(
+        df["label"],
+        df["novel_mean_js_distance"],
+        marker="s",
+        color=SAPIENZA_SLATE,
+        linewidth=2,
+        label="Distanza JS media per romanzo",
+    )
     axes[1].set(xlabel="", ylabel="Valore metrica", title="E3: Convergenza distribuzionale")
     axes[1].tick_params(axis="x", rotation=20)
     axes[1].legend(fontsize=8)

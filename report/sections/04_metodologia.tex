@@ -1,28 +1,12 @@
-\section{Metodologia della pipeline}
+\section{Metodologia e metriche di confronto}
 \label{sec:metodologia}
 
-\subsection{Estrazione, normalizzazione e configurazione dei modelli}
-Il testo viene estratto da ciascun \texttt{<body>} concatenando i nodi testuali di \texttt{itertext()} con spazio e collassando gli spazi multipli (\texttt{re.sub(r"\textbackslash s+", " ", text).strip()}). I testi estratti sono memorizzati e validati tramite hash SHA-256 rispetto agli XML sorgenti. L'annotazione impiega \texttt{spacy.load("it\_core\_news\_lg")} (eseguendo l'intera pipeline standard nel baseline \texttt{v1}) e \texttt{stanza.Pipeline(lang="it", processors="tokenize,pos,lemma")} su GPU NVIDIA GeForce RTX 5060 Laptop (Python 3.12.16, spaCy 3.8.18, Stanza 1.15.0, PyTorch 2.15.0).
+\subsection{Armonizzazione delle preposizioni articolate (pipeline \texttt{v1})}
+I modelli sono eseguiti su GPU NVIDIA GeForce RTX 5060 Laptop (Python 3.12.16). Per confrontare i lemmi sul piano quantitativo, la pipeline \texttt{v1} trasforma sia le 30 preposizioni articolate canoniche (\texttt{di, a, da, in, su} $\times$ \texttt{il, lo, la, i, gli, le}) più \texttt{col}/\texttt{coi} in spaCy e Stanza, sia le coppie adiacenti \texttt{ADP+DET} prodotte da Stanza in un'unica etichetta canonica \texttt{prep+art} (es.\ \textit{della} $\rightarrow$ \texttt{di+la}). Nel campione preliminare la fusione avviene anche tra frasi diverse senza pulizia della punteggiatura; nel corpus completo avviene solo entro la stessa frase e rimuove punteggiatura esterna e indici numerici finali.
 
-\subsection{Allineamento token-a-token e metriche di accordo}
-Sul campione preliminare, le sequenze di token (inclusa la punteggiatura nella procedura storica) vengono allineate con \texttt{difflib.SequenceMatcher(autojunk=False)} sulla superficie esatta (\texttt{t.surface}). Sui token allineati si calcolano l'accordo POS, l'accordo di lemma esatto e l'accordo di lemma \textit{case-insensitive}. Come evidenziato in Sezione~\ref{sec:limiti}, i gruppi di token non allineati vengono esclusi dal denominatore di accordo; inoltre l'accordo tra due sistemi automatici non misura l'accuratezza rispetto a una verità linguistica.
-
-\subsection{Armonizzazione delle preposizioni articolate}
-Per rendere comparabili le frequenze dei lemmi, la pipeline \texttt{v1} applica una regola di canonicalizzazione basata sulla superficie:
-\begin{enumerate}
-    \item le 30 preposizioni articolate canoniche (\texttt{di, a, da, in, su} $\times$ \texttt{il, lo, la, i, gli, le}) più \texttt{col} e \texttt{coi} (32 forme in totale) vengono mappate alla forma canonica \texttt{prep+art} (es. \textit{della} $\rightarrow$ \texttt{di+la});
-    \item in Stanza, le coppie adiacenti \texttt{ADP} + \texttt{DET} appartenenti al prodotto cartesiano delle 5 preposizioni e 6 articoli (30 coppie) vengono fuse in \texttt{prep+art}.
-\end{enumerate}
-Va segnalata una differenza di policy fra esperimenti: sul campione storico la fusione di Stanza consente anche attraversamenti di confine di frase (\texttt{across\_sentences=True}, dove comunque i casi osservati sono 0) e non applica la pulizia della punteggiatura ai lemmi; nella pipeline completa la fusione è ristretta alla stessa frase (\texttt{sent\_id}) e precede l'applicazione di \texttt{normalize\_lemma\_punctuation} (che rimuove eventuali richiami \texttt{(1)} finali e punteggiatura esterna, filtrando i soli token alfabetici).
-
-\subsection{Metriche distribuzionali}
-Sulle distribuzioni di frequenza di ciascun documento e sull'aggregato di corpus si calcolano tre indicatori sul vocabolario unione $V = V_{\text{spaCy}} \cup V_{\text{Stanza}}$ (con frequenze $0$ per i lemmi assenti in uno dei due modelli):
-\begin{itemize}
-    \item \textbf{Correlazione di rango di Spearman} ($\rho$)~\cite{spearman1904proof}: misura la concordanza monotonica dell'ordinamento per frequenza su $V$.
-    \item \textbf{Distanza di Jensen-Shannon} ($d_{\text{JS}}$ in base 2)~\cite{lin1991divergence,endres2003metric}: definita sulle distribuzioni di probabilità normalizzate $P, Q$ su $V$ come
-    \[
-        d_{\text{JS}}(P, Q) = \sqrt{\frac{1}{2} D_{\text{KL}}\!\left(P \,\middle\|\, M\right) + \frac{1}{2} D_{\text{KL}}\!\left(Q \,\middle\|\, M\right)}, \quad M = \frac{P + Q}{2},
-    \]
-    compresa in $[0, 1]$, dove $d_{\text{JS}}^2$ corrisponde alla divergenza JS. Nei notebook esplorativi iniziali il valore $0{,}3427 \rightarrow 0{,}2837$ era stato impropriamente etichettato ``JS divergence'', mentre l'audit del codice conferma trattarsi della \textit{distanza} $d_{\text{JS}}$.
-    \item \textbf{Similarità di Jaccard sui Top-20}~\cite{jaccard1912distribution}: $J_{20} = |T_{\text{spaCy}}^{(20)} \cap T_{\text{Stanza}}^{(20)}| / |T_{\text{spaCy}}^{(20)} \cup T_{\text{Stanza}}^{(20)}|$.
-\end{itemize}
+\subsection{Come si misurano accordo e somiglianza tra distribuzioni}
+\intuizione{Le metriche statistiche usate}{
+\textbf{Accordo token-a-token:} si affiancano le parole identiche dei due modelli (\texttt{SequenceMatcher}); la percentuale dice quante volte danno lo stesso POS o lemma, ma \emph{non} dice chi ha ragione (se entrambi sbagliano, l'accordo resta alto).\\
+\textbf{Correlazione di Spearman ($\rho$)}~\cite{spearman1904proof}: verifica se la classifica delle parole dalla più frequente alla più rara segue lo stesso ordine ($1$ = classifica identica). Calcolata sull'\emph{unione} dei due vocabolari, risente moltissimo delle parole rare viste da un solo modello ($0$ nell'altro).\\
+\textbf{Distanza di Jensen-Shannon ($d_{\text{JS}}$)}~\cite{lin1991divergence,endres2003metric}: misura la distanza complessiva tra due distribuzioni di frequenza normalizzate ($0$ = identiche, $1$ = totalmente diverse). A differenza della \emph{divergenza} ($d_{\text{JS}}^2$), nei notebook iniziali era stata chiamata ``JS divergence'' ma il codice calcola propriamente la distanza $d_{\text{JS}}$.\\
+\textbf{Jaccard Top-20 ($J_{20}$)}~\cite{jaccard1912distribution}: frazione di parole condivise tra le prime 20 più frequenti di ciascun modello.}
