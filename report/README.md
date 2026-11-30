@@ -2,7 +2,7 @@
 ## Compilazione
 
     cd report
-    pdflatex -interaction=nonstopmode main.tex
+    pdflatex -interaction=nonstopmode Glemma.tex
     bibtex main
-    pdflatex -interaction=nonstopmode main.tex
-    pdflatex -interaction=nonstopmode main.tex
+    pdflatex -interaction=nonstopmode Glemma.tex
+    pdflatex -interaction=nonstopmode Glemma.tex
