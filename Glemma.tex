@@ -1,0 +1,397 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+\definecolor{sapienzared}{RGB}{130,36,51}
+\definecolor{sapienzadark}{RGB}{92,22,34}
+\definecolor{sapienzatint}{RGB}{251,244,245}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}{report/figures/}{../figures/}}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+
+\newcommand{\ProjectTitle}{GLemma: Confronto Metodologico e Quantitativo tra spaCy e Stanza su ELTeC-ita}
+\newcommand{\AuthorName}{Luca (GitHub: \texttt{Lucas5N})}
+\newcommand{\CourseName}{Digital Humanities (Prof. Julian Bogdani)}
+\newcommand{\UniversityName}{Sapienza Università di Roma}
+\newcommand{\AcademicYear}{2025/2026}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=sapienzared,
+  citecolor=sapienzared,
+  urlcolor=sapienzared
+}
+
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3.0ex \@plus -1ex \@minus -.2ex}{1.4ex \@plus .2ex}{\normalfont\Large\bfseries\color{sapienzared}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-2.2ex \@plus -0.8ex \@minus -.2ex}{1.0ex \@plus .2ex}{\normalfont\large\bfseries\color{sapienzadark}}}
+\makeatother
+
+\newcommand{\intuizione}[2]{\par\smallskip\noindent\fboxsep=6pt\fcolorbox{sapienzared}{sapienzatint}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}\small\textbf{\color{sapienzared}#1:} #2\end{minipage}}\par\smallskip}
+\renewcommand{\contentsname}{Indice}
+\renewcommand{\listfigurename}{Elenco delle figure}
+\renewcommand{\listtablename}{Elenco delle tabelle}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\tablename}{Tabella}
+\renewcommand{\refname}{Bibliografia}
+\renewcommand{\bibname}{Bibliografia}
+\renewcommand{\abstractname}{Abstract}
+\renewcommand{\appendixname}{Appendice}
+
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{0.8cm}
+\includegraphics[height=2.5cm]{sapienza_logo.png}\\[0.7cm]
+{\large \UniversityName \par}
+\vspace{0.3cm}
+{\normalsize Corso di \textbf{\CourseName} \par}
+\vspace{1.8cm}
+{\LARGE \bfseries \color{sapienzared} \ProjectTitle \par}
+\vspace{0.8cm}
+{\large Report scientifico, audit metodologico e analisi sperimentale \par}
+\vspace{1.6cm}
+\begin{tabular}{rl}
+\textbf{Autore:} & \AuthorName \\
+\textbf{Corso:} & \CourseName \\
+\textbf{Anno accademico:} & \AcademicYear \\
+\textbf{Strumenti:} & spaCy 3.8.18 (\texttt{it\_core\_news\_lg} 3.8.0) vs Stanza 1.15.0 (\texttt{it}) \\
+\textbf{Corpus:} & ELTeC-ita (70 romanzi XML-TEI, 1842--1926) \\
+\textbf{Repository:} & \url{https://github.com/Lucas5N/Glemma} \\
+\end{tabular}
+\vfill
+\end{titlepage}
+
+\begin{abstract}
+Il progetto \textbf{GLemma} confronta due popolari strumenti di analisi automatica: \textbf{spaCy} e \textbf{Stanza}. Su 70 romanzi letterari italiani (1842--1926) del corpus \textbf{ELTeC-ita} (33,14 milioni di caratteri e 5,49 milioni di parole). Il lavoro combina: (1) un confronto preliminare parola per parola su 6 estratti iniziali (2.222 token allineati, 94,28\% di accordo grammaticale e 93,34\% sui lemmi), affiancato da una procedura di armonizzazione delle preposizioni articolate (\textit{della} $\rightarrow$ \texttt{di+la}); (2) l'elaborazione completa dei 70 romanzi con checkpoint verificati; (3) una revisione critica e un nuovo esperimento stratificato su tutti i 70 romanzi (140 estratti interni, 45.204 parole allineate senza punteggiatura). La verifica sui file reali di disco ha corretto alcune stime storiche imprecise: le occorrenze complessive sono 5.555.630 in spaCy e 5.651.610 in Stanza (+95.980, $+1{,}73\%$), con distanza di Jensen-Shannon media di $0{,}2252$ per romanzo. Sull'aggregato di 129.676 lemmi distinti, la correlazione di Spearman sull'unione scende a $0{,}3239$ per colpa di oltre 56.000 forme rare esclusive di spaCy, ma rimane altissima ($0{,}9155$) sulle 56.570 parole condivise. L'analisi per categoria grammaticale mostra infine che nomi, preposizioni e articoli superano il 95\% di accordo, mentre i verbi scendono al 77,55\% nella lemmatizzazione a causa di flessioni storiche e clitici.
+\end{abstract}
+\clearpage
+\tableofcontents
+\clearpage
+
+\section{Introduzione}
+\label{sec:introduzione}
+
+Studiare grandi collezioni di romanzi richiede strumenti automatici che riconoscano le parole, la loro funzione grammaticale e la loro forma base. Due delle librerie Python più diffuse per l'italiano sono \textbf{spaCy}~\cite{honnibal2020spacy} e \textbf{Stanza}~\cite{qi2020stanza}, ma scelte tecniche diverse possono produrre conteggi lessicali sensibilmente differenti sugli stessi testi.
+
+\textbf{GLemma} misura e spiega queste differenze sui 70 romanzi ottocenteschi e primo-novecenteschi di \textbf{ELTeC-ita}~\cite{schoech2021eltec}, rispondendo a quattro domande:
+\begin{enumerate}
+    \item \textbf{RQ1:} Quanto concordano spaCy e Stanza su grammatica e lemmi, e quali categorie di parole creano più disaccordi?
+    \item \textbf{RQ2:} Quanto incidono le parole composte come preposizioni articolate (\textit{della}) e verbi con pronomi attaccati (\textit{dirmi}, \textit{sentirsi})?
+    \item \textbf{RQ3:} Quanto migliora la comparabilità armonizzando le preposizioni articolate, e cosa resta escluso nella versione iniziale?
+    \item \textbf{RQ4:} Quali limiti metodologici (campioni piccoli, punteggiatura, errori nei metadati) influenzano l'interpretazione dei risultati?
+\end{enumerate}
+
+\section{Nozioni di base sull'analisi automatica del testo}
+\label{sec:background}
+
+\intuizione{Token, POS, Lemma e MWT}{
+\textbf{Tokenizzare} significa dividere una frase in componenti elementari come parole e segni di punteggiatura. Il \textbf{POS tagging} assegna ad ogni componente il suo ruolo grammaticale nello standard internazionale Universal Dependencies~\cite{demarneffe2021ud} (es.\ \texttt{NOUN} nome, \texttt{VERB} verbo, \texttt{ADP} preposizione). La \textbf{lemmatizzazione} riduce ogni parola flessa alla voce base da vocabolario (\textit{andavo} $\rightarrow$ \textit{andare}, \textit{candide} $\rightarrow$ \textit{candido}). I \textbf{Multi-Word Tokens (MWT)} sono parole scritte unite che contengono due unità grammaticali, come \textit{della} (\textit{di} + \textit{la}) o \textit{farlo} (\textit{fare} + \textit{lo}).}
+
+Pur adottando entrambi lo schema annotativo Universal Dependencies per l'italiano, \textbf{spaCy} e \textbf{Stanza} implementano architetture e strategie di elaborazione profondamente diverse. Comprenderne il funzionamento interno è essenziale per interpretare le divergenze misurate in GLemma.
+
+\section{Come funziona spaCy}
+\label{sec:spacy}
+
+\textbf{spaCy}~\cite{honnibal2020spacy} è un framework orientato alle prestazioni industriali che separa una prima fase basata su regole deterministiche da una sequenza di componenti neurali modulari. Nella configurazione italiana utilizzata in GLemma (\texttt{spacy==3.8.18}, modello \texttt{it\_core\_news\_lg==3.8.0}), la pipeline attiva sette stadi successivi:
+
+\begin{center}
+\small
+\texttt{tokenizer (regole)} $\rightarrow$ \texttt{tok2vec} $\rightarrow$ \texttt{morphologizer} $\rightarrow$ \texttt{tagger} $\rightarrow$ \texttt{parser} $\rightarrow$ \texttt{lemmatizer} $\rightarrow$ \texttt{attribute\_ruler} $\rightarrow$ \texttt{ner}
+\end{center}
+
+\begin{enumerate}
+    \item \textbf{Tokenizzazione basata su regole (non distruttiva):} spaCy non usa una rete neurale per tagliare il testo. Applica invece regole deterministiche su spazi, prefissi, suffissi, infissi e una lista di eccezioni linguistiche dell'italiano, conservando sempre la posizione esatta (\textit{offset}) nel testo originale. Per questo motivo lascia le preposizioni articolate (\textit{della}, \textit{nel}, \textit{col}) e i verbi con clitici enclitici (\textit{sentirsi}, \textit{farlo}) come un unico token grafico.
+    \item \textbf{Codifica contestuale condivisa (\texttt{tok2vec}):} trasforma ogni token e il suo contesto vicino in una rappresentazione numerica densa (vettore), che funge da base comune letta da tutti i moduli successivi.
+    \item \textbf{Analisi grammaticale (\texttt{morphologizer} e \texttt{tagger}):} a partire dai vettori di \texttt{tok2vec}, predice la categoria grammaticale UPOS (\texttt{t.pos\_}) e i tratti morfologici (genere, numero, modo e tempo verbale).
+    \item \textbf{Lemmatizzazione (\texttt{lemmatizer} e \texttt{attribute\_ruler}):} combina tabelle di corrispondenza lessicale, regole morfologiche e correzioni esplicite (\texttt{attribute\_ruler}) sulla base del POS predetto. È proprio questo meccanismo a produrre per le preposizioni articolate lemmi analitici separati da spazio come \texttt{"di il"} o \texttt{"in il"}.
+    \item \textbf{Moduli finali (\texttt{parser} e \texttt{ner}):} eseguono rispettivamente l'analisi delle dipendenze sintattiche e il riconoscimento delle entità nominate. Come dimostrato nel benchmark \textbf{D1}, poiché GLemma estrae esclusivamente token, POS e lemmi, disabilitare \texttt{parser} e \texttt{ner} lascia inalterato il risultato raddoppiando la velocità.
+\end{enumerate}
+
+\section{Come funziona Stanza}
+\label{sec:stanza}
+
+\textbf{Stanza}~\cite{qi2020stanza} (versione 1.15.0) è la libreria NLP sviluppata dallo Stanford NLP Group e progettata nativamente attorno ai treebank Universal Dependencies per l'italiano. A differenza di spaCy, adotta un'architettura neurale \textit{end-to-end} completamente basata su reti profonde, in cui in GLemma vengono attivati solo i tre processori necessari (\texttt{tokenize,pos,lemma}):
+
+\begin{enumerate}
+    \item \textbf{Tokenizzazione neurale, divisione in frasi ed espansione MWT (\texttt{tokenize}):} un modello neurale a livello di caratteri legge il testo grezzo e decide congiuntamente i confini delle frasi e dei token. Quando incontra un \textit{Multi-Word Token}, il modulo MWT lo scompone esplicitamente in più parole sintattiche autonome (es.\ \textit{della} $\rightarrow$ \textit{di} + \textit{la}; \textit{dell'} $\rightarrow$ \textit{di} + \textit{l'}; \textit{sentirsi} $\rightarrow$ \textit{sentire} + \textit{si}). In questo caso i token figli ereditano gli offset del token genitore nel testo originale.
+    \item \textbf{POS tagging contestuale (\texttt{pos}):} reti neurali ricorrenti bidirezionali (BiLSTM) leggono l'intera frase già segmentata per assegnare a ogni parola sintattica --- incluse le unità espanse dai MWT --- il tag UPOS e i tratti morfologici.
+    \item \textbf{Lemmatizzazione ibrida dizionario + \textit{seq2seq} (\texttt{lemma}):} per ricondurre la parola alla forma base, Stanza interroga prima un dizionario di forme note osservate in addestramento (abbinate al POS); per parole rare, flesse o mai viste utilizza invece un generatore neurale carattere-per-carattere (\textit{seq2seq}) guidato dal contesto morfologico. Questo approccio gestisce spesso meglio le flessioni verbali dell'italiano, pur potendo talvolta trattenere residui di punteggiatura in sequenze ortografiche insolite.
+\end{enumerate}
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\caption{Confronto sintetico tra l'architettura di spaCy e quella di Stanza nella configurazione di GLemma.}
+\label{tab:spacy_vs_stanza}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}
+                                >{\raggedright\arraybackslash}X
+                                >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Aspetto} & \textbf{spaCy (\texttt{it\_core\_news\_lg})} & \textbf{Stanza (\texttt{it})} \\
+\midrule
+Tokenizzazione & Regole deterministiche ed eccezioni & Rete neurale a livello di caratteri \\
+Preposizioni articolate & Token unico (lemma spesso analitico es.\ \texttt{"di il"}) & Scomposte in due parole (\texttt{ADP} + \texttt{DET}) \\
+Verbi con clitici & Token unico (\textit{sentirsi}, \textit{farlo}) & Espansi in due parole (\textit{sentire} + \textit{si}) \\
+POS tagging & Vettori contestuali \texttt{tok2vec} + classificatore & Reti BiLSTM sull'intera frase \\
+Lemmatizzazione & Tabelle lessicali + regole morfologiche & Dizionario + generatore neurale \textit{seq2seq} \\
+Pipeline in GLemma & 7 moduli attivi di default (\texttt{D1} mostra che 5 bastano) & 3 moduli mirati (\texttt{tokenize,pos,lemma}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Senza un passo di riconciliazione, queste differenze architetturali fanno sì che Stanza generi sistematicamente più token rispetto a spaCy e conteggi incompatibili per preposizioni, articoli, pronomi e verbi.
+
+\pagebreak
+\section{Corpus ELTeC-ita e verifica dei metadati}
+\label{sec:corpus}
+
+Il corpus comprende \textbf{70 romanzi} italiani (1842--1926) in formato XML-TEI P5~\cite{tei_p5,ciotti_eltec_ita} presenti in \texttt{corpus\_source/level1/} (testi di pubblico dominio, marcatura XML sotto licenza CC BY 4.0). La pipeline estrae il solo testo narrativo contenuto dentro \texttt{<body>}, escludendo intestazioni bibliografiche (\texttt{<teiHeader>}) e apparati esterni (\texttt{<front>}, \texttt{<back>}). All'interno di \texttt{<body>} dominano i paragrafi \texttt{<p>} (127.719), seguiti da titoli \texttt{<head>} (2.473), corsivi \texttt{<emph>} (2.203), \texttt{<foreign>} (1.290), \texttt{<hi>} (964) e versi \texttt{<l>} (907).
+
+\begin{table}[H]
+\centering
+\caption{Dimensioni del corpus estratto confrontate con i conteggi che sono stati dichiarati nei metadati.}
+\bigskip
+\label{tab:corpus_stats}
+\begin{tabular}{lr}
+\toprule
+\textbf{Caratteristica} & \textbf{Valore verificato} \\
+\midrule
+Romanzi verificati (SHA-256 XML) & 70 / 70 \\
+Caratteri estratti (\texttt{<body>}) & 33.142.275 \\
+Parole estratte (\texttt{len(text.split())}) & 5.486.084 \\
+Differenza vs \texttt{numwords}: mediana / media / max & 1,611\% / 2,511\% / 24,395\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La differenza rispetto ai conteggi dichiarati (\texttt{numwords}, Figura~\ref{fig:extraction}) dipende quasi interamente da prefazioni o postfazioni esterne a \texttt{<body>} (es.\ \textit{Il Duca D'Atene}: 59.561 dichiarate, 45.031 nel \texttt{<body>}, 14.560 fuori). Inoltre, l'audit diretto di \texttt{ELTeC-ita\_metadata.tsv} ha rilevato \textbf{5 autori mancanti} (es.\ \textit{Damiano}, \textit{Malombra}) e \textbf{5 errori di fascia temporale (\texttt{time-slot})} rispetto all'anno reale: \textit{Il bacio d'una morta} (1886 $\rightarrow$ \texttt{T4} invece di \texttt{T3}), \textit{Senilità} (1898 $\rightarrow$ \texttt{T1}), \textit{In basso} (1885 $\rightarrow$ \texttt{T1}), \textit{Demetrio Pianelli} (1915 $\rightarrow$ \texttt{T3}) e \textit{La Colonia Felice} (1913 $\rightarrow$ \texttt{T2}). Le analisi diacroniche successive usano quindi fasce ricalcolate su \texttt{reference-year} (\texttt{T1}: 6, \texttt{T2}: 17, \texttt{T3}: 23, \texttt{T4}: 24).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{fig_corpus_extraction.png}
+\caption{Lunghezza dei 70 romanzi estratti (sinistra) e confronto tra parole dichiarate ed estratte (destra).}
+\label{fig:extraction}
+\end{figure}
+
+\pagebreak
+\section{Metodologia e metriche di confronto}
+\label{sec:metodologia}
+
+\subsection{Armonizzazione delle preposizioni articolate (pipeline \texttt{v1})}
+I modelli sono eseguiti su GPU NVIDIA GeForce RTX 5060 Laptop (Python 3.12.16). Per confrontare i lemmi sul piano quantitativo, la pipeline \texttt{v1} trasforma sia le 30 preposizioni articolate canoniche (\texttt{di, a, da, in, su} $\times$ \texttt{il, lo, la, i, gli, le}) più \texttt{col}/\texttt{coi} in spaCy e Stanza, sia le coppie adiacenti \texttt{ADP+DET} prodotte da Stanza in un'unica etichetta canonica \texttt{prep+art} (es.\ \textit{della} $\rightarrow$ \texttt{di+la}).
+
+\subsection{Accordo e somiglianza tra distribuzioni}
+\intuizione{Metriche statistiche}{
+\textbf{Accordo token-a-token:} si affiancano le parole identiche dei due modelli (\texttt{SequenceMatcher}); la percentuale dice quante volte danno lo stesso POS o lemma.
+\textbf{Correlazione di Spearman ($\rho$)}~\cite{spearman1904proof}: verifica se la classifica delle parole dalla più frequente alla più rara segue lo stesso ordine ($1$ = classifica identica). Calcolata sull'\emph{unione} dei due vocabolari, è influenzata notevolmente dalla presenza di parole rare viste da un solo modello.\\
+\textbf{Distanza di Jensen-Shannon ($d_{\text{JS}}$)}~\cite{lin1991divergence,endres2003metric}: misura la distanza complessiva tra due distribuzioni di frequenza normalizzate ($0$ = identiche, $1$ = diverse).
+\textbf{Jaccard Top-20 ($J_{20}$)}~\cite{jaccard1912distribution}: frazione di parole condivise tra le prime 20 più frequenti di ciascun modello.}
+
+\section{Esperimento preliminare}
+\label{sec:preliminare}
+
+L'analisi esplorativa iniziale esamina i primi 2.000 caratteri di sei romanzi (1850--1926). Su \textbf{2.222 token allineati} (escludendo \textbf{139 gruppi} dove la segmentazione diverge), spaCy e Stanza raggiungono un accordo del \textbf{94,28\% sul POS}, \textbf{92,44\% sul lemma esatto} e \textbf{93,34\% case-insensitive} (Figura~\ref{fig:sample_agr}). Una revisione manuale di \textbf{30 divergenze} estratte dalle 148 discordanze sostanziali assegna 18 casi corretti a Stanza, 7 a spaCy, 2 dipendenti dalla convenzione, 2 errati per entrambi e 1 parola straniera (\textit{l'} francese).
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{0.55\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_sample_agreement.png}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.42\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_manual_review.png}
+\end{minipage}
+\caption{Campione preliminare (6 estratti): accordo sui token allineati (sinistra) e revisione manuale di 30 casi (destra).}
+\label{fig:sample_agr}
+\end{figure}
+
+L'armonizzazione riduce il totale di occorrenze da 2.006 vs 2.129 ($\Delta=123$) a 2.006 vs 2.027 ($\Delta=21$), con 104/104 corrispondenze di sequenza e 0 offset invalidi (Figura~\ref{fig:harm_effect}).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Confronto omogeneo sul campione dei 6 romanzi prima e dopo armonizzazione (E1d).}
+\label{tab:sample_ctrl}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xrrrrrr@{}}
+\toprule
+\textbf{Variante} & \textbf{spaCy} & \textbf{Stanza} & \textbf{$\Delta$} & \textbf{Spearman} & \textbf{JS dist.} & \textbf{Top-20 det.} \\
+\midrule
+\texttt{raw} (storico) & 2.006 & 2.129 & 123 & 0,4608 & 0,3427 & 0,7426 \\
+\texttt{punct\_v1} & 2.006 & 2.129 & 123 & 0,4700 & 0,3381 & 0,7426 \\
+\texttt{harmonized\_raw} (storico) & 2.006 & 2.027 & 21 & 0,5975 & 0,2837 & 0,8918 \\
+\texttt{harmonized\_punct\_v1} (omogeneo) & 2.006 & 2.027 & 21 & 0,6080 & 0,2784 & 0,8918 \\
+\texttt{harmonized\_v2} (esteso) & 2.006 & 2.012 & 6 & 0,6165 & 0,2736 & 0,9076 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{fig_harmonization_effect.png}
+\caption{Impatto dell'armonizzazione sui 6 estratti campione.}
+\label{fig:harm_effect}
+\end{figure}
+
+\section{Corpus completo}
+\label{sec:corpus_completo}
+
+I 70 romanzi sono stati elaborati e salvati nel checkpoint verificato:
+
+\texttt{full\_corpus\_harmonized\_frequencies.jsonl} (Tabella~\ref{tab:corpus_real}).
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\caption{Confronto tra valori storici preliminari e valori reali verificati sugli artefatti dei 70 romanzi.}
+\bigskip
+\label{tab:corpus_real}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X
+                                >{\raggedleft\arraybackslash}p{0.27\textwidth}
+                                >{\raggedleft\arraybackslash}p{0.29\textwidth}@{}}
+\toprule
+\textbf{Metrica} & \textbf{Nota storica} & \textbf{Valore reale su disco (70/70)} \\
+\midrule
+Occorrenze spaCy / Stanza & 2.610.970 / 2.628.790 & \textbf{5.555.630 / 5.651.610} \\
+Differenza (Stanza $-$ spaCy) & 17.820 ($\approx 0{,}68\%$) & \textbf{95.980} ($+1{,}73\%$) \\
+Spearman per romanzo (media / mediana) & 0,7426 / 0,7449 & \textbf{0,5866 / 0,5819} \\
+JS distance per romanzo (media / mediana) & 0,2744 / 0,2734 & \textbf{0,2252 / 0,2242} \\
+Jaccard Top-20 per romanzo (media / mediana) & 0,8623 / 0,8621 & \textbf{0,9057 / 0,9048} \\
+\textbf{Spearman aggregato (unione 129.676)} & 0,8458 & \textbf{0,3239} \\
+JS distance / Jaccard Top-20 aggregati & 0,1839 / 0,9048 & \textbf{0,2028 / 0,8182 (18/22)} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\pagebreak
+
+Ispezionando le differenze principali (Figura~\ref{fig:corpus_figs}) è possibile spiegare i $+95.980$ token di Stanza:
+\begin{enumerate}
+    \item \textbf{Preposizioni elise e arcaiche non coperte da \texttt{v1}:} forme come \textit{dell'}, \textit{all'}, \textit{nell'}, \textit{dall'} e \textit{de'} non erano nella lista \texttt{v1}; spaCy lascia 29.430 occorrenze di \texttt{"di il"} (11.161), \texttt{"a il"} (8.512), \texttt{"in il"} (5.273) e \texttt{"da il"} (3.422), mentre Stanza le spezza in \texttt{di} + \textit{l'}, gonfiando \textit{il} ($+28.032$) e le preposizioni semplici.
+    \item \textbf{Verbi con clitici:} Stanza separa \textit{sentirsi} o \textit{farlo} in 2 token, aumentando sistematicamente pronomi (\textit{si} $+20.209$, \textit{la} $+19.269$, \textit{gli} $+13.975$) e verbi comuni (\textit{essere} $+11.476$, \textit{avere} $+8.609$, \textit{fare} $+7.026$, \textit{dire} $+6.684$).
+    \item \textbf{Varianti minori e bug regex:} emergono \texttt{ch'} (4.591 vs 0), accenti storici (\textit{perché} $+7.443$) e 262 lemmi con parentesi non chiuse (\texttt{fidia(1}) sfuggiti a \texttt{normalize\_lemma\_punctuation}.
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[b]{0.49\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_corpus_metrics_distribution.png}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.49\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_top_lemma_differences.png}
+\end{minipage}
+\caption{Distribuzione delle metriche sui 70 romanzi (sinistra) e prime 20 differenze lessicali aggregate (destra).}
+\label{fig:corpus_figs}
+\end{figure}
+
+\section{Ottimizzazioni e approfondimenti (D1, E1--E4)}
+\label{sec:nuovi_esperimenti}
+
+\subsection{Ottimizzazione spaCy (D1) e controllo XML (E1c)}
+Disabilitando i moduli inutilizzati \texttt{ner} e \texttt{parser} in spaCy (\texttt{D1}, testato su 174.468 caratteri inclusi 3 romanzi completi), i token, i POS e i lemmi restano identici, riducendo il tempo da 3,92~s a 1,86~s.
+
+\subsection{Campione stratificato su tutti i 70 romanzi (E2)}
+
+Su \textbf{45.204 token allineati senza punteggiatura} (copertura spaCy 93,42\%, 3.075 gruppi non allineati), l'accordo micro è del \textbf{94,23\% sul POS}, \textbf{92,53\% sul lemma esatto} e \textbf{93,25\% case-insensitive} (95,16\% POS e 94,35\% lemma CI includendo la punteggiatura). I risultati per periodo corretto (Tabella~\ref{tab:e2_period} e Figura~\ref{fig:e2_diachronic}) mostrano un accordo più basso nei testi del pieno Ottocento (1840--1879: circa 93\% POS) rispetto al periodo 1880--1926 (94,5--95,1\%).
+
+\begin{table}[H]
+\centering
+\caption{Esperimento E2: accordo token-a-token (senza punteggiatura) per periodo storico corretto.}
+\label{tab:e2_period}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Periodo corretto} & \textbf{Romanzi} & \textbf{Allineati} & \textbf{Copertura} & \textbf{POS agr.} & \textbf{Lemma CI agr.} \\
+\midrule
+1840--1859 (T1) & 6 & 3.956 & 93,35\% & 92,90\% & 91,99\% \\
+1860--1879 (T2) & 17 & 10.751 & 92,53\% & 93,15\% & 92,82\% \\
+1880--1899 (T3) & 23 & 14.785 & 93,45\% & 95,06\% & 93,55\% \\
+1900--1926 (T4) & 24 & 15.712 & 94,02\% & 94,52\% & 93,58\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Per categoria grammaticale (Figura~\ref{fig:e2_upos}), preposizioni (\texttt{ADP} 99,63\%), congiunzioni (\texttt{CCONJ} 99,75\%), articoli (\texttt{DET} 98,73\%) e nomi (\texttt{NOUN} 95,06\%) convergono quasi sempre; sui \textbf{verbi (\texttt{VERB}}, 6.649 token) l'accordo di lemmatizzazione crolla però al \textbf{77,55\%}, e sugli aggettivi (\texttt{ADJ}) l'accordo POS scende all'86,96\% (confusione fra participi aggettivali, nomi e verbi). I 3.075 gruppi non allineati derivano per il 74,41\% da preposizioni articolate/elise, per il 14,86\% (457 casi) da verbi con enclitici e per l'8,78\% da apostrofi e punteggiatura.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{fig_e2_upos_agreement.png}
+\caption{Accordo POS e lemma per categoria grammaticale su 45.204 token non-PUNCT (classi con $\ge 150$ token).}
+\label{fig:e2_upos}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_e2_diachronic_and_unaligned.png}
+\caption{Andamento diacronico per periodo corretto (sinistra) e cause dei 3.075 gruppi non allineati (destra).}
+\label{fig:e2_diachronic}
+\end{figure}
+
+\subsection{Sensibilità dell'armonizzazione (E3) e protocollo Gold Standard (E4)}
+Sui 140 estratti di E2, l'esperimento \textbf{E3} (Tabella~\ref{tab:e3} e Figura~\ref{fig:e3}) verifica l'effetto di regole migliorate (\texttt{v2}): includendo preposizioni elise/arcaiche (\textit{dell'}, \textit{de'}, \textit{col}, \textit{cogli}, \textit{pel}) e correggendo il bug di punteggiatura e apostrofi tipografici, lo scarto residuo rispetto a \texttt{v1} si dimezza da $+1{,}71\%$ (826 token) a \textbf{$+0{,}85\%$ (410 token)}, valore quasi identico ai 457 enclitici verbali rimasti fuori, con Spearman medio per romanzo a $0{,}6728$ e $d_{\text{JS}}$ aggregata a $0{,}2203$. Per valutare infine l'accuratezza reale rispetto a un giudizio umano (\textbf{E4}), è stato generato il template stratificato \texttt{data/annotations/gold\_standard\_template.csv} (360 token non-punteggiatura: 140 accordi, 140 divergenze, 80 MWT, con il 20\% in doppia annotazione per calcolare il $\kappa$ di Cohen).
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Esperimento E3: sensibilità delle metriche sui 140 estratti stratificati.}
+\label{tab:e3}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xrrrrr@{}}
+\toprule
+\textbf{Configurazione} & \textbf{$\Delta$ token (\%)} & \textbf{Spearman med.} & \textbf{JS med.} & \textbf{Spearman agg.} & \textbf{JS agg.} \\
+\midrule
+\texttt{0\_raw\_no\_norm} & +2.873 (+5,94\%) & 0,5648 & 0,3150 & 0,5850 & 0,2853 \\
+\texttt{2\_prep\_v1\_corpus\_policy} & +826 (+1,71\%) & 0,6614 & 0,2588 & 0,6119 & 0,2249 \\
+\texttt{4\_prep\_v2\_no\_pos\_guard} & \textbf{+410 (+0,85\%)} & \textbf{0,6728} & \textbf{0,2562} & \textbf{0,6172} & \textbf{0,2203} \\
+\texttt{5\_prep\_v2\_pos\_guard} & +410 (+0,85\%) & 0,6542 & 0,2627 & 0,6122 & 0,2248 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_e3_harmonization_sensitivity.png}
+\caption{Riduzione dello scarto di occorrenze (sinistra) e convergenza distribuzionale (destra) in E3.}
+\label{fig:e3}
+\end{figure}
+
+\pagebreak
+\section{Discussione, limiti e conclusioni}
+\label{sec:conclusioni}
+
+\subsection{Sintesi critica}
+L'indagine mostra che spaCy e Stanza sono sostanzialmente intercambiabili per estrarre le parole più frequenti di un corpus letterario (Jaccard Top-20 medio di $0{,}9057$ per romanzo, distanza JS media $0{,}2252$ e $\rho = 0{,}9155$ sul vocabolario condiviso), ma divergono in modo sistematico su tre fronti: i verbi (77,55\% di accordo sui lemmi in E2), gli enclitici e le preposizioni elise/arcaiche della prosa ottocentesca. Per analisi stilometriche o lessicali incentrate sui verbi o sulle forme rare, la scelta del modello e delle regole di armonizzazione incide quindi direttamente sui risultati.
+
+\subsection{Limiti}
+\begin{enumerate}
+    \item \textbf{Accordo $\neq$ accuratezza:} senza l'annotazione manuale completa di \textbf{E4}, errori condivisi da entrambi i modelli su arcaismi restano non rilevati.
+    \item \textbf{Metadati sorgente:} 5 errori di \texttt{time-slot} e 5 autori mancanti in ELTeC-ita richiedono sempre la verifica su \texttt{reference-year}.
+    \item \textbf{Asimmetrie storiche risolte:} gli scarti tra campione storico e corpus intero (punteggiatura, confini di frase, regex \texttt{fidia(1}) sono stati isolati e risolti nella variante sperimentale \texttt{v2}.
+\end{enumerate}
+
+\subsection{Conclusioni e sviluppi futuri}
+La revisione ha reso GLemma modulare, testabile (13/13 test automatizzati in \texttt{tests/}), riproducibile tramite \texttt{uv.lock} e tracciabile in \texttt{results/manifest.json}, preservando integralmente tutti i checkpoint e le revisioni manuali originali. I prossimi passi naturali sono l'annotazione umana del campione \textbf{E4} (360 casi), l'eventuale rielaborazione completa del corpus con regole \texttt{v2} sfruttando l'accelerazione \texttt{2,11$\times$} su spaCy (\texttt{D1}) e l'estensione a modelli basati su transformer.
+
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{bibliography/references}
+
+\end{document}
